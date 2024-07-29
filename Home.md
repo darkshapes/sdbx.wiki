@@ -1,0 +1,26 @@
+## Manifesto
+
+> As humans, we want to leave something positive behind for those that must remain. Yet we are incapable of predicting our final moment in advance. With this in mind, all acts must be treated as if they may be our last. We act to give agency and ownership of AI to our users.
+>
+> We uphold the conviction that fair and reasonable approaches can facilitate the study, creation, and appreciation of artificial intelligence. The exploitation of labor, the displacement of human tasks by self-interested groups with no renumeration in return, the wastefulness of energy resources, and the reckless implementation of technology are entirely unethical actions. AI should not be exclusive or centralized when users shoulder the expenses for machine learning.
+>
+> May the leading force in artificial intelligence studies, education, distribution, and possession of information prioritize the wellbeing of all global citizens.
+
+*** 
+## Shadowbox
+
+> Shadowbox is an open and modular ML system for personal offline use on consumer-grade hardware. What can be done with it?
+>
+> - Animate still images or web avatars for online services
+> - Draft NPC dialog or sound effects for roleplaying games or game design
+> - Translate world languages or live captions while remaining completely offline
+> - Perform music and visual accompaniment in real-time with friends
+> - Restore old photos or enlarge small web images
+> - Ask for advice, or practice an important, pseudo-realistic conversation
+> - Use as a personal code assistant or debugger for your open-source projects
+> - Simplify or adjust language style, or expand drafts from an outline
+> - Iterate an idea to perfection
+> - Visualize and interpret dreams
+> - Analyze complicated data or graphs
+>
+> What will *you* do?
