@@ -1,0 +1,22 @@
+<details open><summary>
+<a name="macos" />   
+
+## MacOS <hr></summary>
+
+1. > 1. ######  [Homebrew](https://brew.sh) users can open `Terminal` and enter:
+   > ```
+   > brew install python
+   > ```
+   >  ###### then follow the [Python instructions](). 
+   >
+   > 2. ###### App Store users - Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835)
+##  
+2. > ###### Open `Terminal` and enter the following:
+   > ```
+   > xcode-select --install
+3. > ###### Follow the [Python instructions]()
+   >
+
+
+
+</details></details>
