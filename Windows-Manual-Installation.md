@@ -51,7 +51,7 @@
     > ##### ii. choose `Properties` and uncheck the `QuickEdit Mode` box. Hit `OK`.
     > - [ ] QuickEdit Mode
  ##
- ### Please continue your installation by following [the python instructions](#)
+ ### Please continue your installation by following [the python instructions](https://github.com/darkshapes/sdbx/wiki/Linux-Manual-Installation#create-a-virtual-environment-in-your-current-directory)
  ##
   
 <details> <summary>
@@ -121,7 +121,7 @@
 >
 > ##
 >
-> ### Please continue your Windows Subsystem for Linux installation by following the [linux instructions]()
+> ### Please continue your Windows Subsystem for Linux installation by following the [linux instructions](https://github.com/darkshapes/sdbx/wiki/Linux-Manual-Installation#create-a-virtual-environment-in-your-current-directory)
 >
 > ##
 
