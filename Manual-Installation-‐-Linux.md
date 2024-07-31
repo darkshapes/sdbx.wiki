@@ -30,7 +30,7 @@
 <a name="python" />
 
    >
-1. > ### Create a virtual environment in your current directory
+1. > ### Python - Create a virtual environment in your current directory
    >
    >   ##
 
