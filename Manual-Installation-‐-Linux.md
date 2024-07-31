@@ -89,7 +89,6 @@
    > ```
    >  git clone https://github.com/darkshapes/sdbx.git
    >  ```
-   > ##### Anticipated functionality of [ComfyUI](https://github.com/comfyanonymous/ComfyUI) will also allow you to run Singularity from command line.
    > ##
    
 5. > ### Install from the requirements.txt file
