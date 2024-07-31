@@ -9,8 +9,7 @@
 
 ## Linux<hr></summary>
 </details>
-
-> [!NOTE]   
+ 
 > ### Linux users should ensure their repository is up to date and all packages are upgraded
 > ###### - ***WSL***/Ubuntu/Debian:
 > ```
