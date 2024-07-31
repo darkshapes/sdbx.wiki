@@ -1,5 +1,5 @@
 #
-![SDBXtext 50 copy](https://github.com/user-attachments/assets/fbc03eec-8f81-4568-91e0-5a0f6961f08c)
+![A logo declaring the project name with an icon beside it. On the left is a vector drawing of 'The anomaly', which is a strange shape, sort of like a black hole, that creates a 4-dimensional box from the empty space within it. Thin and modern lettering spells "SHADOWBOX' to the right.](https://github.com/user-attachments/assets/fbc03eec-8f81-4568-91e0-5a0f6961f08c)
 ##
 > As humans, we want to leave something positive behind for those that must remain. Yet we are incapable of predicting our final moment in advance. With this in mind, all acts must be treated as if they may be our last. We act to give agency and ownership of AI to our users.
 >
@@ -7,7 +7,13 @@
 >
 > May the leading force in artificial intelligence studies, education, distribution, and possession of information prioritize the wellbeing of all global citizens.
 
-*** 
+***
+<div align="center">
+
+### [ Shadowbox = [SDBX](https://github.com/darkshapes/sdbx) + [Singularity](https://github.com/darkshapes/singularity) ]
+</div>
+
+***
 
 > Shadowbox is an open and modular ML system for personal offline use on consumer-grade hardware. What can be done with it?
 >
