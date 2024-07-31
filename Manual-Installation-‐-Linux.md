@@ -85,14 +85,14 @@
 ### Shadowbox
 
 
-5. > ### Once PyTorch and Friends are installed, run this command to install Shadowbox to your current directory.
+5. > ### Once PyTorch and Friends are installed, clone the 'sdbx' repo to install Shadowbox to your current directory.
    > ```
    >  git clone https://github.com/darkshapes/sdbx.git
    >  ```
    > ##### Anticipated functionality of [ComfyUI](https://github.com/comfyanonymous/ComfyUI) will also allow you to run Singularity from command line.
    > ##
    
-5. > ### Install the last requirements
+5. > ### Install from the requirements.txt file
    > ```
    > cd sdbx
    > pip install --no-build-isolation -r requirements.txt
