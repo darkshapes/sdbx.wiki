@@ -21,7 +21,7 @@
 
 ***
 
-> #### Shadowbox is an open and modular ML system for personal offline use on consumer-grade hardware.
+> #### An open and modular ML system for personal offline use on consumer-grade hardware.
 > What can be done with it?
 >
 > - Animate still images or web avatars for online services
