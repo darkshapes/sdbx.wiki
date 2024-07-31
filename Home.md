@@ -26,13 +26,14 @@
 > What can be done with it?
 >
 > - Animate still images or web avatars for online services
+> - Perform music and visual accompaniment with friends
 > - Draft NPC dialog or sound effects for roleplaying games or game design
 > - Translate world languages or live captions while remaining completely offline
-> - Perform music and visual accompaniment in real-time with friends
+> - Build an AI-driven system for generative 3d shaders
 > - Restore old photos or enlarge small web images
-> - Ask for advice, or practice an important, pseudo-realistic conversation
-> - Use as a personal code assistant or debugger for your open-source projects
-> - Simplify or adjust language style, or expand drafts from an outline
+> - Ask for advice, or practice pseudo-realistic conversation
+> - Use as a personal code assistant or debugger for open-source projects
+> - Simplify or adjust writing style, or expand drafts from an outline
 > - Iterate an idea to perfection
 > - Visualize and interpret dreams
 > - Analyze complicated data or graphs
