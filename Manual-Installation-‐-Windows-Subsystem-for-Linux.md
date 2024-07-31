@@ -1,5 +1,10 @@
 #
 
+> [!WARNING]
+>
+> #### Though more AI components are supported by WSL, these benefits may not compensate for the performance loss of virtualizing. For the best experience, we recommend using the *[Manual Install - Windows instructions](https://github.com/darkshapes/sdbx/wiki/Manual-Installation-%E2%80%90-Windows)*.
+
+
 > [!TIP]
 >
 > ### For best results, we recommend using Shadowbox with 3D graphics cards. Please ensure you have the current driver installed for your card. [NVIDIA.](https://www.nvidia.com/Download/index.aspx) [AMD.](https://www.amd.com/en/support/download/drivers.html)
@@ -9,7 +14,6 @@
 
   ## Windows Subsystem for Linux<hr></summary>
 
-> #### Though more AI components are supporte by WSL, these benefits may not compensate for the performance loss of virtualizing in WSL. For the best experience, we recommend using *[Manual Install - Windows instructions](https://github.com/darkshapes/sdbx/wiki/Manual-Installation-%E2%80%90-Windows)*.
 1. > #### Allow WSL through your firewall using Powershell with the following command in CMD:
    > ```
    > powershell New-NetFirewallRule -Program “%SystemRoot%\System32\wsl.exe” -Action Allow -Profile Domain, Private -DisplayName “Allow WSL” > -Description “Allow WSL” -Direction Outbound
