@@ -14,7 +14,7 @@
 2. > ###### Open `Terminal` and install `xcode-select`:
    > ```
    > xcode-select --install
-3. > ###### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/Manual-Installation-%E2%80%90-Linux#create-a-virtual-environment-in-your-current-directory)
+3. > ###### then follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/Manual-Installation-%E2%80%90-Linux#create-a-virtual-environment-in-your-current-directory)
    >
 
 
