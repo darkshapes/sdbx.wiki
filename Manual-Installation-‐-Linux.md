@@ -69,7 +69,7 @@
    > ```
    > pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/rocm6.0
    > ```
-   > ##### - AMD Windows:
+   > ###### - AMD Windows:
    > ``` 
    > pip install torch-directml
    > ```
