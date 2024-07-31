@@ -3,7 +3,7 @@
 
 ## MacOS <hr></summary>
 
-1. > 1. ######  [Homebrew](https://brew.sh) users can open `Terminal` and enter:
+1. > 1. ######  [Homebrew](https://brew.sh) users can open `Terminal` and install python:
    > ```
    > brew install python
    > ```
