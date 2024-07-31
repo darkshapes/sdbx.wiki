@@ -10,7 +10,7 @@
 ***
 <div align="center">
 
-### [ Shadowbox = [SDBX](https://github.com/darkshapes/sdbx) + [Singularity](https://github.com/darkshapes/singularity) ]
+### [ Shadowbox = [sdbx](https://github.com/darkshapes/sdbx) + [singularity](https://github.com/darkshapes/singularity) ]
 </div>
 
 ***
