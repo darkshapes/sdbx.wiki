@@ -11,7 +11,7 @@
    >
    > 2. ###### App Store users - Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835)
 ##  
-2. > ###### Open `Terminal` and enter the following:
+2. > ###### Open `Terminal` and install `xcode-select`:
    > ```
    > xcode-select --install
 3. > ###### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/Manual-Installation-%E2%80%90-Linux#create-a-virtual-environment-in-your-current-directory)
