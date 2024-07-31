@@ -1,0 +1,87 @@
+<a name="python" />
+
+   >
+1. > ### Create a virtual environment in your current directory
+   >
+   >   ##
+
+> [!IMPORTANT]
+>
+> *Do not use the same virtual environment as an existing ComfyUI installation.*
+>
+##
+
+> [!TIP]
+>
+> We recommend running this command from an easy to remember location while avoiding `/home`, `/Program Files`, `/Windows`, and other protected directories.
+> ```
+> python3 -m venv .venv
+> ```
+##
+
+
+2. > ### Activate the environment
+   > ##### - Windows
+   > ```
+   > .venv\Scripts\activate
+   > ```
+   > ##### - Linux, MacOS and WSL
+   > ```
+   > source .venv/bin/activate
+   > ```
+   > ##
+   
+3. > ### Install PyTorch
+   > ###### - NVIDIA: 
+   > ```
+   > pip3 install torch==2.3.0+cu121 torchvision torchaudio --index-url=https://download.pytorch.org/whl/cu121
+   > ```
+   > ###### - AMD Linux: 
+   > ```
+   > pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/rocm6.0
+   > ```
+   > ###### - AMD Windows:
+   > ``` 
+   > pip install torch-directml
+   > ```
+   > ###### - MacOS/CPU:
+   > ```
+   > pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cpu
+   > ```
+
+##
+
+<a name="singularity" />
+
+### Shadowbox
+
+4. > ### Once PyTorch and Friends are installed, clone the 'sdbx' repo to install Shadowbox to your current directory.
+   > ```
+   >  git clone https://github.com/darkshapes/sdbx.git
+   >  ```
+   > ##
+   
+5. > ### Install from the requirements.txt file
+   > ```
+   > cd sdbx
+   > pip install --no-build-isolation -r requirements.txt
+   > ```
+   > ##
+
+6. ### Launch Shadowbox
+   > ```
+   > python main.py --output-directory /YOUR_FOLDER_NAME --input-directory /YOUR_FOLDER_NAME/input
+   > ```
+   > ##### AMD DIRECTML
+   > ```
+   > python main.py --directml --output-directory /YOUR_FOLDER_NAME --input-directory /YOUR_FOLDER_NAME/input
+   > ```
+   > ##### OLDER COMPUTERS
+   > ```
+   > python main.py --force-fp16 --output-directory /YOUR_FOLDER_NAME --input-directory /YOUR_FOLDER_NAME/input
+   > ```
+   > ##
+   
+7. > ### Open your browser to [127.0.0.1:8188](https://127.0.0.1:8188)
+
+# Done!
