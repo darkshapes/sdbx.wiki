@@ -55,20 +55,20 @@
 
 ### Shadowbox
 
-4. > ### Once PyTorch and Friends are installed, clone the 'sdbx' repo to install Shadowbox to your current directory.
+4. > #### Once PyTorch and Friends are installed, clone the 'sdbx' repo to install Shadowbox to your current directory.
    > ```
    >  git clone https://github.com/darkshapes/sdbx.git
    >  ```
    > ##
    
-5. > ### Install from the requirements.txt file
+5. > #### Install from the requirements.txt file
    > ```
    > cd sdbx
    > pip install --no-build-isolation -r requirements.txt
    > ```
    > ##
 
-6. ### Launch Shadowbox
+6. #### Launch Shadowbox
    > ```
    > python main.py --output-directory /YOUR_FOLDER_NAME --input-directory /YOUR_FOLDER_NAME/input
    > ```
@@ -82,6 +82,6 @@
    > ```
    > ##
    
-7. > ### Open your browser to [127.0.0.1:8188](https://127.0.0.1:8188)
+7. > #### Open your browser to [127.0.0.1:8188](https://127.0.0.1:8188)
 
 # Done!
