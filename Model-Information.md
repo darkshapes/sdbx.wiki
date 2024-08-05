@@ -41,9 +41,10 @@ Estoy desarrollando una REST API con Nodejs, y estoy tratando de aplicar algún 
 
 ### Bloom
 
-This is a 7-billion-parameter language model that knows 52 different languages. It was created by volunteers in 2022. It can occasionally struggle with understanding where the input stops.
+This is a 7-billion-parameter language model by the volunteer program BigScience that knows 52 different languages. 
 The dataset is extensively documented and available at [https://huggingface.co/datasets/bigscience/xP3](https://huggingface.co/datasets/bigscience/xP3).
 Carbon emissions for production are estimated to be the rough equivalent of a two-day car trip at highway speeds.
+It works best when punctuation demonstrates where it is required to quote or reply.
 
 Example prompts:
 
