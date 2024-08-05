@@ -14,7 +14,7 @@
 - [x] Admission and documentation of bias
 - [x] Prohibited use disclaimer
 
-Users should be legal adult age before using these products since most models are capable of generating adult-level prompts.
+Users should be legal adult age since most models are capable of generating adult-level prompts.
 
 ### Mistral 7B OpenOrca-OAsst
 
