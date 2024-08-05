@@ -44,14 +44,13 @@ Carbon emissions for production are estimated to be the rough equivalent of a tw
 
 Example prompts:
 
+```
 - "Translate to English: Je t’aime."
 - "Translate to English: Je t'aime. Translation:"
 - "个传奇的开端，一个不灭的神话，这不仅仅是一部电影，而是作为一个走进新时代的标签，永远彪炳史册。你认为这句话的立场是赞扬、中立还是批评?"
 - "Suggest at least five related search terms to 'Mạng neural nhân tạo'."
 - "Write a fairy tale about a troll saving a princess from a dangerous dragon. The fairy tale is a masterpiece that has achieved praise worldwide and its moral is 'Heroes Come in All Shapes and Sizes'. Story (in Spanish):"
 - "Explain in a sentence in Telugu what is backpropagation in neural networks."
-```
-
 ```
 
 ### Pygmalion 2
