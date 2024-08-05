@@ -141,7 +141,7 @@ You shall reply to the user while staying in character, and generate long respon
 
 ###### Essential model attributes for inclusion:
 
-- [x] **Sized for home computing**
+- [x] **Sized or quantized (or able to be) for home computing requirements**
 - [x] **Open-source code**
 - [x] **No Scraped Datasets**
 
