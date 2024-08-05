@@ -41,7 +41,7 @@ Estoy desarrollando una REST API con Nodejs, y estoy tratando de aplicar algún 
 
 ### Bloom
 
-This is a 7-billion-parameter language model by the volunteer program BigScience that knows 52 different languages. 
+This is a 7-billion-parameter language model from scratch by the volunteer program BigScience that knows 52 different languages. 
 The dataset is extensively documented and available at [https://huggingface.co/datasets/bigscience/xP3](https://huggingface.co/datasets/bigscience/xP3).
 Carbon emissions for production are estimated to be the rough equivalent of a two-day car trip at highway speeds.
 It works best when punctuation demonstrates where it is required to quote or reply.
@@ -58,7 +58,7 @@ Example prompts:
 ```
 
 ### Pygmalion 2
-A llama 2 model of 7 billion parameters for writing and role-playing by [PygmalionAI](https://github.com/PygmalionAI).
+A model of 7 billion parameters based on Llama2 for writing and role-playing by [PygmalionAI](https://github.com/PygmalionAI).
 The data was trained by volunteer role-players. An example system prompt looks like this:
 
 ```
