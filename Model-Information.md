@@ -58,7 +58,7 @@ Example prompts:
 ```
 
 ### Pygmalion 2
-A llama 2 model of 7 billion parameters for role-playing by [PygmalionAI](https://github.com/PygmalionAI).
+A llama 2 model of 7 billion parameters for writing and role-playing by [PygmalionAI](https://github.com/PygmalionAI).
 The data was trained by volunteer role-players. An example system prompt looks like this:
 
 ```
