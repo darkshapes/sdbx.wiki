@@ -48,7 +48,7 @@ Estoy desarrollando una REST API con Nodejs, y estoy tratando de aplicar algún 
 </summary>
 
 > This is a 7-billion-parameter language model from scratch by the volunteer program BigScience that knows 52 different languages. 
-The dataset is extensively documented and available at [https://huggingface.co/datasets/bigscience/xP3](https://huggingface.co/datasets/bigscience/xP3).
+The dataset is extensively documented and available at [https://huggingface.co/datasets/bigscience/xP3#source-data](https://huggingface.co/datasets/bigscience/xP3#source-data).
 Carbon emissions for production are estimated to be the rough equivalent of a two-day car trip at highway speeds.
 It works best when punctuation demonstrates where it is required to quote or reply.
 
