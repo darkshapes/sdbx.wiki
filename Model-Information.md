@@ -19,9 +19,9 @@
 > Users should be legal adult age since most models are capable of generating adult-level prompts.
 >
 
-### Mistral 7B OpenOrca-OAsst
+#### Mistral 7B OpenOrca-OAsst
 
-This is a 7-billion-parameter language model based on Mistral and fine-tuned by OpenOrca with the addition of the OpenAssist dataset. It's a very capable model that works well for many tasks, supporting 20 different languages while outperforming models multiple sizes larger. It can perform just about any language task you ask of it.
+> This is a 7-billion-parameter language model based on Mistral and fine-tuned by OpenOrca with the addition of the OpenAssist dataset. It's a very capable model that works well for many tasks, supporting 20 different languages while outperforming models multiple sizes larger. It can perform just about any language task you ask of it.
 The data comes from a collection of volunteer contributors from the OpenAssistant project, along with OpenOrca's synthetic datasets.
 The process to trim this model to size was completed on 8 A6000 GPUs for 62 hours, which suggests an equivalence to a gasoline car driving 20-25 kilometers/12-15 miles. The Mistral base is also open source and trained on non-proprietary data.
 
@@ -39,9 +39,9 @@ Estoy desarrollando una REST API con Nodejs, y estoy tratando de aplicar algún 
 ```
 
 
-### Bloom
+#### Bloom
 
-This is a 7-billion-parameter language model from scratch by the volunteer program BigScience that knows 52 different languages. 
+> This is a 7-billion-parameter language model from scratch by the volunteer program BigScience that knows 52 different languages. 
 The dataset is extensively documented and available at [https://huggingface.co/datasets/bigscience/xP3](https://huggingface.co/datasets/bigscience/xP3).
 Carbon emissions for production are estimated to be the rough equivalent of a two-day car trip at highway speeds.
 It works best when punctuation demonstrates where it is required to quote or reply.
@@ -57,8 +57,8 @@ Example prompts:
 - "Explain in a sentence in Telugu what is backpropagation in neural networks."
 ```
 
-### Pygmalion 2
-A model of 7 billion parameters based on Llama2 for writing and role-playing by [PygmalionAI](https://github.com/PygmalionAI).
+#### Pygmalion 2
+> A model of 7 billion parameters based on Llama2 for writing and role-playing by [PygmalionAI](https://github.com/PygmalionAI).
 The data was trained by volunteer role-players. An example system prompt looks like this:
 
 ```
