@@ -19,7 +19,10 @@
 > Users should be legal adult age since most models are capable of generating adult-level prompts.
 >
 
-#### Mistral 7B OpenOrca-OAsst
+<details><summary>
+
+#### Mistral 7B OpenOrca-OAsst<hr>
+</summary>
 
 > This is a 7-billion-parameter language model based on Mistral and fine-tuned by OpenOrca with the addition of the OpenAssist dataset. It's a very capable model that works well for many tasks, supporting 20 different languages while outperforming models multiple sizes larger. It can perform just about any language task you ask of it.
 The data comes from a collection of volunteer contributors from the OpenAssistant project, along with OpenOrca's synthetic datasets.
@@ -38,8 +41,11 @@ Estoy desarrollando una REST API con Nodejs, y estoy tratando de aplicar algún 
 <|im_start|>assistant
 ```
 
+</details>
+<details><summary>
 
-#### Bloom
+#### Bloom 7b1<hr>
+</summary>
 
 > This is a 7-billion-parameter language model from scratch by the volunteer program BigScience that knows 52 different languages. 
 The dataset is extensively documented and available at [https://huggingface.co/datasets/bigscience/xP3](https://huggingface.co/datasets/bigscience/xP3).
@@ -56,8 +62,13 @@ Example prompts:
 - "Write a fairy tale about a troll saving a princess from a dangerous dragon. The fairy tale is a masterpiece that has achieved praise worldwide and its moral is 'Heroes Come in All Shapes and Sizes'. Story (in Spanish):"
 - "Explain in a sentence in Telugu what is backpropagation in neural networks."
 ```
+</details>
 
-#### Pygmalion 2
+<details><summary>
+
+#### Pygmalion 2 <hr>
+</summary>
+
 > A model of 7 billion parameters based on Llama2 for writing and role-playing by [PygmalionAI](https://github.com/PygmalionAI).
 The data was trained by volunteer role-players. An example system prompt looks like this:
 
@@ -68,3 +79,4 @@ The data was trained by volunteer role-players. An example system prompt looks l
 
 You shall reply to the user while staying in character, and generate long responses.
 ```
+</details>
