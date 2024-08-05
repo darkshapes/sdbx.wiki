@@ -17,11 +17,12 @@
 Users should be legal adult age before using these products since most models are capable of generating adult-level prompts.
 
 ### Mistral 7B OpenOrca-OAsst
-Mistral 7B OpenOrca-OAsst is a 7-billion parameter OpenOrca project model tuned on OpenAssist data. It's a very capable model that works well for many tasks, supporting 20 different languages while outperforming models multiple sizes larger. It can perform just about any language task you ask of it.
-The data comes from a collection of volunteer contributors from the OpenAssistant project, along with OpenOrca's synthetic datasets.
-The training was done for 7b OpenOrca on 8 A6000 GPUs for 62 hours, which suggests an equivalence to a gasoline car driving 20-25 kilometers/12-15 miles. The Mistral base model is also open source and trained on non-proprietary data.
 
-Example prompts look like this:
+This is a 7-billion-parameter language model based on Mistral and fine-tuned by OpenOrca with the addition of the OpenAssist dataset. It's a very capable model that works well for many tasks, supporting 20 different languages while outperforming models multiple sizes larger. It can perform just about any language task you ask of it.
+The data comes from a collection of volunteer contributors from the OpenAssistant project, along with OpenOrca's synthetic datasets.
+The process to trim this model to size was completed on 8 A6000 GPUs for 62 hours, which suggests an equivalence to a gasoline car driving 20-25 kilometers/12-15 miles. The Mistral base is also open source and trained on non-proprietary data.
+
+Example prompts:
 
 ```
 <|im_start|>user
@@ -34,9 +35,28 @@ Estoy desarrollando una REST API con Nodejs, y estoy tratando de aplicar algún 
 <|im_start|>assistant
 ```
 
+
+### Bloom
+
+This is a 7-billion-parameter language model that knows 52 different languages. It was created by volunteers in 2022. It can occasionally struggle with understanding where the input stops.
+The dataset is extensively documented and available at [https://huggingface.co/datasets/bigscience/xP3](https://huggingface.co/datasets/bigscience/xP3).
+Carbon emissions for production are estimated to be the rough equivalent of a two-day car trip at highway speeds.
+
+Example prompts:
+
+- "Translate to English: Je t’aime."
+- "Translate to English: Je t'aime. Translation:"
+- "个传奇的开端，一个不灭的神话，这不仅仅是一部电影，而是作为一个走进新时代的标签，永远彪炳史册。你认为这句话的立场是赞扬、中立还是批评?"
+- "Suggest at least five related search terms to 'Mạng neural nhân tạo'."
+- "Write a fairy tale about a troll saving a princess from a dangerous dragon. The fairy tale is a masterpiece that has achieved praise worldwide and its moral is 'Heroes Come in All Shapes and Sizes'. Story (in Spanish):"
+- "Explain in a sentence in Telugu what is backpropagation in neural networks."
+```
+
+```
+
 ### Pygmalion 2
 A llama 2 model of 7 billion parameters for role-playing by [PygmalionAI](https://github.com/PygmalionAI).
-The data was trained by volunteer roleplayers. An example system prompt looks like this:
+The data was trained by volunteer role-players. An example system prompt looks like this:
 
 ```
 <|system|>Enter RP mode. Pretend to be {{char}} whose persona follows:
