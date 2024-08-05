@@ -1,23 +1,69 @@
-##### You can find our curated collection of models at [https://huggingface.co/darkshapes](https://huggingface.co/darkshapes)
+<details><summary>
 
-###### Essential model attributes:
+### Expand to read the basics on AI Models <hr>
+</summary>
 
-- [x] **Sized for home computing**
-- [x] **Open-source code**
-- [x] **No Scraped Datasets**
+<details><summary>
 
-###### Encouraged model attributes:
+###### Where does AI come from?
+</summary>
 
-- [x] Multilingual
-- [x] Carbon emissions data
-- [x] Training specifics
-- [x] Admission and documentation of bias
-- [x] Prohibited use disclaimer
+> <s>When one checkpoint loves another one very much</s> AI models are designed by skilled teams of data scientists, programmers and researchers and targeted for general use or specific types of work such as medical treatment summarizing or coding. Usually this means they design an experiment, pass the experiment multiple times through a datacenter made from expensive graphics cards, and then test the results and pick the best candidate. The candidate model is turned into a 'checkpoint' so that its progress is saved and its files can be distributed.
 
-> [!WARNING]
->
-> Users should be legal adult age since most models are capable of generating adult-level prompts.
->
+</details>
+
+
+<details><summary>
+
+###### What kinds of resources are consumed in this process?
+</summary>
+
+> The training hardware may run constantly for 3-6 months, with an environmental impact equivalent to delivery driving. The reference data requires content on the magnitude of hundreds of thousands of files, which then create billions or even trillions of data points inside the system. 
+
+</details>
+
+<details><summary>
+
+###### Where do the resources for AI come from?
+</summary>
+
+> This is the difficulty we wish to address in our model collection. Most commercial models claim data from the internet, often 'scraped' or collected by programs, or gathered by permission of EULAs from user-facing websites, or from IT company mergers and talent swapping. A lot of this practice cares little for the users who provided the samples, often locking up stores and selling back what was derived from our own information.
+
+> Of course, there is also the matter of who funds the model creation as it is very expensive (ranging from tens of thousands to millions of dollars). Sometimes this information is hard to find, so we do our best to dig for sponsors and reveal them. For the models in our collection the sponsors are usually donations, grants, and other individual contributions.
+
+</details>
+<details><summary>
+
+###### Are AI models learning from my interactions?
+</summary>
+
+> Since it is so resource intensive, most people don't have the hardware (or hundreds of thousands of interactions) at home required to train full-size base models. The models that can run on consumer hardware are checkpoints, often lowered in bit size just to be able to run. The data is frozen in time and it can't be added or subtracted from. You can't train them just from using them. They're stupid.
+
+If you *wanted* to train a model, or fine tune an existing checkpoint, you might be able to, but it would require a lot of science. Graduate students of data computing fields might attempt it and succeed, for example.
+
+If you interact with models online this kind of assurance is not guaranteed. A great deal of data is harvested from interactions with AI. We like offline work for this reas.
+
+</details>
+
+<details><summary>
+
+###### Is AI copying me, or making its own decisions?
+</summary>
+
+> No. AI responses are just numbers that are calculated to reflect the statistical likelihood of human preference which are then converted from abstractions into content we understand. In other words, **AI has no 'idea' of what it is showing you, only a probability of numbers being considered **'correct'**. It does not copy and paste anything - verbatim, or even stitched together - it only _weighs_ the likelihood of a success where the human likes the output.
+
+Of course, this doesn't stop a user from maliciously tasking AI in order to commit plagiarism, make false claims, and deceive others into believing it is real. This is why we believe it is important to understand what AI output looks like.
+
+Surprise, its only us humans doing bad things!
+
+</details>
+<hr>
+</details>
+
+<details><summary>
+
+### Expand for details on the models in our collection<hr>
+</summary>
 
 <details><summary>
 
@@ -40,7 +86,6 @@ I'm looking for an efficient Python script to output prime numbers. Can you help
 Estoy desarrollando una REST API con Nodejs, y estoy tratando de aplicar algún sistema de seguridad, ya sea con tokens o algo similar, me puedes ayudar?<|im_end|>
 <|im_start|>assistant
 ```
-
 </details>
 <details><summary>
 
@@ -73,7 +118,6 @@ Write a fairy tale about a troll saving a princess from a dangerous dragon. The 
 Explain in a sentence in Telugu what is backpropagation in neural networks.
 ```
 </details>
-
 <details><summary>
 
 #### Pygmalion 2 <hr>
@@ -90,3 +134,24 @@ The data was trained by volunteer role-players. An example system prompt looks l
 You shall reply to the user while staying in character, and generate long responses.
 ```
 </details>
+</details>
+
+##### You can find our curated collection of models at [https://huggingface.co/darkshapes](https://huggingface.co/darkshapes)
+##### If you have made a model that isn't on this list and fits the following criteria, we'd love to add you!
+
+###### Essential model attributes for inclusion:
+
+- [x] **Sized for home computing**
+- [x] **Open-source code**
+- [x] **No Scraped Datasets**
+
+###### Encouraged model attributes for inclusion:
+
+- [x] Multilingual
+- [x] Carbon emissions data
+- [x] Training specifics
+- [x] Admission and documentation of bias
+- [x] Prohibited use disclaimer
+
+[Contact us on our discord](https://discord.gg/RYaJw9mPPe)
+[or on huggingface!](https://huggingface.co/darkshapes)
