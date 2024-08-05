@@ -21,9 +21,9 @@
 
 ***
 
-> #### Shadowbox is a free and 'libre' open source creative research AI tool. 
-> A modular ML server and UI client for personal offline use on consumer-grade hardware.
-> What can be done with it?
+ #### Shadowbox is a free and 'libre' open source creative research AI tool. 
+ A modular ML server and UI client for personal offline use on consumer-grade hardware.
+ What can be done with it?
 >
 > - Animate still images or web avatars for online services
 > - Perform music and visual accompaniment with friends
@@ -38,7 +38,8 @@
 > - Visualize and interpret dreams
 > - Analyze complicated data or graphs
 >
-> What will *you* do?
+
+What will *you* do?
 
 <div align="center">
 
