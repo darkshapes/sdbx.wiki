@@ -11,8 +11,6 @@
 > <s>When one checkpoint loves another one very much</s> AI models are designed by skilled teams of data scientists, programmers and researchers and targeted for general use or specific types of work such as medical treatment summarizing or coding. Usually this means they design an experiment, pass the experiment multiple times through a datacenter made from expensive graphics cards, and then test the results and pick the best candidate. The candidate model is turned into a 'checkpoint' so that its progress is saved and its files can be distributed.
 
 </details>
-
-
 <details><summary>
 
 ###### What kinds of resources are consumed in this process?
@@ -21,7 +19,6 @@
 > The training hardware may run constantly for 3-6 months, with an environmental impact equivalent to delivery driving. The reference data requires content on the magnitude of hundreds of thousands of files, which then create billions or even trillions of data points inside the system. 
 
 </details>
-
 <details><summary>
 
 ###### Where do the resources for AI come from?
@@ -44,7 +41,6 @@ If you *wanted* to train a model, or fine tune an existing checkpoint, you might
 If you interact with models online this kind of assurance is not guaranteed. A great deal of data is harvested from interactions with AI. We like offline work for this reas.
 
 </details>
-
 <details><summary>
 
 ###### Is AI copying me, or making its own decisions?
@@ -56,8 +52,7 @@ Of course, this doesn't stop a user from maliciously tasking AI in order to comm
 
 Surprise, its only us humans doing bad things!
 
-</details>
-<hr>
+</details><hr>
 </details>
 
 <details><summary>
@@ -72,7 +67,7 @@ Surprise, its only us humans doing bad things!
 
 > This is a 7-billion-parameter language model based on Mistral and fine-tuned by OpenOrca with the addition of the OpenAssist dataset. It's a very capable model that works well for many tasks, supporting 20 different languages while outperforming models multiple sizes larger. It can perform just about any language task you ask of it.
 The data comes from a collection of volunteer contributors from the OpenAssistant project, along with OpenOrca's synthetic datasets.
-The process to trim this model to size was completed on 8 A6000 GPUs for 62 hours, which suggests an equivalence to a gasoline car driving 20-25 kilometers/12-15 miles. The Mistral base is also open source and trained on non-proprietary data.
+The process to trim this model to size was completed on 8 A6000 GPUs for 62 hours, which suggests an equivalence to the carbon emissions of a gasoline car driving 20-25 kilometers/12-15 miles. The Mistral base is also open source and trained on non-proprietary data.
 
 Example prompts:
 
@@ -86,6 +81,21 @@ I'm looking for an efficient Python script to output prime numbers. Can you help
 Estoy desarrollando una REST API con Nodejs, y estoy tratando de aplicar algún sistema de seguridad, ya sea con tokens o algo similar, me puedes ayudar?<|im_end|>
 <|im_start|>assistant
 ```
+</details>
+<details><summary>
+
+
+#### Codeninja 1.0 OpenChat-7b<hr>
+</summary>
+
+> A 7 billion-parameter coding model based on OpenChat. There are over 400,000 coding instructions, most of which are synthetic or produced in-house by the dataset creators. It can write in languages like Python, C, C++, Rust, Java, JavaScript, and it has a large context window size to help understand project-level code.
+
+Example prompt:
+
+```
+GPT4 Correct User: Hello<|end_of_turn|>GPT4 Correct Assistant: Hi<|end_of_turn|>GPT4 Correct User: How are you today?<|end_of_turn|>GPT4 Correct Assistant:
+```
+
 </details>
 <details><summary>
 
@@ -123,8 +133,8 @@ Explain in a sentence in Telugu what is backpropagation in neural networks.
 #### Pygmalion 2 <hr>
 </summary>
 
-> A model of 7 billion parameters based on Llama2 for writing and role-playing by [PygmalionAI](https://github.com/PygmalionAI).
-The data was trained by volunteer role-players. An example system prompt looks like this:
+> A model of 7-billion-parameters based on Llama2 for writing and role-playing by [PygmalionAI](https://github.com/PygmalionAI).
+The data was collected and trained by volunteer role-players expressly for roleplaying. An example system prompt looks like this:
 
 ```
 <|system|>Enter RP mode. Pretend to be {{char}} whose persona follows:
@@ -158,3 +168,5 @@ Laura De Farnese's Persona: *Laura De Farnese gracefully brushes a strand of her
 
 [Contact us on our discord](https://discord.gg/RYaJw9mPPe)
 [or on huggingface!](https://huggingface.co/darkshapes)
+
+If we're mistaken on our facts please let us know!
