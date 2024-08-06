@@ -34,11 +34,11 @@
 ###### Are AI models learning from my interactions?
 </summary>
 
-> Since it is so resource intensive, most people don't have the hardware (or hundreds of thousands of interactions) at home required to train full-size base models. The models that can run on consumer hardware are checkpoints, often lowered in bit size just to be able to run. The data is frozen in time and it can't be added or subtracted from. You can't train them just from using them. They're stupid.
+> Since it is so resource intensive, most people don't have the hardware (or hundreds of thousands of interactions) at home required to train full-size base models. The models that can run on consumer hardware are checkpoints, often lowered in bit size just to be able to run. The data is frozen in time and it can't be added or subtracted from. You can't train them just from using them. They're too stupid.
 
-If you *wanted* to train a model, or fine tune an existing checkpoint, you might be able to, but it would require a lot of science. Graduate students of data computing fields might attempt it and succeed, for example.
+> If you *wanted* to train a model, or fine tune an existing checkpoint, you might be able to, but it would require a lot of science. Graduate students of data computing fields might attempt it and succeed, for example.
 
-If you interact with models online this kind of assurance is not guaranteed. A great deal of data is harvested from interactions with AI. We like offline work for this reas.
+> This doesn't apply if you use services online. A great deal of data is harvested from interactions with AI. We like offline work for this reason.
 
 </details>
 <details><summary>
@@ -46,11 +46,11 @@ If you interact with models online this kind of assurance is not guaranteed. A g
 ###### Is AI copying me, or making its own decisions?
 </summary>
 
-> No. AI responses are just numbers that are calculated to reflect the statistical likelihood of human preference which are then converted from abstractions into content we understand. In other words, **AI has no 'idea' of what it is showing you, only a probability of numbers being considered **'correct'**. It does not copy and paste anything - verbatim, or even stitched together - it only _weighs_ the likelihood of a success where the human likes the output.
+> **No**. Emphatically. AI responses are just numbers that are calculated to reflect the statistical likelihood of human preference which are then converted from abstractions into content we understand. In other words, **AI has no 'idea' of what it is showing you, only a probability of numbers being considered _'correct'_**. It does not copy and paste anything - verbatim, or even stitched together - it only _weighs_ the likelihood of a success where the human likes the output.
 
-Of course, this doesn't stop a user from maliciously tasking AI in order to commit plagiarism, make false claims, and deceive others into believing it is real. This is why we believe it is important to understand what AI output looks like.
+> Of course, this doesn't stop a user (or potentially a model creator) from maliciously tasking AI in order to commit plagiarism, make false claims, and deceive others into believing it is real. This is why we believe it is important to understand what AI output looks like.
 
-Surprise, its only us humans doing bad things!
+> Surprise, its only us humans doing bad things!
 
 </details><hr>
 </details>
