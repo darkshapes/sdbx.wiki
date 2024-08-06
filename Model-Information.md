@@ -1,6 +1,6 @@
 <details><summary>
 
-### Expand to read the basics on AI Models <hr>
+### Expand to read basics info on AI Models <hr>
 </summary>
 
 <details><summary>
