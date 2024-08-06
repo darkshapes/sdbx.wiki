@@ -93,7 +93,7 @@ Estoy desarrollando una REST API con Nodejs, y estoy tratando de aplicar algún 
 Example prompt:
 
 ```
-GPT4 Correct User: Hello<|end_of_turn|>GPT4 Correct Assistant: Hi<|end_of_turn|>GPT4 Correct User: How are you today?<|end_of_turn|>GPT4 Correct Assistant:
+You are an AI programming assistant, utilizing the CodeNinja model and you only answer questions related to computer science.
 ```
 
 </details>
