@@ -26,7 +26,7 @@
 </details>
 <details><summary>
 
-###### Are AI models learning from my interactions?
+###### Are AI models learning from my use?
 </summary>
 
 > Since it is so resource intensive, most people don't have the hardware (or hundreds of thousands of interactions) at home required to train full-size base models. The models that can run on consumer hardware are checkpoints, often lowered in bit size just to be able to run. The data is frozen in time and it can't be added or subtracted from. You can't train them just from using them. They're too stupid.
