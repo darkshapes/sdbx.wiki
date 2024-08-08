@@ -62,6 +62,25 @@
 
 <details><summary>
 
+#### Aya 23 8b<hr>
+</summary>
+
+> An 8-billion-parameter model by Cohere/CohereForAI that speaks 23 different languages. A blend of original models Command-R and Aya 101. Datasets were all developed in-house by natural speakers and very thoroughly documented [here](https://arxiv.org/abs/2402.06619).
+
+Example Prompts:
+
+```
+Translate to English: Aya cok dilli bir dil modelidir
+```
+```
+भारत में इतनी सारी भाषाएँ क्यों हैं?
+```
+```
+Anneme onu ne kadar sevdiğimi anlatan bir mektup yaz
+```
+</details>
+<details><summary>
+
 #### Mistral 7B OpenOrca-OAsst<hr>
 </summary>
 
@@ -72,14 +91,10 @@ The process to trim this model to size was completed on 8 A6000 GPUs for 62 hour
 Example prompts:
 
 ```
-<|im_start|>user
-I'm looking for an efficient Python script to output prime numbers. Can you help me out? I'm interested in a script that can handle large numbers and output them quickly. Also, it would be great if the script could take a range of numbers as input and output all the prime numbers within that range. Can you generate a script that fits these requirements? Thanks!<|im_end|>
-<|im_start|>assistant
+I'm looking for an efficient Python script to output prime numbers. Can you help me out? I'm interested in a script that can handle large numbers and output them quickly. Also, it would be great if the script could take a range of numbers as input and output all the prime numbers within that range. Can you generate a script that fits these requirements? Thanks!
 ```
 ```
-<|im_start|>user
-Estoy desarrollando una REST API con Nodejs, y estoy tratando de aplicar algún sistema de seguridad, ya sea con tokens o algo similar, me puedes ayudar?<|im_end|>
-<|im_start|>assistant
+Estoy desarrollando una REST API con Nodejs, y estoy tratando de aplicar algún sistema de seguridad, ya sea con tokens o algo similar, me puedes ayudar?
 ```
 </details>
 <details><summary>
