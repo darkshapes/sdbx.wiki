@@ -1,11 +1,5 @@
 <div align="center">
 
-##### Can Artificial Intelligence be a good thing?
-##### Can Machine Learning come from a place of hope?
-##### Can software come from a place of healing?
-##### Can opposition beget construction and unity?
-##### Can we do better?
-#
 ![A logo declaring the project name with an icon beside it. On the left is a vector drawing of 'The anomaly', which is a strange shape, sort of like a black hole, that creates a 4-dimensional box from the empty space within it. Thin and modern lettering spells "SHADOWBOX' to the right.](https://github.com/user-attachments/assets/fbc03eec-8f81-4568-91e0-5a0f6961f08c)
 </div>
 
