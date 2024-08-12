@@ -1,6 +1,6 @@
 <details><summary>
   
-## 为 Shadowbox 做出贡献
+#### 为 Shadowbox 做出贡献
 </summary>
 
 在我們的空間裡，我們期望你最小化偏見和壞處並且以慎重、有道德感和責任來行事。一個平衡的系統，它既能執行又好看，是為創作者和使用者之間提供了利益；一個透明且負責任的系統，它服務於所有人類。這樣的力量永遠應該成為機器學習的推動力。 以此思考，任何人都可以參與。回報是生命的持續者。回报方式包括：
@@ -19,7 +19,7 @@
 
 <details><summary>
   
-## Вклад в Shadowbox
+#### Вклад в Shadowbox
 </summary>
 
 В наших пространствах мы ожидаем, что вы сведете к минимуму предвзятость и вред и будете действовать вдумчиво с совестью и подотчетностью. Сбалансированная система, которая хорошо работает и выглядит, служит интересам как создателей, так и пользователей; прозрачная и ответственная система служит всему человечеству. Пусть это навсегда останется движущей силой машинного обучения.
@@ -40,7 +40,7 @@
 
 <details><summary>
   
-## Contribuir a Shadowbox
+#### Contribuir a Shadowbox
 </summary>
 
 En nuestros espacios, esperamos que minimices los prejuicios y el daño y actúes cuidadosamente con conciencia y responsabilidad. Un sistema equilibrado que funciona y se ve bien sirve a los intereses tanto de los creadores como de los usuarios; un sistema transparente y responsable sirve a toda la humanidad. Que esta sea para siempre la fuerza impulsora del aprendizaje automático.
@@ -61,7 +61,7 @@ Sé breve y amable. Utiliza términos sencillos siempre que sea posible. Se perm
 
 <details><summary>
   
-## Contribuer à Shadowbox
+#### Contribuer à Shadowbox
 </summary>
 
 Dans nos espaces, nous attendons de vous que vous réduisiez au minimum les préjugés et les préjudices et que vous agissiez de manière réfléchie avec conscience et responsabilité. Un système équilibré qui fonctionne et qui a fière allure sert à la fois les intérêts des créateurs et des utilisateurs ; un système transparent et responsable sert toute l'humanité. Que cela soit à jamais la force motrice de l'apprentissage automatique.
@@ -82,7 +82,7 @@ Soyez bref et gentil. Utilisez des termes simples dans la mesure du possible. To
 
 <details><summary>
   
-## Contributing to Shadowbox
+#### Contributing to Shadowbox
 </summary>
 
 In our spaces, we expect you to minimise bias and harm and act thoughtfully with conscience and accountability. A balanced system that performs and looks good serves the interest of both creators and users; a transparent and responsible system serves all humanity. May this forever be the driving force behind Machine Learning.
