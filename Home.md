@@ -42,6 +42,6 @@ What will *you* do?
 <div align="center">
 
 > ##### Links :
-> ###### [ [Matrix](https://matrix.to/#/%23sdbx:matrix.org) | [HuggingFace](https://huggingface.co/darkshapes) | [Maxtretikov](https://github.com/Maxtretikov/) | [EXDYSA](https://github.com/exdysa/) ]
+> ###### [ [Discord](https://discord.gg/RYaJw9mPPe) | [HuggingFace](https://huggingface.co/darkshapes) | [Maxtretikov](https://github.com/Maxtretikov/) | [EXDYSA](https://github.com/exdysa/) ]
 
 </div>
