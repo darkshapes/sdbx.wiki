@@ -103,17 +103,17 @@ Laura De Farnese's Persona: *Laura De Farnese gracefully brushes a strand of her
 </details>
 
 ##### You can find our curated collection of models at [https://huggingface.co/darkshapes](https://huggingface.co/darkshapes)
-##### If you have made a model that isn't on this list and fits the following criteria, we'd love to add you!
+##### If you have made or found a model that isn't on this list and fits the following criteria, we'd love to hear about it!
 
 ###### Essential model attributes for inclusion:
 
 - [x] **Sized or quantized (or able to be) for home computing requirements**
-- [x] **Open-source code available**
-- [x] **No Scraped Datasets**
+- [x] **Open-source code/weights available**
 
 ###### Encouraged model attributes for inclusion:
 
 - [x] Multilingual
+- [x] **No Scraped Datasets**
 - [x] Carbon emissions data
 - [x] Training specifics
 - [x] Admission and documentation of bias
