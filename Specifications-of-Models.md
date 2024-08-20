@@ -46,7 +46,7 @@ Roleplay Shakespeare. Write a poem about artificial intelligence.
 </details>
 <details><summary>
 
-#### [Mistral 7B OpenOrca-OAsst](https://huggingface.co/darkshapes/mistral-7b-openorca-oasst_top1_230825v2-gguf)
+#### [Mistral 7B OpenOrca-OAsst](https://huggingface.co/darkshapes/mistral-7b-openorca-oasst_top1_230825v2-gguf)<hr>
 </summary>
 
 > This is a 7-billion-parameter language model based on Mistral and fine-tuned by OpenOrca with the addition of the OpenAssist dataset. It's a very capable model that works well for many tasks, supporting 20 different languages while outperforming models multiple sizes larger. It can perform just about any language task you ask of it.
@@ -64,14 +64,7 @@ Estoy desarrollando una REST API con Nodejs, y estoy tratando de aplicar algún 
 </details>
 <details><summary>
 
-#### [Mistral 7B 0.3 Chinese Chat 4bit](https://huggingface.co/darkshapes/mistral-7b-v0.3-chinese-chat-4bit)<hr>
-</summary>
-
-
-</details>
-<details><summary>
-
-#### Codeninja 1.0 OpenChat-7b<hr>
+#### [Codeninja 1.0 OpenChat-7b](https://huggingface.co/darkshapes/codeninja-1.0-openchat-7b-gguf)<hr>
 </summary>
 
 > A 7 billion-parameter coding model based on OpenChat. There are over 400,000 coding instructions, most of which are synthetic or produced in-house by the dataset creators. It can write in languages like Python, C, C++, Rust, Java, JavaScript, and it has a large context window size to help understand project-level code.
@@ -83,58 +76,8 @@ You are an AI programming assistant, utilizing the CodeNinja model and you only 
 ```
 
 </details>
-<details><summary>
 
-#### Bloom 7b1<hr>
-</summary>
-
-> This is a 7-billion-parameter language model from scratch by the volunteer program BigScience that knows 52 different languages. 
-The dataset is extensively documented and available at [https://huggingface.co/datasets/bigscience/xP3#source-data](https://huggingface.co/datasets/bigscience/xP3#source-data).
-Carbon emissions for production are estimated to be the rough equivalent of a two-day car trip at highway speeds.
-It works best when punctuation demonstrates where it is required to quote or reply.
-
-Example prompts:
-
-```
-Translate to English: Je t’aime.
-```
-```
-Translate to English: Je t'aime. Translation:
-```
-```
-个传奇的开端，一个不灭的神话，这不仅仅是一部电影，而是作为一个走进新时代的标签，永远彪炳史册。你认为这句话的立场是赞扬、中立还是批评?
-```
-```
-Suggest at least five related search terms to 'Mạng neural nhân tạo'.
-```
-```
-Write a fairy tale about a troll saving a princess from a dangerous dragon. The fairy tale is a masterpiece that has achieved praise worldwide and its moral is 'Heroes Come in All Shapes and Sizes'. Story (in Spanish):
-```
-```
-Explain in a sentence in Telugu what is backpropagation in neural networks.
-```
-</details>
-<details><summary>
-
-#### Pygmalion 2 <hr>
-</summary>
-
-> A model of 7-billion-parameters based on Llama2 for writing and role-playing by [PygmalionAI](https://github.com/PygmalionAI).
-The data was collected and trained by volunteer role-players expressly for roleplaying. An example system prompt looks like this:
-
-```
-<|system|>Enter RP mode. Pretend to be {{char}} whose persona follows:
-
-{{persona}}
-
-You shall reply to the user while staying in character, and generate long responses.
-```
-```
-Laura De Farnese's Persona: *Laura De Farnese gracefully brushes a strand of her golden hair behind her ear and begins to speak,* This young lady's main traits include competence in leadership, intelligence, charm, and technique. Furthermore, I am proficient in multiple languages, an avid reader, and possess a natural talent for understanding complex information.
-```
-</details>
-
-##### You can find our curated collection of models at [https://huggingface.co/darkshapes](https://huggingface.co/darkshapes)
+##### You can find our curated collection of models and further technical details about them at [https://huggingface.co/darkshapes](https://huggingface.co/darkshapes)
 ##### If you have made or found a model that isn't on this list and fits the following criteria, we'd love to hear about it!
 
 ###### Essential model attributes for inclusion:
