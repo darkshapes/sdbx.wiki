@@ -1,7 +1,13 @@
-
 <details><summary>
 
-#### Aya 23 8b<hr>
+#### [Suzume Llama 3 8B Orpo Borda](https://huggingface.co/darkshapes/suzume-llama-3-8B-multilingual-orpo-borda-top25-gguf)<hr>
+</summary>
+
+
+</details>
+<details><summary>
+
+#### [Aya 23 8b](https://huggingface.co/darkshapes/aya-23-8b-gguf)<hr>
 </summary>
 
 > An 8-billion-parameter model by Cohere/CohereForAI that speaks 23 different languages. A blend of original models Command-R and Aya 101. Datasets were all developed in-house by natural speakers and very thoroughly documented [here](https://arxiv.org/abs/2402.06619).
@@ -20,7 +26,27 @@ Anneme onu ne kadar sevdiğimi anlatan bir mektup yaz
 </details>
 <details><summary>
 
-#### Mistral 7B OpenOrca-OAsst<hr>
+#### [Mistral 7B v0.3 Chinese Chat](https://huggingface.co/darkshapes/mistral-7b-v0.3-chinese-chat-4bit)<hr>
+</summary>
+
+> A 7-billion-parameter language model based on Mistral Instruct and Orpo fine-tuned especially for Chinese & English use. Performs better than the OpenOrca model in both languages. Excels in mathematics, roleplay, tool control, coding, and translation tasks.
+
+Example Prompts:
+
+```
+简要地介绍一下什么是机器学习
+```
+```
+扮演诸葛亮用文言文与我对话，听懂了吗？
+```
+```
+Roleplay Shakespeare. Write a poem about artificial intelligence.
+```
+
+</details>
+<details><summary>
+
+#### [Mistral 7B OpenOrca-OAsst](https://huggingface.co/darkshapes/mistral-7b-openorca-oasst_top1_230825v2-gguf)
 </summary>
 
 > This is a 7-billion-parameter language model based on Mistral and fine-tuned by OpenOrca with the addition of the OpenAssist dataset. It's a very capable model that works well for many tasks, supporting 20 different languages while outperforming models multiple sizes larger. It can perform just about any language task you ask of it.
@@ -38,6 +64,12 @@ Estoy desarrollando una REST API con Nodejs, y estoy tratando de aplicar algún 
 </details>
 <details><summary>
 
+#### [Mistral 7B 0.3 Chinese Chat 4bit](https://huggingface.co/darkshapes/mistral-7b-v0.3-chinese-chat-4bit)<hr>
+</summary>
+
+
+</details>
+<details><summary>
 
 #### Codeninja 1.0 OpenChat-7b<hr>
 </summary>
