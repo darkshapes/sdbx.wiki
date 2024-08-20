@@ -3,8 +3,16 @@
 #### [Suzume Llama 3 8B Orpo Borda](https://huggingface.co/darkshapes/suzume-llama-3-8B-multilingual-orpo-borda-top25-gguf)<hr>
 </summary>
 
+> 8-billion parameter model by Japanese firm lightblue and trained on openchat and in-house datasets on a Meta Llama 3 base. While we don't agree with Meta's datasets, lightblue has done an excellent job in being forthcoming about their sources and training that we think eclipses Meta's efforts and shouldn't be ignored. This model has excellent multilingual performance, speaking over 7 language and much more in practice, while exceeding the performance of more recent models of considerably larger size.
 
+Example prompts:
+
+```
+Bonjour!
+```
 </details>
+
+
 <details><summary>
 
 #### [Aya 23 8b](https://huggingface.co/darkshapes/aya-23-8b-gguf)<hr>
@@ -12,7 +20,7 @@
 
 > An 8-billion-parameter model by Cohere/CohereForAI that speaks 23 different languages. A blend of original models Command-R and Aya 101. Datasets were all developed in-house by natural speakers and very thoroughly documented [here](https://arxiv.org/abs/2402.06619).
 
-Example Prompts:
+Example prompts:
 
 ```
 Translate to English: Aya cok dilli bir dil modelidir
@@ -31,7 +39,7 @@ Anneme onu ne kadar sevdiğimi anlatan bir mektup yaz
 
 > A 7-billion-parameter language model based on Mistral Instruct and Orpo fine-tuned especially for Chinese & English use. Performs better than the OpenOrca model in both languages. Excels in mathematics, roleplay, tool control, coding, and translation tasks.
 
-Example Prompts:
+Example prompts:
 
 ```
 简要地介绍一下什么是机器学习
@@ -84,11 +92,12 @@ You are an AI programming assistant, utilizing the CodeNinja model and you only 
 
 - [x] **Sized or quantized (or able to be) for home computing requirements**
 - [x] **Open-source code/weights available**
+- [x] **No Scraped Fine-Tune Datasets**
 
 ###### Encouraged model attributes for inclusion:
 
 - [x] Multilingual
-- [x] **No Scraped Datasets**
+- [x] **No Scraped Pre-Train Datasets**
 - [x] Carbon emissions data
 - [x] Training specifics
 - [x] Admission and documentation of bias
