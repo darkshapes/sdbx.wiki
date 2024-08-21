@@ -6,10 +6,19 @@
   >
   > #### For sdbx : 
   > Be sure to run these commands in a terminal environment prepped by your compilers of choice (gcc, Visual Studio Code).
-  > #### Install prerequisites (optionally, [poetry](https://python-poetry.org/docs/#installing-with-pipx))
+  > #### Install prerequisites
   > ```
   > python3 -m venv .venv_dev
-  > pip install --upgrade packaging setuptools wheel ninja twine
+  > ```
+  > Linux & MacOS :
+  > ```
+  > source .venv_deb\bin\activate
+  > ```
+  > Windows :
+  > ```
+  > .venv_deb/Scripts/activate
+  > ```
+  > pip install --upgrade packaging wheel ninja twine
   > ```
   > #### Install xformers
   > ```
@@ -38,6 +47,7 @@
   > ```
   > git clone https://github.com/darkshapes/sdbx
   > ```
+  > Enable the venv
 
   > #### For singularity :
   > ```
@@ -50,7 +60,7 @@
   > bun install
   > bun run dev
   > ```
-  >
+  > Replace `bun` with `npm` if you use node.js.
 
   ### Happy Hacking!
 
