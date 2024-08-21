@@ -1,6 +1,5 @@
-- >  ### Review the `CONTRIBUTING.md` documentation 
+- >  ### Review the [Contributing documentation ](https://github.com/darkshapes/sdbx/wiki/How-to-Contribute)
   > This will help you understand our project's guidelines and what you might enjoy helping with.
-  > [CONTRIBUTING.md](https://github.com/darkshapes/singularity/blob/170209d99430315406102e8329e24dd01df9e5c7/CONTRIBUTING.md)
   >
   ##
 - > ### Install any build tools you may need.
