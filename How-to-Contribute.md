@@ -102,4 +102,4 @@ Be brief and be kind. Use simple terms where possible. All languages are permitt
 </details>
 
 加入我們：/ Присоединяйтесь к нам: / Únete a nosotros: / Rejoignez-nous : / Join us:
-https://matrix.to/#/%23sdbx:matrix.org
+https://discord.gg/RYaJw9mPPe
