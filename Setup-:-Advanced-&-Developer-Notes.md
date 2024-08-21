@@ -9,14 +9,15 @@
   > ```
   > python3 -m venv .venv_dev
   > ```
-  > Linux & MacOS :
-  > ```
-  > source .venv_deb\bin\activate
-  > ```
-  > Windows :
-  > ```
-  > .venv_deb/Scripts/activate
-  > ```
+  > Enable the venv :
+  >> Linux & MacOS :
+  >> ```
+  >> source .venv_dev\bin\activate
+  >> ```
+  >> Windows :
+  >> ```
+  >> .venv_dev/Scripts/activate
+  >> ```
   > #### Install prerequisites
   > ```
   > pip install --upgrade packaging wheel ninja twine
@@ -48,7 +49,7 @@
   > ```
   > git clone https://github.com/darkshapes/sdbx
   > ```
-  > Enable the venv
+  >
 
   > #### For singularity :
   > ```
