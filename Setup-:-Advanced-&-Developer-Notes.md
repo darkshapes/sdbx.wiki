@@ -1,3 +1,5 @@
+### We code a majority of things in Python (sdbx) and React Flow/Typescript/JS (singularity). Feel free to skill up or guide by example!
+
 - >  ### Review the [Contributing documentation ](https://github.com/darkshapes/sdbx/wiki/How-to-Contribute)
   > This will help you understand our project's guidelines and what you might enjoy helping with.
   >
