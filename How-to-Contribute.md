@@ -96,7 +96,7 @@ Any are welcome to contribute thoughtfully with conscience and accountability. I
 - Helping us find and fix bugs, or testing our fixes afterwards.
 - Using our software and letting us know you've enjoyed what we've made!
 
-Be brief and be kind. Use simple terms where possible. All languages are permitted, though Russian, Spanish, French, Mandarin Chinese and English are preferred.
+Be brief and be kind. Use simple terms where possible. We code a majority of things in Python and React Flow/Typescript. All languages are permitted, though Russian, Spanish, French, Mandarin Chinese and English are preferred.
 </details>
 
 [Link to Developer Setup Instructions](https://github.com/darkshapes/sdbx/wiki/Setup-:-Advanced-&-Developer-Notes) 
