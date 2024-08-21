@@ -6,7 +6,6 @@
   >
   > #### For sdbx : 
   > Be sure to run these commands in a terminal environment prepped by your compilers of choice (gcc, Visual Studio Code).
-  > #### Install prerequisites
   > ```
   > python3 -m venv .venv_dev
   > ```
@@ -17,6 +16,8 @@
   > Windows :
   > ```
   > .venv_deb/Scripts/activate
+  > ```
+  > #### Install prerequisites
   > ```
   > pip install --upgrade packaging wheel ninja twine
   > ```
