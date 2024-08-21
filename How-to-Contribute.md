@@ -101,5 +101,8 @@ With this in mind, any are welcome to contribute. It is reciprocation that susta
 Be brief and be kind. Use simple terms where possible. All languages are permitted, though Russian, Spanish, French, Mandarin Chinese and English are preferred.
 </details>
 
+[Link to Developer Setup Instructions](https://github.com/darkshapes/sdbx/wiki/Setup-:-Advanced-&-Developer-Notes) 
+
 加入我們：/ Присоединяйтесь к нам: / Únete a nosotros: / Rejoignez-nous : / Join us:
+
 https://discord.gg/RYaJw9mPPe
