@@ -80,7 +80,7 @@ Dans cet esprit, tous sont invités à contribuer. C'est la réciprocité qui so
 Soyez bref et gentil. Utilisez des termes simples dans la mesure du possible. Toutes les langues sont autorisées, bien que le russe, l'espagnol, le français, le chinois mandarin et l'anglais soient préférés.
 </details>
 
-<details><summary>
+<details open><summary>
   
 #### Contributing to Shadowbox
 </summary>
