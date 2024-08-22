@@ -1,7 +1,6 @@
 <details><summary>
   
-#### 为 Shadowbox 做出贡献
-</summary>
+#### 为 Shadowbox 做出贡献</summary>
 
 欢迎任何人以良心和责任的方式为我们贡献。互惠是生命之源。以下是一些建议的贡献方式：
 
@@ -15,31 +14,25 @@
 使用我们的软件，并告诉我们你喜欢我们做的内容！
 
 简洁、温和。尽量用简单的语言表达。所有语言都可以，但俄语、西班牙语、法语、中文以及英语会更受欢迎。
-</details>
-<details><summary>
-  
+</details><details><summary>
+
 #### Вклад в Shadowbox
-</summary>
 
-В наших пространствах мы ожидаем, что вы сведете к минимуму предвзятость и вред и будете действовать вдумчиво с совестью и подотчетностью. Сбалансированная система, которая хорошо работает и выглядит, служит интересам как создателей, так и пользователей; прозрачная и ответственная система служит всему человечеству. Пусть это навсегда останется движущей силой машинного обучения.
+Любой желающий вдумчиво внести свой вклад с совестью и подотчетностью. Это взаимность, которая поддерживает жизнь. Отдайте назад:
 
-Имея это в виду, любой желающие могут внести свой вклад. Именно взаимность поддерживает жизнь. Это взаимность. Верните:
+- Обмен позитивным опытом с Shadowbox в общедоступной сети.
+- Указывая на неловкие переводы в Shadowbox и предлагая редактирования.
+- Записывая себя, используя Shadowbox, чтобы поделиться с нами.
+- Описание, рисование, воспроизведение или кодирование новой функции или расширение для Shadowbox.
+- Написание или запись передачи с участием Shadowbox.
+- Ответы на вопросы пользователей Shadowbox в дискуссионном совете.
+- Помогает нам находить и исправлять ошибки или тестировать наши исправления.
+- Используя наше программное обеспечение и давая нам знать, что вам понравилось то, что мы сделали!
 
-- Обмен положительным опытом работы с Shadowbox в общедоступном Интернете.
-- Указание неудобных переводов в Shadowbox и предложение редактирования.
-- Делайте заметки или записывайте себя с помощью Shadowbox, чтобы поделиться с нами.
-- Описание, рисование, воспроизведение или кодирование новой функции или расширения для Shadowbox.
-- Написание или запись практической трансляции с использованием Shadowbox.
-- Ответы на вопросы пользователей Shadowbox на доске обсуждений.
-- Помочь нам найти и исправить ошибки или проверить, что наши исправления работают после этого.
-- Используя наше программное обеспечение и сообщая нам, что вам понравилось то, что мы сделали!
-
-Будьте краткими и добрыми. Используйте простые термины, где это возможно. Допускаются все языки, хотя предпочтение отдается русскому, испанскому, французскому, китайскому китайскому и английскому.
-</details>
-<details><summary>
+Будьте краткими и добрыми. Используйте простые термины, где это возможно. Мы кодируем большинство вещей в Python и React Flow/Typescript. Все языки разрешены, хотя предпочтительными являются русский, испанский, французский, китайский и английский.
+</details><details><summary>
   
-#### Contribuir a Shadowbox
-</summary>
+#### Contribuir a Shadowbox</summary>
 
 En nuestros espacios, esperamos que minimices los prejuicios y el daño y actúes cuidadosamente con conciencia y responsabilidad. Un sistema equilibrado que funciona y se ve bien sirve a los intereses tanto de los creadores como de los usuarios; un sistema transparente y responsable sirve a toda la humanidad. Que esta sea para siempre la fuerza impulsora del aprendizaje automático.
 
@@ -55,11 +48,25 @@ Con esto en mente, cualquiera puede contribuir. Es la reciprocidad la que sostie
 - ¡Usar nuestro software y hacernos saber que has disfrutado de lo que hemos hecho!
 
 Sé breve y amable. Utiliza términos sencillos siempre que sea posible. Se permiten todos los idiomas, aunque se prefiere el ruso, el español, el francés, el chino mandarín y el inglés.
-</details>
-<details><summary>
-  
-#### Contribuer à Shadowbox
-</summary>
+</details><details><summary>
+
+#### Contribuindo para Shadowbox</summary>
+
+Qualquer pessoa é bem-vinda para contribuir com consciência e responsabilidade. É a reciprocação que sustenta a vida. Envie contribuições através das seguintes opções:
+
+- Partilhar uma experiência positiva com Shadowbox na web pública.
+- Apontar traduções estranhas em Shadowbox e sugerir uma edição.
+- Tomando notas ou gravando-se usando Shadowbox para compartilhar conosco.
+- Descrever, desenhar, jogar ou codificar um novo recurso ou extensão para Shadowbox.
+- Escrever ou gravar uma transmissão de como envolver Shadowbox.
+- Responder a perguntas dos usuários do Shadowbox no fórum de discussão.
+- Ajudando-nos a encontrar e corrigir bugs, ou testar nossas correções depois.
+- Usando nosso software e nos deixando saber que você gostou do que fizemos!
+
+Seja breve e gentil. Use termos simples sempre que possível. Nós codificamos a maioria das coisas em Python e React Flow/Typescript. Todos os idiomas são permitidos, embora russo, espanhol, francês, mandarim chinês e inglês sejam preferidos.
+</details><details><summary>
+
+#### Contribuer à Shadowbox</summary>
 
 Tous sont invités à contribuer avec réflexion, conscience et responsabilité. C'est la réciprocité qui nourrit vie. Faites-le par :
 
@@ -74,10 +81,8 @@ Tous sont invités à contribuer avec réflexion, conscience et responsabilité.
 
 Soyez concis et aimables. Utilisez des termes simples lorsque c'est possible. La majorité de nos développements est écrite en Python et React Flow/TypeScript. Tout langage est permis, bien que le russe, l'espagnol, le français, le mandarin chinois et l'anglais soient préférés.
 </details>
-<details open><summary>
-  
+
 #### Contributing to Shadowbox
-</summary>
 
 Any are welcome to contribute thoughtfully with conscience and accountability. It is reciprocation that sustains life. Give back by:
 
@@ -91,7 +96,6 @@ Any are welcome to contribute thoughtfully with conscience and accountability. I
 - Using our software and letting us know you've enjoyed what we've made!
 
 Be brief and be kind. Use simple terms where possible. We code a majority of things in Python and React Flow/Typescript. All languages are permitted, though Russian, Spanish, French, Mandarin Chinese and English are preferred.
-</details>
 
 [Link to Developer Setup Instructions](https://github.com/darkshapes/sdbx/wiki/Setup-:-Advanced-&-Developer-Notes) 
 
