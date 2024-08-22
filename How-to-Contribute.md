@@ -16,7 +16,6 @@
 
 简洁、温和。尽量用简单的语言表达。所有语言都可以，但俄语、西班牙语、法语、中文以及英语会更受欢迎。
 </details>
-
 <details><summary>
   
 #### Вклад в Shadowbox
@@ -37,7 +36,6 @@
 
 Будьте краткими и добрыми. Используйте простые термины, где это возможно. Допускаются все языки, хотя предпочтение отдается русскому, испанскому, французскому, китайскому китайскому и английскому.
 </details>
-
 <details><summary>
   
 #### Contribuir a Shadowbox
@@ -58,28 +56,24 @@ Con esto en mente, cualquiera puede contribuir. Es la reciprocidad la que sostie
 
 Sé breve y amable. Utiliza términos sencillos siempre que sea posible. Se permiten todos los idiomas, aunque se prefiere el ruso, el español, el francés, el chino mandarín y el inglés.
 </details>
-
 <details><summary>
   
 #### Contribuer à Shadowbox
 </summary>
 
-Dans nos espaces, nous attendons de vous que vous réduisiez au minimum les préjugés et les préjudices et que vous agissiez de manière réfléchie avec conscience et responsabilité. Un système équilibré qui fonctionne et qui a fière allure sert à la fois les intérêts des créateurs et des utilisateurs ; un système transparent et responsable sert toute l'humanité. Que cela soit à jamais la force motrice de l'apprentissage automatique.
+Tous sont invités à contribuer avec réflexion, conscience et responsabilité. C'est la réciprocité qui nourrit vie. Faites-le par :
 
-Dans cet esprit, tous sont invités à contribuer. C'est la réciprocité qui soutient la vie. Donnez en retour par :
-
-- Partager une expérience positive avec Shadowbox sur le web public.
-- Signaler des traductions maladroites dans Shadowbox et suggérer une modification.
-- Prendre des notes ou vous enregistrer en utilisant Shadowbox pour les partager avec nous.
-- Description, dessin, lecture ou codage d'une nouvelle fonctionnalité ou d'une nouvelle extension pour Shadowbox.
-- Écrire ou enregistrer une émission explicative impliquant Shadowbox.
+- Partager une expérience positive sur Shadowbox sur le web public.
+- Signaler des traductions maladroites dans Shadowbox et proposer une correction.
+- Prenez des notes ou enregistrez-vous avec Shadowbox pour nous les partager.
+- Décrire, dessiner, jouer, ou coder un nouveau fonctionnement ou extension pour Shadowbox.
+- Faire ou enregistrer un diffusé tutoriel impliquant Shadowbox.
 - Répondre aux questions des utilisateurs de Shadowbox dans le forum de discussion.
-- Nous aider à trouver et à corriger les bogues, ou tester que nos correctifs fonctionnent par la suite.
-- En utilisant notre logiciel et en nous faisant savoir que vous avez apprécié ce que nous avons fait !
+- Aider à trouver et corriger les bugs, ou tester nos corrections après.
+- Utilisez notre logiciel et faites-nous savoir que vous avez apprécié ce que nous avons fait !
 
-Soyez bref et gentil. Utilisez des termes simples dans la mesure du possible. Toutes les langues sont autorisées, bien que le russe, l'espagnol, le français, le chinois mandarin et l'anglais soient préférés.
+Soyez concis et aimables. Utilisez des termes simples lorsque c'est possible. La majorité de nos développements est écrite en Python et React Flow/TypeScript. Tout langage est permis, bien que le russe, l'espagnol, le français, le mandarin chinois et l'anglais soient préférés.
 </details>
-
 <details open><summary>
   
 #### Contributing to Shadowbox
