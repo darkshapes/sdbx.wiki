@@ -20,16 +20,16 @@
   >> ```
   >> .venv_dev/Scripts/activate
   >> ```
-
+  
+> [!NOTE]
+  >
   > #### Optional prerequisites
   > ```
   > pip install --upgrade packaging wheel ninja twine
   > ```
-  > #### Install xformers
   > ```
   > pip install xformers
   > ```
-  > #### Install flash-attention
   > ```
   > pip install flash-attn --no-build-isolation
   > ```
