@@ -34,9 +34,7 @@
   
 #### Contribuir a Shadowbox</summary>
 
-En nuestros espacios, esperamos que minimices los prejuicios y el daño y actúes cuidadosamente con conciencia y responsabilidad. Un sistema equilibrado que funciona y se ve bien sirve a los intereses tanto de los creadores como de los usuarios; un sistema transparente y responsable sirve a toda la humanidad. Que esta sea para siempre la fuerza impulsora del aprendizaje automático.
-
-Con esto en mente, cualquiera puede contribuir. Es la reciprocidad la que sostiene la vida. Devolver por:
+Cualquiera es bienvenido a contribuir cuidadosamente con conciencia y responsabilidad. Es la reciprocidad la que sostiene la vida. Devolver por:
 
 - Compartir una experiencia positiva con Shadowbox en la web pública.
 - Señalar traducciones incómodas en Shadowbox y sugerir una edición.
@@ -44,10 +42,10 @@ Con esto en mente, cualquiera puede contribuir. Es la reciprocidad la que sostie
 - Describir, dibujar, reproducir o codificar una nueva función o extensión para Shadowbox.
 - Escribir o grabar una transmisión instructiva con Shadowbox.
 - Responder a las preguntas de los usuarios de Shadowbox en el panel de discusión.
-- Ayudándonos a encontrar y corregir errores, o probando que nuestras correcciones funcionen después.
+- Ayudándonos a encontrar y corregir errores, o probando nuestras correcciones después.
 - ¡Usar nuestro software y hacernos saber que has disfrutado de lo que hemos hecho!
 
-Sé breve y amable. Utiliza términos sencillos siempre que sea posible. Se permiten todos los idiomas, aunque se prefiere el ruso, el español, el francés, el chino mandarín y el inglés.
+Sé breve y amable. Utiliza términos sencillos siempre que sea posible. Codificamos la mayoría de las cosas en Python y React Flow/Typescript. Se permiten todos los idiomas, aunque se prefiere el ruso, el español, el francés, el chino mandarín y el inglés.
 </details><details><summary>
 
 #### Contribuindo para Shadowbox</summary>
