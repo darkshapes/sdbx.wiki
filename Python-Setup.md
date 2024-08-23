@@ -1,22 +1,21 @@
 <a name="python" />
 
+> [!TIP]
+>
+> We recommend running this command from an easy to remember location while avoiding `/home`, `/Program Files`, `/Windows`, and other protected directories.
+##
    >
 1. > ### Create a virtual environment in your current directory
    >
    >   ##
+   > ```
+   > python3 -m venv .venv
+   > ```
 
 > [!IMPORTANT]
 >
 > *Do not use the same virtual environment as an existing ComfyUI installation.*
 >
-##
-
-> [!TIP]
->
-> We recommend running this command from an easy to remember location while avoiding `/home`, `/Program Files`, `/Windows`, and other protected directories.
-> ```
-> python3 -m venv .venv
-> ```
 ##
 
 
