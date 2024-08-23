@@ -21,7 +21,7 @@
   >> .venv_dev/Scripts/activate
   >> ```
 
-  > #### Install prerequisites
+  > #### Optional prerequisites
   > ```
   > pip install --upgrade packaging wheel ninja twine
   > ```
