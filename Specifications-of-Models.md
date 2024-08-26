@@ -3,7 +3,7 @@
 #### [Suzume Llama 3 8B Orpo Borda](https://huggingface.co/darkshapes/suzume-llama-3-8B-multilingual-orpo-borda-top25-gguf)<hr>
 </summary>
 
-> 8-billion parameter model by Japanese firm lightblue and trained on openchat and in-house datasets on a Meta Llama 3 base. While we don't agree with Meta's datasets, lightblue has done an excellent job in being forthcoming about their sources and training that we think eclipses Meta's efforts and shouldn't be ignored. This model has excellent multilingual performance, speaking over 7 language and much more in practice, while exceeding the performance of more recent models of considerably larger size.
+> 8-billion parameter model by Japanese firm lightblue and trained on openchat and in-house datasets on a Meta Llama 3 base. lightblue has done an excellent job in being forthcoming about their sources and training. This model has excellent multilingual performance, speaking over 7 language and much more in practice, while exceeding the performance of more recent models of considerably larger size.
 
 Example prompts:
 
