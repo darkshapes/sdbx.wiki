@@ -74,3 +74,5 @@
 7. > #### Your browser will open to [127.0.0.1:8188](https://127.0.0.1:8188)
 
 # Done!
+
+[Additional Advanced & Developer Setup](https://github.com/darkshapes/sdbx/wiki/Setup-:-Advanced-&-Developer-Notes)
