@@ -12,40 +12,33 @@
   > python3 -m venv .venv_dev
   > ```
   > Enable the venv :
-  >> Linux & MacOS :
-  >> ```
-  >> source .venv_dev\bin\activate
-  >> ```
-  >> Windows :
-  >> ```
-  >> .venv_dev/Scripts/activate
-  >> ```
+  >  Linux & MacOS :
+  >  ```
+  >  source .venv_dev\bin\activate
+  >  ```
+  >  Windows :
+  >  ```
+  >  .venv_dev/Scripts/activate
+  >  ```
+
+  >  #### For singularity :
+  >  #### Install [Bun](https://bun.sh/) or use [Node.js](https://nodejs.org/)
+  >  ##
   
 > [!NOTE]
-  >
-  > #### Optional prerequisites
-  > ```
-  > pip install --upgrade packaging wheel ninja twine
-  > ```
-  > ```
-  > pip install xformers
-  > ```
-  > ```
-  > pip install flash-attn --no-build-isolation
-  > ```
+>
+> #### Optional sdbx prerequisites
+> ```
+> pip install --upgrade packaging wheel ninja twine
+> ```
+> ```
+> pip install xformers
+> ```
+> ```
+> pip install flash-attn --no-build-isolation
+> ```
 
-  > #### For singularity :
-  > #### Install [Bun](https://bun.sh/) or use Node.js.
-  >
-  > Linux & MacOS :
-  > ```
-  > curl -fsSL https://bun.sh/install | bash
-  > ```
-  > Windows :
-  > ```
-  > powershell -c "irm bun.sh/install.ps1 | iex"
-  > ```
-  ##
+
 
 - > ### Clone the repo to work on, preferably a recent branch.
   > #### For sdbx :
