@@ -1,5 +1,10 @@
 <a name="python" />
 
+> [!IMPORTANT]
+>
+> *Do not use the same virtual environment as an existing ComfyUI or SDWebUI installation.*
+>
+##
 > [!TIP]
 >
 > We recommend running this command from an easy to remember location while avoiding `/home`, `/Program Files`, `/Windows`, and other protected directories.
@@ -11,13 +16,6 @@
    > ```
    > python3 -m venv .venv
    > ```
-
-> [!IMPORTANT]
->
-> *Do not use the same virtual environment as an existing ComfyUI installation.*
->
-##
-
 
 2. > ### Activate the environment
    > ##### - Windows
