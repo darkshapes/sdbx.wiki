@@ -29,7 +29,7 @@
 - Помогает нам находить и исправлять ошибки или тестировать наши исправления.
 - Используя наше программное обеспечение и давая нам знать, что вам понравилось то, что мы сделали!
 
-Будьте краткими и добрыми. Используйте простые термины, где это возможно. Мы кодируем большинство вещей в Python и React Flow/Typescript. Все языки разрешены, хотя предпочтительными являются русский, испанский, французский, китайский и английский.
+Будьте краткими и добрыми. Используйте простые термины, где это возможно. Мы кодируем большинство вещей в Python, React, и Typescript. Все языки разрешены, хотя предпочтительными являются русский, испанский, французский, китайский и английский.
 </details><details><summary>
   
 #### Contribuir a Shadowbox</summary>
@@ -45,7 +45,7 @@ Cualquiera es bienvenido a contribuir cuidadosamente con conciencia y responsabi
 - Ayudándonos a encontrar y corregir errores, o probando nuestras correcciones después.
 - ¡Usar nuestro software y hacernos saber que has disfrutado de lo que hemos hecho!
 
-Sé breve y amable. Utiliza términos sencillos siempre que sea posible. Codificamos la mayoría de las cosas en Python y React Flow/Typescript. Se permiten todos los idiomas, aunque se prefiere el ruso, el español, el francés, el chino mandarín y el inglés.
+Sé breve y amable. Utiliza términos sencillos siempre que sea posible. Codificamos la mayoría de las cosas en Python, React, y Typescript. Se permiten todos los idiomas, aunque se prefiere el ruso, el español, el francés, el chino mandarín y el inglés.
 </details><details><summary>
 
 #### Contribuindo para Shadowbox</summary>
@@ -61,7 +61,7 @@ Qualquer pessoa é bem-vinda para contribuir com consciência e responsabilidade
 - Ajudando-nos a encontrar e corrigir bugs, ou testar nossas correções depois.
 - Usando nosso software e nos deixando saber que você gostou do que fizemos!
 
-Seja breve e gentil. Use termos simples sempre que possível. Nós codificamos a maioria das coisas em Python e React Flow/Typescript. Todos os idiomas são permitidos, embora russo, espanhol, francês, mandarim chinês e inglês sejam preferidos.
+Seja breve e gentil. Use termos simples sempre que possível. Nós codificamos a maioria das coisas em Python, React e Typescript. Todos os idiomas são permitidos, embora russo, espanhol, francês, mandarim chinês e inglês sejam preferidos.
 </details><details><summary>
 
 #### Contribuer à Shadowbox</summary>
@@ -77,7 +77,7 @@ Tous sont invités à contribuer avec réflexion, conscience et responsabilité.
 - Aider à trouver et corriger les bugs, ou tester nos corrections après.
 - Utilisez notre logiciel et faites-nous savoir que vous avez apprécié ce que nous avons fait !
 
-Soyez concis et aimables. Utilisez des termes simples lorsque c'est possible. La majorité de nos développements est écrite en Python et React Flow/TypeScript. Tout langage est permis, bien que le russe, l'espagnol, le français, le mandarin chinois et l'anglais soient préférés.
+Soyez concis et aimables. Utilisez des termes simples lorsque c'est possible. La majorité de nos développements est écrite en Python, React, et TypeScript. Tout langage est permis, bien que le russe, l'espagnol, le français, le mandarin chinois et l'anglais soient préférés.
 </details>
 
 #### Contributing to Shadowbox
@@ -93,7 +93,7 @@ Any are welcome to contribute thoughtfully with conscience and accountability. I
 - Helping us find and fix bugs, or testing our fixes afterwards.
 - Using our software and letting us know you've enjoyed what we've made!
 
-Be brief and be kind. Use simple terms where possible. We code a majority of things in Python and React Flow/Typescript. All languages are permitted, though Russian, Spanish, French, Mandarin Chinese and English are preferred.
+Be brief and be kind. Use simple terms where possible. We code a majority of things in Python, React, and Typescript. All languages are permitted, though Russian, Spanish, French, Mandarin Chinese and English are preferred.
 
 [Link to Developer Setup Instructions](https://github.com/darkshapes/sdbx/wiki/Setup-:-Advanced-&-Developer-Notes) 
 
