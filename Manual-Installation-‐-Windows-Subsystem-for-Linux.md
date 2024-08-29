@@ -24,7 +24,7 @@
    > ```
 3. > #### i. [Download And Install Ubuntu LTS for WSL](https://learn.microsoft.com/en-us/windows/wsl/install-manual#downloading-distributions) 
    > ##### OR 
-3. > #### ii. Download and Install Ubuntu LTS with Windows Subsystem for Linux from Command Line
+   > #### ii. Download and Install Ubuntu LTS with Windows Subsystem for Linux from Command Line
    > ```
    > wsl --install -d Ubuntu --web-download
    > ```
@@ -49,7 +49,7 @@
       > wget https://developer.download.nvidia.com/compute/cuda/repos/wsl-ubuntu/x86_64/cuda-keyring_1.1-1_all.deb
       >  ```
       > **OR**
-   1. > #### ii. Add NVIDIA to your repository sources
+      > #### ii. Add NVIDIA to your repository sources
       > ```
       > sudo 'echo "http://developer.download.nvidia.com/compute/cuda/repos/wsl-ubuntu/x86_64 /" > /etc/apt/sources.list.d/cuda.list'
       > ```
