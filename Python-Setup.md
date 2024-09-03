@@ -54,7 +54,7 @@
 
 4. > #### Once PyTorch and Friends are installed, clone the 'sdbx' repo to install Shadowbox to your current directory.
    > ```
-   >  git clone -b feat/updated-cli https://github.com/darkshapes/sdbx/
+   >  git clone -b x/node-buildout https://github.com/darkshapes/sdbx/
    >  ```
    > ##
    
