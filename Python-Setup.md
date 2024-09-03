@@ -31,7 +31,7 @@
 3. > ### Install PyTorch
    > ###### - NVIDIA: 
    > ```
-   > pip3 install torch==2.3.0+cu121 torchvision torchaudio --index-url=https://download.pytorch.org/whl/cu121
+   > pip install torch==2.3.0+cu121 torchvision torchaudio --index-url=https://download.pytorch.org/whl/cu121
    > ```
    > ###### - AMD Linux: 
    > ```
