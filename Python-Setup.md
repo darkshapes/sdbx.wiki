@@ -14,7 +14,7 @@
    >
    >   ##
    > ```
-   > python3 -m venv .venv
+   > python -m venv .venv
    > ```
 
 2. > ### Activate the environment
