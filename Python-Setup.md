@@ -51,31 +51,35 @@
    > pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cpu
    > ```
    > ##
+4. > ### Install xformers
+   > ```
+   > pip install xformers --index-url https://download.pytorch.org/whl/xformers/
+   > ```
 
    <a name="singularity" />
 
 ### Shadowbox
 
-4. > #### Once PyTorch and Friends are installed, clone the 'sdbx' repo to install Shadowbox to your current directory.
+5. > #### Once PyTorch and Friends are installed, clone the 'sdbx' repo to install Shadowbox to your current directory.
    > ```
    >  git clone -b x/node-buildout https://github.com/darkshapes/sdbx/
    >  ```
    > ##
    
-5. > #### Install the system
+6. > #### Install the system
    > ```
    > cd sdbx
    > pip install -e .
    > ```
    > ##
 
-6. #### Launch Shadowbox
+7. #### Launch Shadowbox
    > ```
    > sdbx
    > ```
    > ##
    
-7. > #### Your browser will open to [127.0.0.1:8188](https://127.0.0.1:8188)
+   > #### Your browser will open to [127.0.0.1:8188](https://127.0.0.1:8188)
 
 # Done!
 
