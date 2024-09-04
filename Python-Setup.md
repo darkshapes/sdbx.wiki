@@ -12,10 +12,15 @@
    >
 1. > ### Create a virtual environment in your current directory
    >
-   >   ##
    > ```
    > python -m venv .venv
    > ```
+   > OR
+   > 
+   > ```
+   > python3 -m venv .venv
+   > ```
+   >   ##
 
 2. > ### Activate the environment
    > ##### - Windows
@@ -45,10 +50,9 @@
    > ```
    > pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cpu
    > ```
+   > ##
 
-##
-
-<a name="singularity" />
+   <a name="singularity" />
 
 ### Shadowbox
 
