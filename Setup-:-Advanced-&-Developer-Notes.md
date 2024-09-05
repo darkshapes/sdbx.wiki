@@ -32,9 +32,6 @@
 > pip install --upgrade packaging wheel ninja twine
 > ```
 > ```
-> pip install xformers
-> ```
-> ```
 > pip install flash-attn --no-build-isolation
 > ```
 
