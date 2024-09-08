@@ -15,9 +15,6 @@
    > ```
    > python -m venv .venv
    > ```
-   > ```
-   > pip install uv
-   > ```
    >   ##
 
 2. > ### Activate the environment
@@ -43,7 +40,7 @@
    
 4. > #### Install the system
    > ```
-   > uv pip install -e /sdbx
+   > pip install sdbx
    > ```
    > ##
 
