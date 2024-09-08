@@ -15,6 +15,7 @@
    > ```
    > pip install uv
    > ```
+   > ```
    > uv venv .venv
    > ```
    >   ##
