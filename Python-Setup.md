@@ -13,10 +13,10 @@
 1. > ### Create a virtual environment in your current directory
    >
    > ```
+   > python -m venv .venv
+   > ```
+   > ```
    > pip install uv
-   > ```
-   > ```
-   > uv venv .venv
    > ```
    >   ##
 
