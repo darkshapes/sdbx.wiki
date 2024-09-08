@@ -13,12 +13,9 @@
 1. > ### Create a virtual environment in your current directory
    >
    > ```
-   > python -m venv .venv
+   > pip install uv
    > ```
-   > OR
-   > 
-   > ```
-   > python3 -m venv .venv
+   > uv venv .venv
    > ```
    >   ##
 
@@ -33,47 +30,23 @@
    > ```
    > ##
    
-3. > ### Install PyTorch
-   > ###### - NVIDIA: 
-   > ```
-   > pip install torch==2.4.0+cu121 torchvision torchaudio --index-url=https://download.pytorch.org/whl/cu121
-   > ```
-   > ###### - AMD Linux: 
-   > ```
-   > pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/rocm6.0
-   > ```
-   > ###### - AMD Windows:
-   > ``` 
-   > pip install torch-directml
-   > ```
-   > ###### - MacOS/CPU:
-   > ```
-   > pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cpu
-   > ```
-   > ##
-4. > ### Install xformers
-   > ```
-   > pip install xformers --index-url https://download.pytorch.org/whl/xformers/
-   > ```
-
    <a name="singularity" />
 
 ### Shadowbox
 
-5. > #### Once PyTorch and Friends are installed, clone the 'sdbx' repo to install Shadowbox to your current directory.
+3. > #### Clone the 'sdbx' repo to install Shadowbox to your current directory.
    > ```
-   >  git clone -b x/node-buildout https://github.com/darkshapes/sdbx/
+   >  git clone https://github.com/darkshapes/sdbx/
    >  ```
    > ##
    
-6. > #### Install the system
+4. > #### Install the system
    > ```
-   > cd sdbx
-   > pip install -e .
+   > uv pip install -e /sdbx
    > ```
    > ##
 
-7. #### Launch Shadowbox
+5. #### Launch Shadowbox
    > ```
    > sdbx
    > ```
