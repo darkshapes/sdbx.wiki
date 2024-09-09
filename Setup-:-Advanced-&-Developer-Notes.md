@@ -43,6 +43,11 @@
   > git clone https://github.com/darkshapes/sdbx
   > ```
   >
+  > Then install with pip and open your dev copy
+  > ```
+  > pip install -e sdbx
+  > sdbx
+  > ```
 
   > #### For singularity :
   > ```
