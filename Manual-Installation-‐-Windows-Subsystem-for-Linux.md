@@ -60,7 +60,7 @@
       >
    3. > #### Install **CUDA-TOOLKIT**
       > ```
-      > sudo apt-get -y install cuda-toolkit-12-5
+      > sudo apt-get -y install cuda-toolkit-12-1
       > ```
   </details> 
   
