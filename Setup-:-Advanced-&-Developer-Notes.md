@@ -1,4 +1,4 @@
-### We code a majority of things in Python (sdbx) and React Flow/Typescript/JS (singularity). Feel free to skill up or guide by example!
+### You will need Python (sdbx) and React Flow/Typescript/JS (singularity).
 
 - >  ### Review the [Contributing documentation ](https://github.com/darkshapes/sdbx/wiki/How-to-Contribute)
   > This will help you understand our project's guidelines and what you might enjoy helping with.
@@ -16,9 +16,9 @@
   >  ```
   >  source .venv_dev\bin\activate
   >  ```
-  >  Windows :
+  >  Windows (powershell):
   >  ```
-  >  .venv_dev/Scripts/activate
+  >  .venv_dev/Scripts/activate.ps1
   >  ```
 
   >  #### For singularity :
@@ -60,7 +60,7 @@
   > bun install
   > bun run dev
   > ```
-  > Replace `bun` with `npm` if you use node.js.
+  > Replace `bun` with `npm` if you prefer node.js.
 
   ### Happy Hacking!
 
