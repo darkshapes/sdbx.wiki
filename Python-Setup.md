@@ -18,16 +18,21 @@
    >   ##
 
 2. > ### Activate the environment
-   > ##### - Windows
+   > ##### - Windows (powershell)
    > ```
-   > .venv\Scripts\activate
+   > .venv\Scripts\activate.ps1
    > ```
    > ##### - Linux, MacOS and WSL
    > ```
    > source .venv/bin/activate
    > ```
    > ##
-   
+   >
+   > Powershell users may need to elevate permission:
+   > ```
+   > Set-ExecutionPolicy Bypass -Scope Process -Force; .\.venv\Scripts\Activate.ps1
+   > ```
+
    <a name="singularity" />
 
 ### Shadowbox
@@ -54,4 +59,3 @@
 
 # Done!
 
-[Additional Advanced & Developer Setup](https://github.com/darkshapes/sdbx/wiki/Setup-:-Advanced-&-Developer-Notes)
