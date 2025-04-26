@@ -5,16 +5,19 @@
 
 ***
 
-<div align="center">
+<div align="right">
 
-### Shadowbox [[sdbx](https://github.com/darkshapes/sdbx)] [[Singularity](https://github.com/darkshapes/singularity)] [[nnll](https://github.com/darkshapes/nnll)] [[Zodiac](https://github.com/darkshapes/zodiac)]
-</div>
+### Shadowbox <br> [[sdbx - ML server](https://github.com/darkshapes/sdbx)]  <br> [[Singularity - UI client](https://github.com/darkshapes/singularity)] <br> [[nnll - AI library](https://github.com/darkshapes/nnll)] <br> [[Zodiac - Workflow generator](https://github.com/darkshapes/zodiac)]
 
 ##
 
- #### Shadowbox is a suite of free, open-source creative research AI instruments. 
- A modular ML server, UI client, inference library, and workflow generator for personal offline use on consumer-grade hardware.
+Shadowbox is a suite of software<br>
+Free, open-source creative research AI instruments.<br>
+Built for personal, offline use on consumer-grade hardware.<br>
+Modular ML server, UI client, inference library, and workflow generator.<br>
 
-> ###### [ [Discord](https://discord.gg/RYaJw9mPPe) | [HuggingFace](https://huggingface.co/darkshapes) | [Maxtretikov](https://github.com/Maxtretikov/) | [EXDYSA](https://github.com/exdysa/) ]
+##
+
+ ### [ [Discord](https://discord.gg/RYaJw9mPPe) | [HuggingFace](https://huggingface.co/darkshapes) | [Maxtretikov](https://github.com/Maxtretikov/) | [EXDYSA](https://github.com/exdysa/) ]
 
 </div>
