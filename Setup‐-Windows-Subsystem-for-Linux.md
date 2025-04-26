@@ -2,7 +2,7 @@
 
 > [!WARNING]
 >
-> #### Though more AI components are supported by WSL, sometimes these benefits may not compensate for the performance loss of virtualizing. For the best experience, we recommend using the *[Manual Install - Windows instructions](https://github.com/darkshapes/sdbx/wiki/Manual-Installation-%E2%80%90-Windows)*.
+> #### Though more AI components are supported by WSL, sometimes these benefits may not compensate for the performance loss of virtualizing. For the best experience, we recommend using *[Setup : Windows](https://github.com/darkshapes/sdbx/wiki/Manual-Installation-%E2%80%90-Windows)*.
 
 
 > [!TIP]
