@@ -11,8 +11,8 @@
 
 ##
 
-Shadowbox is a suite of modular software<br>
--free, open-source creative research AI instruments<br>
+Shadowbox is a suite of modular software-<br>
+free, open-source creative research AI instruments<br>
 built for personal, offline use on consumer-grade hardware.<br>
 ##
 
