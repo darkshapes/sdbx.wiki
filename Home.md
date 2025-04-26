@@ -7,13 +7,13 @@
 
 <div align="center">
 
-### [ Shadowbox = [sdbx](https://github.com/darkshapes/sdbx) + [singularity](https://github.com/darkshapes/singularity) ]
+### Shadowbox [[sdbx](https://github.com/darkshapes/sdbx)] [[Singularity](https://github.com/darkshapes/singularity)] [[nnll](https://github.com/darkshapes/nnll)] [[Zodiac](https://github.com/darkshapes/zodiac)]
 </div>
 
 ##
 
- #### Shadowbox is a free, open-source creative research AI instrument. 
- A modular ML server, UI client, library, and extension for personal offline use on consumer-grade hardware.
+ #### Shadowbox is a suite of free, open-source creative research AI instruments. 
+ A modular ML server, UI client, inference library, and workflow generator for personal offline use on consumer-grade hardware.
 
 > ###### [ [Discord](https://discord.gg/RYaJw9mPPe) | [HuggingFace](https://huggingface.co/darkshapes) | [Maxtretikov](https://github.com/Maxtretikov/) | [EXDYSA](https://github.com/exdysa/) ]
 
