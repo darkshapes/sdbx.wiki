@@ -1,8 +1,7 @@
-##
-<details open><summary>
 
-## Linux<hr></summary>
-</details>
+<details open><summary> 
+
+## Linux<hr></summary></details>
  
 > ### Linux users should ensure their repository is up to date and all packages are upgraded
 > #### - ***WSL***/Ubuntu/Debian:
