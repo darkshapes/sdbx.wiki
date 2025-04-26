@@ -15,7 +15,7 @@ OR
    > ```
    > xcode-select --install
    > ```
-2. >  ### then follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/Python-Setup#create-a-virtual-environment-in-your-current-directory). 
+2. >  ### then follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/Setup-:-Python). 
    >
 
 
