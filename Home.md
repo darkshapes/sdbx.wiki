@@ -11,11 +11,9 @@
 
 ##
 
-Shadowbox is a suite of software<br>
+Shadowbox is a suite of modular software<br>
 Free, open-source creative research AI instruments.<br>
 Built for personal, offline use on consumer-grade hardware.<br>
-Modular ML server, UI client, inference library, and workflow generator.<br>
-
 ##
 
  ### [ [Discord](https://discord.gg/RYaJw9mPPe) | [HuggingFace](https://huggingface.co/darkshapes) | [Maxtretikov](https://github.com/Maxtretikov/) | [EXDYSA](https://github.com/exdysa/) ]
