@@ -1,9 +1,11 @@
-[ [Home](https://github.com/darkshapes/sdbx/wiki) |
-[Features](https://github.com/darkshapes/sdbx/wiki/Features) |
-[Linux Manual Install](https://github.com/darkshapes/sdbx/wiki/Manual-Installation-%E2%80%90-Linux) |
-[MacOS Manual Install](https://github.com/darkshapes/sdbx/wiki/Manual-Installation-%E2%80%90-MacOS) |
-[Model Information](https://github.com/darkshapes/sdbx/wiki/Model-Information) |
-[Windows Manual Install](https://github.com/darkshapes/sdbx/wiki/Manual-Installation-%E2%80%90-Windows) |
-[Windows Subsystem for Linux Manual-Install](https://github.com/darkshapes/sdbx/wiki/Manual-Installation-%E2%80%90-Windows-Subsystem-for-Linux) |
+[ [Home](https://github.com/darkshapes/sdbx/wiki) ]
+
+[ Setup [Windows](https://github.com/darkshapes/sdbx/wiki/Setup-:-Windows) |
+[MacOS](https://github.com/darkshapes/sdbx/wiki/Setup-:-MacOS) |
+[Linux](https://github.com/darkshapes/sdbx/wiki/Setup-:-Linux) |
+[Python](https://github.com/darkshapes/sdbx/wiki/Setup-:-Python) |
+[Windows Subsystem for Linux](https://github.com/darkshapes/sdbx/wiki/Setup-:-Windows-Subsystem-for-Linux-(WSL)) |
 [Python Setup](https://github.com/darkshapes/sdbx/wiki/Python-Setup) |
-[Setup Advanced-&-Developer-Notes](https://github.com/darkshapes/sdbx/wiki/Setup-:-Advanced-&-Developer-Notes) ]
+[GPU](https://github.com/darkshapes/sdbx/wiki/Setup-:-GPU) |
+[Development](https://github.com/darkshapes/sdbx/wiki/Setup-:-Development)
+]
