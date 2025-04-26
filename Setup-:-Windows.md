@@ -44,7 +44,7 @@
     > ##### ii. choose `Properties` and uncheck the `QuickEdit Mode` box. Hit `OK`.
     > - [ ] QuickEdit Mode
  ##
- > ### then follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/Python-Setup#create-a-virtual-environment-in-your-current-directory). 
+ > ### then follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/Setup-:-Python). 
  ##
   
 </details>
