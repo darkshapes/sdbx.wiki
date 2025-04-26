@@ -1,4 +1,4 @@
-### You will need Python (sdbx) and React Flow/Typescript/JS (singularity).
+### You will need Python (sdbx, nnll, Zodiac), or React Flow/Typescript/JS (Singularity).
 
 - >  ### Review the [Contributing documentation ](https://github.com/darkshapes/sdbx/wiki/How-to-Contribute)
   > This will help you understand our project's guidelines and what you might enjoy helping with.
