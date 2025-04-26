@@ -1,4 +1,4 @@
-[ [Home](https://github.com/darkshapes/sdbx/wiki) | [Contribute](https://github.com/darkshapes/sdbx/wiki/How-to-Contribute)]
+[ [Home](https://github.com/darkshapes/sdbx/wiki) | [Contribute](https://github.com/darkshapes/sdbx/wiki/Contribute)]
 
 [ Setup [Windows](https://github.com/darkshapes/sdbx/wiki/Setup-:-Windows) |
 [MacOS](https://github.com/darkshapes/sdbx/wiki/Setup-:-MacOS) |
