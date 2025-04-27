@@ -53,7 +53,6 @@
   >  Windows powershell:
   >  ```
   >  Set-ExecutionPolicy Bypass -Scope Process -Force; .venv\Scripts\Activate.ps1
-  >
   >  ```
   >  Windows (cmd):
   >  ```
