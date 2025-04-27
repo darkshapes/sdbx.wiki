@@ -9,7 +9,7 @@
   >
   ##
 
-- > Our python tools are set up to use [`uv`](https://github.com/astral-sh/uv#installation). Simply git clone a repo, `cd` into it, then:
+- > Our python tools are set up to use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo, `cd` into it, then:
   > ```
   > uv sync
   > ```
