@@ -129,7 +129,7 @@ OR
 ##
 > [!TIP]
 >
-> We recommend running this command from an easy to remember location while avoiding `/home`, `/Program Files`, `/Windows`, and other protected directories.
+> We recommend running `venv` from an easy to remember location while avoiding `/home`, `/Program Files`, `/Windows`, or other protected directories.
 
 <details open><summary>
 
