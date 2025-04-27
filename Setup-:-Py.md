@@ -12,7 +12,7 @@ uv python install 3.12
 
 Done
 
-## Classic Python Installations
+## Classic Python Installation Method
 
 <details><summary>
 
