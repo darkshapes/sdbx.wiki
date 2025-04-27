@@ -140,7 +140,7 @@ HFHub Cache Only : True
 ```
 
 
-- Zodiac
+### Zodiac CLI Commands
 ```
 zodiac  [-h] [-n] [-t]            = Run Zodiac in the current terminal window
   -h, --help   show this help message and exit
@@ -170,7 +170,7 @@ Up/Down Arrow        : Change option
 ```
 
 
-- nnll
+### nnll CLI commands
 ```
 astra         - Live diagnostic console<br>
 nnll-hash    - Hash the layer metadata from models within a directory and write out to console.<br>
@@ -179,7 +179,7 @@ nnll-find    - Search a local directory of model layer files (HuggingFace🤗 in
 ```
 <br>
 
-Notes about null:
+### Notes about nnll:
 Each module contains 1-5 functions or 1-2 classes and its own test routines. There are multiple ways to integrate nnll into a project (sorted by level of involvement)
 
 - *Recommended* : Add the project as a dependency including only modules that are needed with `"nnll[nnll_04,nnll_16]" @ git+https://github.com/darkshapes/nnll`
