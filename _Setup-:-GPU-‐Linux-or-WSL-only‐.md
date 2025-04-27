@@ -1,5 +1,10 @@
 <details><summary>
 
+  > You will want build tools for this process and a console with your compilers of choice (gcc, Visual Studio Code).  
+  > ```
+  > pip install --upgrade packaging wheel ninja twine
+  > ```
+
    > ### NVIDIA </summary>
    1. > #### i. Get NVIDIA keys
       >  ```
@@ -26,10 +31,15 @@
  <details><summary>
    
 > ### AMD </summary>
- - > #### Please bear with us, We have yet to test this. If you would like to discuss this documentation, add an Issue at the top menu of the page.
+
+ - > #### thorough instructions here https://github.com/vladmandic/sdnext/wiki/AMD-ROCm
 
 </details>
 
+Enabling flash attention>
+> ```
+> pip install flash-attn --no-build-isolation
+> ```
 >
 > ##
 >
