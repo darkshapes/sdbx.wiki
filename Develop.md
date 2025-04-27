@@ -2,6 +2,7 @@
 > We use Python for sdbx, nnll, Zodiac<br>
 > and React Flow/Typescript for Singularity
 
+# Development Installation
 
 - >  ### Review the [Contributing documentation ](https://github.com/darkshapes/sdbx/wiki/Contribute)
   > This will help you understand our project's guidelines and what you might enjoy helping with.
@@ -44,7 +45,7 @@
 
 <details><summary>
 
-## Install Git (Windows only)<hr></summary>
+### Install Git (Windows only)<hr></summary>
 
 1. > #### Download [Git](https://git-scm.com/download/win)
    
