@@ -7,7 +7,8 @@
 
 <div align="right">
 
-### Shadowbox <br> [[sdbx - ML server](https://github.com/darkshapes/sdbx)]  <br> [[Singularity - UI client](https://github.com/darkshapes/singularity)] <br> [[nnll - AI library](https://github.com/darkshapes/nnll)] <br> [[Zodiac - Workflow generator](https://github.com/darkshapes/zodiac)]
+### Shadowbox <br>
+[sdbx](https://github.com/darkshapes/sdbx)  - Machine learning server <br> [Singularity](https://github.com/darkshapes/singularity) - Node-graph UI client <br> [nnll](https://github.com/darkshapes/nnll) - Modular AI library <br> [Zodiac](https://github.com/darkshapes/zodiac) - Workflow generator
 
 ##
 
