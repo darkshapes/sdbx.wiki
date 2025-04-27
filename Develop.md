@@ -112,27 +112,6 @@
 
 </details><br>
 
-
-> [!WARNING]
-> Be aware that even though Zodiac is local first, huggingface/ollama/vllm/operating system may not be set up this way. Zodiac changes the options in Python, but you can also change environment settings to ensure that you are only using cached data before the program launches:
->
-> <details ><summary>Linux/MacOS</summary>
->
-> ```
-> export HF_HUB_DISABLE_TELEMETRY=1
-> export export HF_HUB_OFFLINE=1
-> ```
->  </details>
->
-> <details ><summary>Windows</summary>
->
-> ```
-> set HF_HUB_DISABLE_TELEMETRY=1
-> set export HF_HUB_OFFLINE=1
-> ```
->  </details>
-
-
 ### General Development Reference
 
 ```
@@ -178,6 +157,27 @@ Up/Down Arrow        : Change option
         Ctrl-X       : Cut (only in console mode)
 ```
 ### Notes about Zodiac
+
+
+> [!WARNING]
+> Be aware that even though Zodiac is local first, huggingface/ollama/vllm/operating system may not be set up this way. Zodiac changes the options in Python, but you can also change environment settings to ensure that you are only using cached data before the program launches:
+>
+> <details ><summary>Linux/MacOS</summary>
+>
+> ```
+> export HF_HUB_DISABLE_TELEMETRY=1
+> export export HF_HUB_OFFLINE=1
+> ```
+>  </details>
+>
+> <details ><summary>Windows</summary>
+>
+> ```
+> set HF_HUB_DISABLE_TELEMETRY=1
+> set export HF_HUB_OFFLINE=1
+> ```
+>  </details>
+
 
 Zodiac works by graphing available local model services, then pathing a route through the graph to complete the user request. The system relies heavily on the [Textual](https://github.com/Textualize/textual), [dspy](https://github.com/stanfordnlp/dspy), and [networkx](https://github.com/networkx/networkx) libraries.
 
