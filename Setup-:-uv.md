@@ -1,7 +1,6 @@
 Install uv with these directions
 
-[https://docs.astral.sh/uv/getting-started/installation/](https://docs.astral.sh/uv/getting-started/installation/) {:target="_blank" rel="noopener"}
-
+<a href="https://example.com/" target="_blank">https://docs.astral.sh/uv/getting-started/installation/</a>
 Add a python installation -
 
 ```
