@@ -181,6 +181,25 @@ Up/Down Arrow        : Change option
         Ctrl-V/⌘-V   : Paste (only in console mode)
         Ctrl-X       : Cut (only in console mode)
 ```
+### Notes about Zodiac
+
+Zodiac works by graphing available local model services, then pathing a route through the graph to complete the user request. The system relies heavily on the [Textual](https://github.com/Textualize/textual), [dspy](https://github.com/stanfordnlp/dspy), and [networkx](https://github.com/networkx/networkx) libraries.
+
+Currently we support models hosted using:
+- [Ollama](https://ollama.com/)
+- [LMStudio](http://lmstudio.ai/)
+- [Cortex](http://cortex.so)
+- [Llamafile](http://github.com/Mozilla-Ocho/llamafile)
+
+Support is being considered for:
+[TensorBlock](https://github.com/TensorBlock/TensorBlock-Studio) and [VLLM](https://github.com/vllm-project/vllm) (Compile-only for cpu).
+
+Support is planned for:
+- STS/TTS/Image/Video/LoRA models and MLX from Huggingface/CivitAI/ModelScope using <a href="https://github.com/darkshapes/sdbx">sdbx</a>
+- Model recognition for non-diffusers standards using <a href="https://github.com/darkshapes/nnll">nnll</a>
+- No-code node-graph workflow modification using <a href="https://github.com/darkshapes/singularity">Singularity</a>
+
+As mentioned above, the system can be served to a mobile device on the LAN (textual serve). Because the interface runs in terminal console, Zodiac can also be run via ssh from a remotely-accessed computer.
 
 ### nnll CLI commands
 ```
@@ -200,7 +219,7 @@ Each module contains 1-5 functions or 1-2 classes and its own test routines. The
 
 `nnll` is a 'living' project. Like a spoken language, it evolves over time. For this reason, we prefer 'living' duplications of the repo. If you still want a static hard copy, you are welcome to copy and paste folders or code wherever you please.<br><br>
 
-
+Discussion topics, issue requests, reviews, and code updates are encouraged. Talk to us in our <A href="https://discord.gg/RYaJw9mPPe">Discord</a> to catch up-to-date information.
 
 ### Happy Hacking!
 
