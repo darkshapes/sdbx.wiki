@@ -195,7 +195,7 @@ Support is planned for:
 - Model recognition for non-diffusers standards using <a href="https://github.com/darkshapes/nnll">nnll</a>
 - No-code node-graph workflow modification using <a href="https://github.com/darkshapes/singularity">Singularity</a>
 
-As mentioned above, the system can be served to a mobile device on the LAN (textual serve). Because the interface runs in terminal console, Zodiac can also be run via ssh from a remotely-accessed computer.
+The system can be served to a mobile device on the LAN (`textual serve`). Because the interface runs in terminal console, Zodiac can also be run via ssh from a remotely-accessed computer.
 
 ### nnll CLI commands
 ```
