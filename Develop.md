@@ -44,7 +44,7 @@
 
 - > ### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/1-Setup-:-Python#classic-python-installation-method)
 
-- > ### Install Git (Windows Only)
+- > ### [Install Git](https://github.com/darkshapes/sdbx/wiki/Setup-:-Git-%E2%80%90Windows-only%E2%80%90) (Windows Only)
 
   > #### Optional build tool prerequisites
   > Be sure to run these commands in a terminal environment prepped by your compilers of choice (gcc, Visual Studio Code).  
