@@ -4,8 +4,13 @@
   > ```
   > pip install --upgrade packaging wheel ninja twine
   > ```
+  > To compile torch (for flash-attention, triton, etc):<br>
+  > [-NVIDIA CUDA-](https://developer.nvidia.com/cuda-downloads)<br>
+  > [-AMD ROCm HIP Windows-](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+  > [-AMD ROCm Linux-](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/)<br>
 
-   > ### NVIDIA </summary>
+
+   > ### NVIDIA (Linux + WSL)</summary>
    1. > #### i. Get NVIDIA keys
       >  ```
       > wget https://developer.download.nvidia.com/compute/cuda/repos/wsl-ubuntu/x86_64/cuda-keyring_1.1-1_all.deb
@@ -32,11 +37,11 @@
    
 > ### AMD </summary>
 
- - > #### thorough instructions here https://github.com/vladmandic/sdnext/wiki/AMD-ROCm
+ - > #### thorough instructions https://github.com/vladmandic/sdnext/wiki/AMD-ROCm
 
 </details>
 
-Enabling flash attention
+Flash attention
 > ```
 > pip install flash-attn --no-build-isolation
 > ```
