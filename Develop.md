@@ -60,9 +60,9 @@
 
 - > ### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/1-Setup-:-Python#classic-python-installation-method)
 
-- > ### [Install Git](https://github.com/darkshapes/sdbx/wiki/Setup-:-Git-%E2%80%90Windows-only%E2%80%90) (Windows Only)
+- > ### [Install Git](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Git-%E2%80%90Windows-only%E2%80%90) (Windows Only)
 
-- > ### Install [necessary drivers](https://github.com/darkshapes/sdbx/wiki/Setup-:-GPU-%E2%80%90Linux-or-WSL-only%E2%80%90) (Linux & WSL Only)
+- > ### Install [necessary drivers](https://github.com/darkshapes/sdbx/wiki/_Setup-:-GPU-%E2%80%90Linux-or-WSL-only%E2%80%90) (Linux & WSL Only)
 
   > #### Optional build tool prerequisites
   > Be sure to run these commands in a terminal environment prepped by your compilers of choice (gcc, Visual Studio Code).  
