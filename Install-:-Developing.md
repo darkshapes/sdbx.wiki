@@ -1,4 +1,7 @@
-### You will need Python (for sdbx, nnll, Zodiac), or React Flow/Typescript/JS (for Singularity).
+> [!IMPORTANT]
+> We use Python for sdbx, nnll, Zodiac<br>
+> and React Flow/Typescript for Singularity
+
 
 - >  ### Review the [Contributing documentation ](https://github.com/darkshapes/sdbx/wiki/Contribute)
   > This will help you understand our project's guidelines and what you might enjoy helping with.
@@ -31,11 +34,9 @@
   > ```
   > Or use `bun` or `npm` as preferred.
 
-The remainder of the instructions are devoted to legacy Python methods.
-
 <details><summary>
 
-## Legacy Dev Setup </summary>
+## Legacy Python Dev Setup </summary>
 
 - > ### Install build tools
   >
@@ -58,15 +59,14 @@ The remainder of the instructions are devoted to legacy Python methods.
   >  .venv_dev/Scripts/activate.bat
   >. ```
   
-> [!NOTE]
->
-> #### Optional prerequisites
-> ```
-> pip install --upgrade packaging wheel ninja twine
-> ```
-> ```
-> pip install flash-attn --no-build-isolation
-> ```
+  >
+  > #### Optional prerequisites
+  > ```
+  > pip install --upgrade packaging wheel ninja twine
+  > ```
+  > ```
+  > pip install flash-attn --no-build-isolation
+  > ```
 
 - > ### Clone your repo(s):
 
@@ -76,7 +76,6 @@ The remainder of the instructions are devoted to legacy Python methods.
   > pip install -e sdbx
   > sdbx
   > ```
-
 
   > #### For Zodiac :
   > ```
@@ -88,20 +87,23 @@ The remainder of the instructions are devoted to legacy Python methods.
   > Furthermore, Zodiac is designed to work on a mobile device using this `serve` command.
   > An independent session can be opened with the method from the same Wi-Fi network using browser or SSH.
 
-  > ```
-  > textual serve zodiac
-  > ```
-
   > #### For nnll :
   > ```
   > git clone https://github.com/darkshapes/nnll
+  > ```
+  > - install select packages:
+  > ```
+  > pip install -e "nnll[nnll_33,nnll_56]"
+  > ```
+  > - install all packages :
+  > ```
   > pip install -e "nnll[dev]"
   > ```
 
 </details><br>
 
 
-> [!CAUTION]
+> [!WARNING]
 > Be aware that even though Zodiac is local first, huggingface/ollama/vllm/operating system may not be set up this way. Zodiac changes the options in Python, but you can also change environment settings to ensure that you are only using cached data before the program launches:
 >
 > <details ><summary>Linux/MacOS</summary>
@@ -119,6 +121,56 @@ The remainder of the instructions are devoted to legacy Python methods.
 > set export HF_HUB_OFFLINE=1
 > ```
 >  </details>
+
+### CLI Commands
+
+- Zodiac
+```
+zodiac  [-h] [-n] [-t]            = Run Zodiac in the current terminal window
+  -h, --help   show this help message and exit
+  -n, --net    Allow network access (for downloading requirements)
+  -t, --trace  Enable full tracelogging
+textual     console [-x EVENTS]  = Run a live console logging session (use before textual --devzodiac/textual serve --dev)
+textual     serve [--dev] zodiac = Host a localmachine server (shows CSS edits live, Python edits on refresh)
+textual     run --dev zodiac     = Run an instance in command prompt using dev options (shows CSS edits live, relaunch for Python edits)
+```
+
+- nnll
+```
+astra         - Live diagnostic console<br>
+nnll-hash    - Hash the layer metadata from models within a directory and write out to console.<br>
+nnll-parse   - Process metadata headers from a model file or directory of models and write out to individual JSON files.<br>
+nnll-find    - Search a local directory of model layer files (HuggingFace🤗 index.json, JSON from `nnll-parse`)<br>
+```
+<br>
+
+Notes about null:
+Each module contains 1-5 functions or 1-2 classes and its own test routines. There are multiple ways to integrate nnll into a project (sorted by level of involvement)
+
+- *Recommended* : Add the project as a dependency including only modules that are needed with `"nnll[nnll_04,nnll_16]" @ git+https://github.com/darkshapes/nnll`
+- Install the entire project as a dependency via `nnll @ git+https://github.com/darkshapes/nnll`
+- Basic clone or fork of the project
+-  Use a [submodule](https://github.blog/open-source/git/working-with-submodules/)
+- [Filter](https://github.com/newren/git-filter-repo/) a clone of the project to a single subfolder and include it in your own
+
+`nnll` is a 'living' project. Like a spoken language, it evolves over time. For this reason, we prefer 'living' duplications of the repo. If you still want a static hard copy, you are welcome to copy and paste folders or code wherever you please.<br><br>
+
+### Zodiac Keyboard Reference:
+
+```
+        Tab          : Switch Focus
+Up/Down Arrow        : Change option
+        Enter        : Begin recording audio
+        Space        : Playback audio
+        Ctrl-Z       : Undo
+        Ctrl-Shift-Z : Redo
+        ALT-Backspace: Clear input
+        ESC          : Cancel Generation
+        ESC/Ctrl-Qx2 : Quit
+        Ctrl-C       : Copy (only in console mode)
+        Ctrl-V/⌘-V   : Paste (only in console mode)
+        Ctrl-X       : Cut (only in console mode)
+```
 
 ### Happy Hacking!
 
