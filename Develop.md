@@ -140,8 +140,6 @@ HFHub Cache Only : True
 ```
 
 
-### CLI Commands
-
 - Zodiac
 ```
 zodiac  [-h] [-n] [-t]            = Run Zodiac in the current terminal window
@@ -152,6 +150,25 @@ textual     console [-x EVENTS]  = Run a live console logging session (use befor
 textual     serve [--dev] zodiac = Host a localmachine server (shows CSS edits live, Python edits on refresh)
 textual     run --dev zodiac     = Run an instance in command prompt using dev options (shows CSS edits live, relaunch for Python edits)
 ```
+
+
+### Zodiac Keyboard Reference:
+
+```
+        Tab          : Switch Focus
+Up/Down Arrow        : Change option
+        Enter        : Begin recording audio
+        Space        : Playback audio
+        Ctrl-Z       : Undo
+        Ctrl-Shift-Z : Redo
+        ALT-Backspace: Clear input
+        ESC          : Cancel Generation
+        ESC/Ctrl-Qx2 : Quit
+        Ctrl-C       : Copy (only in console mode)
+        Ctrl-V/⌘-V   : Paste (only in console mode)
+        Ctrl-X       : Cut (only in console mode)
+```
+
 
 - nnll
 ```
@@ -173,22 +190,6 @@ Each module contains 1-5 functions or 1-2 classes and its own test routines. The
 
 `nnll` is a 'living' project. Like a spoken language, it evolves over time. For this reason, we prefer 'living' duplications of the repo. If you still want a static hard copy, you are welcome to copy and paste folders or code wherever you please.<br><br>
 
-### Zodiac Keyboard Reference:
-
-```
-        Tab          : Switch Focus
-Up/Down Arrow        : Change option
-        Enter        : Begin recording audio
-        Space        : Playback audio
-        Ctrl-Z       : Undo
-        Ctrl-Shift-Z : Redo
-        ALT-Backspace: Clear input
-        ESC          : Cancel Generation
-        ESC/Ctrl-Qx2 : Quit
-        Ctrl-C       : Copy (only in console mode)
-        Ctrl-V/⌘-V   : Paste (only in console mode)
-        Ctrl-X       : Cut (only in console mode)
-```
 
 
 ### Happy Hacking!
