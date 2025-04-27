@@ -74,11 +74,14 @@ OR
 
 <details><summary>
 
-## Windows Subsystem for Linux<hr></summary>
+## Windows Subsystem for Linux<hr>
 
-> [!WARNING]
+</summary><br>
+
+> [!NOTE]
 >
-> #### WSL may claim 1-2 gigs extra system RAM, and file performance is best when working data is stored entirely within the WSL virtual disk.
+> WSL may claim 1-2 gigs extra system RAM, and file performance is best when working data is stored entirely within the WSL virtual disk.
+>
 
 1. > #### Allow WSL through your firewall using Powershell with the following command in CMD:
    > ```
