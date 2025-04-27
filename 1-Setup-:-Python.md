@@ -86,9 +86,7 @@ OR
 
 <details><summary>
 
-## Windows Subsystem for Linux<hr>
-
-</summary><br><br>
+## Windows Subsystem for Linux<hr></summary>
 
 1. > #### Allow WSL through your firewall using Powershell with the following command in CMD:
    > ```
