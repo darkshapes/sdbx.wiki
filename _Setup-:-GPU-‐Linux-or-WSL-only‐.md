@@ -36,7 +36,7 @@
 
 </details>
 
-Enabling flash attention>
+Enabling flash attention
 > ```
 > pip install flash-attn --no-build-isolation
 > ```
