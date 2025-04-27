@@ -54,9 +54,9 @@
 > ### For best results, we recommend using 3D graphics cards for AI work. Please ensure you have the current driver installed for your card. [ [NVIDIA](https://www.nvidia.com/Download/index.aspx)+[CUDA.](https://developer.download.nvidia.com/compute/cuda/12.1.1/network_installers/cuda_12.1.1_windows_network.exe) ] [ [AMD](https://www.amd.com/en/support/download/drivers.html)+[ROCm.](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html) ]
 ##
 
-<details><summary>
+<details open><summary>
 
-## Setup<hr></summary>
+## Pip Setup<hr></summary>
 
 - > ### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/1-Setup-:-Python#classic-python-installation-method)
 
@@ -80,17 +80,22 @@
   > git clone https://github.com/darkshapes/sdbx
   > pip install -e sdbx
   > sdbx
-  > ```
+  > ```<hr>
 
   > #### For Zodiac :
   > ```
   > git clone https://github.com/darkshapes/zodiac.git
   > pip install -e "zodiac[dev]"
-  > zodiac
   > ```
   > 
+  > Linux users want to ensure `libportaudio2` is installed via system package manager. This doesn't apply to Windows or MacOS.
+  >
+  > Ensure [Ollama](https://ollama.com/), [LMStudio](http://lmstudio.ai/), [Cortex](http://cortex.so), [Llamafile](http://github.com/Mozilla-Ocho/llamafile) is running your models of choice. Then use this command to open the terminal client:
+  > ```
+  > zodiac
+  > ```
   > Furthermore, Zodiac is designed to work on a mobile device using the [`serve` command](#zodiac-cli-commands).
-  > An independent session can be opened with the method from the same Wi-Fi network using browser or SSH.
+  > An independent session can be opened with the method from the same Wi-Fi network using browser or SSH.<hr>
 
   > #### For nnll :
   > ```
