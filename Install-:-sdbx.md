@@ -7,6 +7,12 @@
    > ##
    
 4. > #### Install the system
+   `uv`
+   > ```
+   > uv sync
+   > ```
+
+   `pip`
    > ```
    > pip install sdbx
    > ```
