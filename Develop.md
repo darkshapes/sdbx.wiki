@@ -137,7 +137,6 @@ HFHub Cache Only : True
 *  Type Checking : pylance/pyright
 *  Spelling      : typos vsc
 *  Docstrings    : sphinx
-*  CLI Commands  :
 ```
 
 
