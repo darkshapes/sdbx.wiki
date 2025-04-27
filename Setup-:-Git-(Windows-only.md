@@ -1,6 +1,6 @@
 <details open><summary>
 
-## Git<hr></summary>
+## Git on Windows<hr></summary>
 
 4. > #### Download [Git](https://git-scm.com/download/win)
    
