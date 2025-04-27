@@ -1,3 +1,8 @@
+> [!WARNING]
+> As Shadowbox is in an early build stage, for now it is best to install using [developer instructions](https://github.com/darkshapes/sdbx/wiki/Develop)
+> When we are closer to production ready, these instructions will be all that is required
+>
+
 ### sdbx
 
 3. > #### Clone the 'sdbx' repo to install Shadowbox to your current directory.
