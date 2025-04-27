@@ -51,7 +51,15 @@
 
 > [!TIP]
 >
-> ### For best results, we recommend using 3D graphics cards for AI work. Please ensure you have the current driver installed for your card. [ [NVIDIA drivers](https://www.nvidia.com/Download/index.aspx) [-CUDA to compile torch-](https://developer.nvidia.com/cuda-downloads) ] [ [AMD drivers](https://www.amd.com/en/support/download/drivers.html)[-ROCm. to compile torch win-](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)[-or linux-](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/) ]
+> For best results, we recommend using 3D graphics cards for AI work. Please ensure you have the current driver installed for your card.
+> 
+> [NVIDIA drivers](https://www.nvidia.com/Download/index.aspx)
+> [AMD drivers](https://www.amd.com/en/support/download/drivers.html)
+> [Intel drivers](https://www.intel.com/content/www/us/en/developer/articles/tool/pytorch-prerequisites-for-intel-gpu/2-7.html#driver-installation)
+> ### [-CUDA to compile torch for NVIDIA-](https://developer.nvidia.com/cuda-downloads) ]
+> [-ROCm. to compile torch for AMDwin-](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)[-or linux-](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/) ]
+
+
 ##
 
 <details open><summary>
