@@ -12,7 +12,6 @@ uv python install 3.12
 
 Done
 
-
 ## Classic Python Installations
 
 <details><summary>
@@ -33,7 +32,6 @@ OR
 
 </details>
 
-
 <details><summary> 
 
 ## Linux<hr></summary>
@@ -52,5 +50,24 @@ OR
    > ```
    > ##
    > 
+
+</details>
+
+<details><summary>
+
+## Windows <hr></summary>
+
+1. > ####  Download [Python](https://www.python.org/downloads/windows/)
+   
+2. > ####  Check the `Install for All Users` and `Add Python.exe to Path` boxes in the installer 
+   >
+   - [x] Install for All Users
+   - [x] Add python.exe to Path
+         
+3. > #### Confirm Python's installation . Hit Windows + R and write
+   > ```
+   > cmd /k where python && pause
+   > ```
+   > ##### This command should print a line that says something similar to `C:\Directory\Scripts\python.exe` If not, ensure the entered/ command is identical, then logout/reboot and try again, or repeat the install step, double-checking that the options are selected.
 
 </details>
