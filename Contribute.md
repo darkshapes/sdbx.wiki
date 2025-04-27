@@ -101,19 +101,4 @@ Be brief and be kind. Use simple terms where possible. We code a majority of thi
 
 https://discord.gg/RYaJw9mPPe
 
-### General Development Reference
-
-```
-*  Environment   : uv
-   Telemetry     : False
-HFHub Cache Only : True
-*  Logging       : structlog (viztrace on crashes) to `/log` folder
-*  Testing       : pytest -vv tests
-*  Formatting    : ruff/better align
-*  Linting       : ruff/pylint
-*  Type Checking : pylance/pyright
-*  Spelling      : typos vsc
-*  Docstrings    : sphinx
-*  CLI Commands  :
-```
-[More development details](https://github.com/darkshapes/sdbx/wiki/Develop) 
+[Development details](https://github.com/darkshapes/sdbx/wiki/Develop) 
