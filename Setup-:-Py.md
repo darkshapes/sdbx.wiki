@@ -83,14 +83,12 @@ OR
 
 </details>
 
+
 <details><summary>
 
-## Windows Subsystem for Linux<hr></summary>
+## Windows Subsystem for Linux<hr>
 
-> [!NOTE]
->
-> WSL may claim 1-2 gigs extra system RAM, and file performance is best when working data is stored entirely within the WSL virtual disk.
->
+</summary><br><br>
 
 1. > #### Allow WSL through your firewall using Powershell with the following command in CMD:
    > ```
@@ -118,18 +116,25 @@ OR
 
 </details>
 
-<details><summary>
 
-## Environment<hr></summary>
-
+> [!NOTE]
+>
+> WSL may claim 1-2 gigs extra system RAM, and file performance is best when working data is stored entirely within the WSL virtual disk.
+>
+##
 > [!IMPORTANT]
 >
-> *Do not use the same virtual environment as an existing ComfyUI or SDWebUI installation.*
+> *Do not use the same virtual environment as an existing software or WebUI installation.*
 >
 ##
 > [!TIP]
 >
 > We recommend running this command from an easy to remember location while avoiding `/home`, `/Program Files`, `/Windows`, and other protected directories.
+
+<details open><summary>
+
+## Environment<hr></summary>
+
 ##
    >
 1. > ### Create a virtual environment in your current directory
@@ -154,33 +159,6 @@ OR
    > ```
    > Set-ExecutionPolicy Bypass -Scope Process -Force; .\.venv\Scripts\Activate.ps1
    > ```
-
-   <a name="singularity" />
-
-<d
-### Shadowbox
-
-3. > #### Clone the 'sdbx' repo to install Shadowbox to your current directory.
-   > ```
-   >  git clone https://github.com/darkshapes/sdbx/
-   >  ```
-   > ##
-   
-4. > #### Install the system
-   > ```
-   > pip install sdbx
-   > ```
-   > ##
-
-5. #### Launch Shadowbox
-   > ```
-   > sdbx
-   > ```
-   > ##
-   
-   > #### Your browser will open to [127.0.0.1:8188](https://127.0.0.1:8188)
-
-# Done!
 
 </details>
 
