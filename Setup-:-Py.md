@@ -1,6 +1,7 @@
+
 <details open><summary>
 
-## Universal <hr></summary>
+## Universal <hr> </summary>
 
 Install UV from https://docs.astral.sh/uv/getting-started/installation/
 
@@ -12,8 +13,13 @@ uv python install 3.12
 
 Done
 
+</details>
+
+
+
 > [!IMPORTANT]
-> If you follow the `uv` instructions, ignore the rest of these instructions. If you don't want to use uv, follow your platform instructions, then the environment instructions.
+> If you follow the `uv` instructions, ignore the rest of these instructions. If instead you ***don't*** want to use `uv`, follow the platform instructions below, then continue with the environment instructions at the bottom.
+
 
 ## Classic Python Installation Method
 
