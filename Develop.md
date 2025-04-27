@@ -84,7 +84,7 @@
   > zodiac
   > ```
   > 
-  > Furthermore, Zodiac is designed to work on a mobile device using this `serve` command.
+  > Furthermore, Zodiac is designed to work on a mobile device using the [`serve` command](#zodiac-cli-commands).
   > An independent session can be opened with the method from the same Wi-Fi network using browser or SSH.
 
   > #### For nnll :
