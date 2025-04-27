@@ -35,22 +35,6 @@
   > Or use `bun` or `npm` as preferred.
 
 
-### General Development Reference
-
-```
-*  Environment   : uv
-   Telemetry     : False
-HFHub Cache Only : True
-*  Logging       : structlog (viztrace on crashes) to `/log` folder
-*  Testing       : pytest -vv tests
-*  Formatting    : ruff/better align
-*  Linting       : ruff/pylint
-*  Type Checking : pylance/pyright
-*  Spelling      : typos vsc
-*  Docstrings    : sphinx
-*  CLI Commands  :
-```
-
 <details><summary>
 
 ## Legacy Python Dev Setup </summary>
@@ -138,6 +122,24 @@ HFHub Cache Only : True
 > set export HF_HUB_OFFLINE=1
 > ```
 >  </details>
+
+
+### General Development Reference
+
+```
+*  Environment   : uv
+   Telemetry     : False
+HFHub Cache Only : True
+*  Logging       : structlog (viztrace on crashes) to `/log` folder
+*  Testing       : pytest -vv tests
+*  Formatting    : ruff/better align
+*  Linting       : ruff/pylint
+*  Type Checking : pylance/pyright
+*  Spelling      : typos vsc
+*  Docstrings    : sphinx
+*  CLI Commands  :
+```
+
 
 ### CLI Commands
 
