@@ -34,6 +34,23 @@
   > ```
   > Or use `bun` or `npm` as preferred.
 
+
+### General Development Reference
+
+```
+*  Environment   : uv
+   Telemetry     : False
+HFHub Cache Only : True
+*  Logging       : structlog (viztrace on crashes) to `/log` folder
+*  Testing       : pytest -vv tests
+*  Formatting    : ruff/better align
+*  Linting       : ruff/pylint
+*  Type Checking : pylance/pyright
+*  Spelling      : typos vsc
+*  Docstrings    : sphinx
+*  CLI Commands  :
+```
+
 <details><summary>
 
 ## Legacy Python Dev Setup </summary>
@@ -171,6 +188,7 @@ Up/Down Arrow        : Change option
         Ctrl-V/⌘-V   : Paste (only in console mode)
         Ctrl-X       : Cut (only in console mode)
 ```
+
 
 ### Happy Hacking!
 
