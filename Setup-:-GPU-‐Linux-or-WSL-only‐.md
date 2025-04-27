@@ -35,3 +35,5 @@
 >
 
 > ##
+
+### Development Instructions [Continue here](https://github.com/darkshapes/sdbx/wiki/Develop)
