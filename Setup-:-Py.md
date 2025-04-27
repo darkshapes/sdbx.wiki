@@ -30,8 +30,27 @@ OR
    > ```
    > xcode-select --install
    > ```
-2. >  ### then follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/Setup-:-Python). 
-   >
 
-</details></details>
+</details>
 
+
+<details><summary> 
+
+## Linux<hr></summary>
+1. >  ### Linux users should ensure their repository is up to date and all packages are upgraded
+   > #### - ***WSL***/Ubuntu/Debian:
+   > ```
+   > sudo apt-get -y update & sudo apt-get -y upgrade
+   > ```
+   > #### - Redhat/Fedora:
+   >  ```
+   >  sudo dnf update & sudo dnf upgrade
+   >  ```
+   > #### - Arch:
+   >   ```
+   >  sudo pacman -Syu
+   > ```
+   > ##
+   > 
+
+</details>
