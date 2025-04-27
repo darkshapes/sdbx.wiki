@@ -39,9 +39,8 @@
 
 ## Setup<hr></summary>
 
-- > ### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/1-Setup-:-Python#classic-python-installation-method)
 
-- > ### Install build tools
+- > ### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/1-Setup-:-Python#classic-python-installation-method)
 
 <details><summary>
 
@@ -75,10 +74,8 @@
   
 </details>
 
-  >
+  > #### Optional build tool prerequisites
   > Be sure to run these commands in a terminal environment prepped by your compilers of choice (gcc, Visual Studio Code).  
-  >
-  > #### Optional prerequisites
   > ```
   > pip install --upgrade packaging wheel ninja twine
   > ```
@@ -86,7 +83,7 @@
   > pip install flash-attn --no-build-isolation
   > ```
 
-- > ### Clone your repo(s):
+- > ### Clone your repo(s)
 
   > #### For sdbx :
   > ```
@@ -169,7 +166,7 @@ textual     run --dev zodiac     = Run an instance in command prompt using dev o
 ```
 
 
-### Zodiac Keyboard Reference:
+### Zodiac Keyboard Reference
 
 ```
         Tab          : Switch Focus
@@ -186,7 +183,6 @@ Up/Down Arrow        : Change option
         Ctrl-X       : Cut (only in console mode)
 ```
 
-
 ### nnll CLI commands
 ```
 astra         - Live diagnostic console<br>
@@ -194,9 +190,7 @@ nnll-hash    - Hash the layer metadata from models within a directory and write 
 nnll-parse   - Process metadata headers from a model file or directory of models and write out to individual JSON files.<br>
 nnll-find    - Search a local directory of model layer files (HuggingFace🤗 index.json, JSON from `nnll-parse`)<br>
 ```
-<br>
-
-### Notes about nnll:
+### Notes about nnll
 Each module contains 1-5 functions or 1-2 classes and its own test routines. There are multiple ways to integrate nnll into a project (sorted by level of involvement)
 
 - *Recommended* : Add the project as a dependency including only modules that are needed with `"nnll[nnll_04,nnll_16]" @ git+https://github.com/darkshapes/nnll`
