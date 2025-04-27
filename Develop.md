@@ -67,7 +67,7 @@
 
 - > ### [Install Git](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Git-%E2%80%90Windows-only%E2%80%90) (Windows Only)
 
-- > ### Configure [advanced GPU options](https://github.com/darkshapes/sdbx/wiki/_Setup-:-GPU-Advanced-Setup) (Compiler Instructions)
+- > ### Configure [advanced GPU options](https://github.com/darkshapes/sdbx/wiki/_Setup-:-GPU-Advanced-Setup) (Linux, Torch Compile, optional)
 
 - > ### Clone your repo(s)
 
