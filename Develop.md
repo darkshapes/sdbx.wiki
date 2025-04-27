@@ -64,15 +64,6 @@
 
 - > ### Install [necessary drivers](https://github.com/darkshapes/sdbx/wiki/_Setup-:-GPU-%E2%80%90Linux-or-WSL-only%E2%80%90) (Linux & WSL Only)
 
-  > #### Optional build tool prerequisites
-  > Be sure to run these commands in a terminal environment prepped by your compilers of choice (gcc, Visual Studio Code).  
-  > ```
-  > pip install --upgrade packaging wheel ninja twine
-  > ```
-  > ```
-  > pip install flash-attn --no-build-isolation
-  > ```
-
 - > ### Clone your repo(s)
 
   > #### For sdbx :
