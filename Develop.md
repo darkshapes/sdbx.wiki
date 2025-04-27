@@ -36,15 +36,20 @@
   > Or use `bun` or `npm` as preferred.
 
 
+> [!TIP]
+>
+> ### For best results, we recommend using 3D graphics cards for AI work. Please ensure you have the current driver and installed for your card. [ [NVIDIA](https://www.nvidia.com/Download/index.aspx)+[CUDA.](https://developer.download.nvidia.com/compute/cuda/12.1.1/network_installers/cuda_12.1.1_windows_network.exe) ] [ [AMD](https://www.amd.com/en/support/download/drivers.html)+[ROCm.](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html) ]
+##
+
 <details><summary>
 
 ## Setup<hr></summary>
 
-
-
 - > ### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/1-Setup-:-Python#classic-python-installation-method)
 
 - > ### [Install Git](https://github.com/darkshapes/sdbx/wiki/Setup-:-Git-%E2%80%90Windows-only%E2%80%90) (Windows Only)
+
+- > ### Install [necessary drivers](https://github.com/darkshapes/sdbx/wiki/Setup-:-GPU-%E2%80%90Linux-or-WSL-only%E2%80%90) (Linux & WSL Only)
 
   > #### Optional build tool prerequisites
   > Be sure to run these commands in a terminal environment prepped by your compilers of choice (gcc, Visual Studio Code).  
