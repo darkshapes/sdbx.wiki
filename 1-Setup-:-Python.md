@@ -3,7 +3,7 @@
 
 ## Universal <hr></summary>
 
-Install UV from https://docs.astral.sh/uv/getting-started/installation/
+Install [`uv`](https://docs.astral.sh/uv/getting-started/installation/)
 
 Add a python installation -
 
