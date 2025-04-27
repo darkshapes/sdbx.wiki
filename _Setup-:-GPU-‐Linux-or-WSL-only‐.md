@@ -40,7 +40,8 @@ Enabling flash attention
 > ```
 > pip install flash-attn --no-build-isolation
 > ```
->
+then follow these instructions
+https://github.com/pytorch/pytorch#from-source
 > ##
 >
 
