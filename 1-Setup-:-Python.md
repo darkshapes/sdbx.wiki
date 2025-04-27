@@ -143,20 +143,18 @@ OR
    >   ##
 
 2. > ### Activate the environment
-   > ##### - Windows (powershell)
-   > ```
-   > .venv\Scripts\activate.ps1
-   > ```
-   > ##### - Linux, MacOS and WSL
-   > ```
-   > source .venv/bin/activate
-   > ```
-   > ##
-   >
-   > Powershell users may need to elevate permission:
-   > ```
-   > Set-ExecutionPolicy Bypass -Scope Process -Force; .\.venv\Scripts\Activate.ps1
-   > ```
+   >  Linux & MacOS :
+   >  ```
+   >  source .venv/bin/activate
+   >  ```
+   >  Windows PowerShell:
+   >  ```
+   >  Set-ExecutionPolicy Bypass -Scope Process -Force; .venv\Scripts\Activate.ps1
+   >  ```
+   >  Windows (cmd):
+   >  ```
+   >  .venv\Scripts\activate.bat
+   >  ```
 
 </details>
 
