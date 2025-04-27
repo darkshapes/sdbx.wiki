@@ -39,26 +39,10 @@
 
 ## Legacy Python Dev Setup </summary>
 
+-> ### [Follow these instructions](https://github.com/darkshapes/sdbx/wiki/1-Setup-:-Python#classic-python-installation-method)
 - > ### Install build tools
   >
-  > Be sure to run these commands in a terminal environment prepped by your compilers of choice (gcc, Visual Studio Code).
-  > ```
-  > python3 -m venv .venv_dev
-  > ```
-  > Enable the venv :
-  >  Linux & MacOS :
-  >  ```
-  >  source .venv_dev\bin\activate
-  >  ```
-  >  Windows powershell:
-  >  ```
-  >  Set-ExecutionPolicy Bypass -Scope Process -Force; .venv\Scripts\Activate.ps1
-  >  ```
-  >  Windows (cmd):
-  >  ```
-  >  .venv_dev/Scripts/activate.bat
-  >. ```
-  
+  > Be sure to run these commands in a terminal environment prepped by your compilers of choice (gcc, Visual Studio Code).  
   >
   > #### Optional prerequisites
   > ```
