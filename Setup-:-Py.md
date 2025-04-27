@@ -1,6 +1,6 @@
 <details open><summary>
 
-##Universal <hr></summary>
+## Universal <hr></summary>
 
 Install UV from https://docs.astral.sh/uv/getting-started/installation/
 
