@@ -45,6 +45,5 @@
 >
 > ##
 >
- > ### then follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/Setup-:-Python). 
->
+
 > ##
