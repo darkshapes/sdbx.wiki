@@ -3,7 +3,7 @@
 #### 为 Shadowbox 做出贡献</summary>
 
 欢迎任何人以良心和责任的方式为我们贡献。互惠是生命之源。以下是一些建议的贡献方式：
-
+```
 在公共网络上分享使用Shadowbox的积极体验。
 在Shadowbox中指出尴尬翻译并提出修改建议。
 准备笔记或录音，将其与我们共享。
@@ -12,14 +12,14 @@
 在讨论区帮助解决用户的问题。
 帮助我们找到并修复bug，或者在我们的修复后进行测试。
 使用我们的软件，并告诉我们你喜欢我们做的内容！
-
+```
 简洁、温和。尽量用简单的语言表达。所有语言都可以，但俄语、西班牙语、法语、中文以及英语会更受欢迎。
 </details><details><summary>
 
 #### Вклад в Shadowbox</summary>
 
 Любой желающий вдумчиво внести свой вклад с совестью и подотчетностью. Это взаимность, которая поддерживает жизнь. Отдайте назад:
-
+```
 - Обмен позитивным опытом с Shadowbox в общедоступной сети.
 - Указывая на неловкие переводы в Shadowbox и предлагая редактирования.
 - Записывая себя, используя Shadowbox, чтобы поделиться с нами.
@@ -28,14 +28,14 @@
 - Ответы на вопросы пользователей Shadowbox в дискуссионном совете.
 - Помогает нам находить и исправлять ошибки или тестировать наши исправления.
 - Используя наше программное обеспечение и давая нам знать, что вам понравилось то, что мы сделали!
-
+```
 Будьте краткими и добрыми. Используйте простые термины, где это возможно. Мы кодируем большинство вещей в Python, React, и Typescript. Все языки разрешены, хотя предпочтительными являются русский, испанский, французский, китайский и английский.
 </details><details><summary>
   
 #### Contribuir a Shadowbox</summary>
 
 Cualquiera es bienvenido a contribuir cuidadosamente con conciencia y responsabilidad. Es la reciprocidad la que sostiene la vida. Devolver por:
-
+```
 - Compartir una experiencia positiva con Shadowbox en la web pública.
 - Señalar traducciones incómodas en Shadowbox y sugerir una edición.
 - Tomar notas o grabarte a ti mismo usando Shadowbox para compartir con nosotros.
@@ -44,14 +44,14 @@ Cualquiera es bienvenido a contribuir cuidadosamente con conciencia y responsabi
 - Responder a las preguntas de los usuarios de Shadowbox en el panel de discusión.
 - Ayudándonos a encontrar y corregir errores, o probando nuestras correcciones después.
 - ¡Usar nuestro software y hacernos saber que has disfrutado de lo que hemos hecho!
-
+```
 Sé breve y amable. Utiliza términos sencillos siempre que sea posible. Codificamos la mayoría de las cosas en Python, React, y Typescript. Se permiten todos los idiomas, aunque se prefiere el ruso, el español, el francés, el chino mandarín y el inglés.
 </details><details><summary>
 
 #### Contribuindo para Shadowbox</summary>
 
 Qualquer pessoa é bem-vinda para contribuir com consciência e responsabilidade. É a reciprocação que sustenta a vida. Envie contribuições através das seguintes opções:
-
+```
 - Partilhar uma experiência positiva com Shadowbox na web pública.
 - Apontar traduções estranhas em Shadowbox e sugerir uma edição.
 - Tomando notas ou gravando-se usando Shadowbox para compartilhar conosco.
@@ -60,14 +60,14 @@ Qualquer pessoa é bem-vinda para contribuir com consciência e responsabilidade
 - Responder a perguntas dos usuários do Shadowbox no fórum de discussão.
 - Ajudando-nos a encontrar e corrigir bugs, ou testar nossas correções depois.
 - Usando nosso software e nos deixando saber que você gostou do que fizemos!
-
+```
 Seja breve e gentil. Use termos simples sempre que possível. Nós codificamos a maioria das coisas em Python, React e Typescript. Todos os idiomas são permitidos, embora russo, espanhol, francês, mandarim chinês e inglês sejam preferidos.
 </details><details><summary>
 
 #### Contribuer à Shadowbox</summary>
 
 Tous sont invités à contribuer avec réflexion, conscience et responsabilité. C'est la réciprocité qui nourrit vie. Faites-le par :
-
+```
 - Partager une expérience positive sur Shadowbox sur le web public.
 - Signaler des traductions maladroites dans Shadowbox et proposer une correction.
 - Prenez des notes ou enregistrez-vous avec Shadowbox pour nous les partager.
@@ -76,7 +76,7 @@ Tous sont invités à contribuer avec réflexion, conscience et responsabilité.
 - Répondre aux questions des utilisateurs de Shadowbox dans le forum de discussion.
 - Aider à trouver et corriger les bugs, ou tester nos corrections après.
 - Utilisez notre logiciel et faites-nous savoir que vous avez apprécié ce que nous avons fait !
-
+```
 Soyez concis et aimables. Utilisez des termes simples lorsque c'est possible. La majorité de nos développements est écrite en Python, React, et TypeScript. Tout langage est permis, bien que le russe, l'espagnol, le français, le mandarin chinois et l'anglais soient préférés.
 </details>
 
@@ -84,6 +84,7 @@ Soyez concis et aimables. Utilisez des termes simples lorsque c'est possible. La
 
 Any are welcome to contribute thoughtfully with conscience and accountability. It is reciprocation that sustains life. Give back by:
 
+```
 - Sharing a positive experience with Shadowbox on the public web.
 - Pointing out awkward translations in Shadowbox and suggesting an edit.
 - Taking notes or recording yourself using Shadowbox to share with us.
@@ -92,11 +93,27 @@ Any are welcome to contribute thoughtfully with conscience and accountability. I
 - Answering questions from Shadowbox users in the discussion board.
 - Helping us find and fix bugs, or testing our fixes afterwards.
 - Using our software and letting us know you've enjoyed what we've made!
+```
 
 Be brief and be kind. Use simple terms where possible. We code a majority of things in Python, React, and Typescript. All languages are permitted, though Russian, Spanish, French, Mandarin Chinese and English are preferred.
-
-[Link to Developer Setup Instructions](https://github.com/darkshapes/sdbx/wiki/Setup-:-Advanced-&-Developer-Notes) 
 
 加入我們：/ Присоединяйтесь к нам: / Únete a nosotros: / Rejoignez-nous : / Join us:
 
 https://discord.gg/RYaJw9mPPe
+
+### General Development Reference
+
+```
+*  Environment   : uv
+   Telemetry     : False
+HFHub Cache Only : True
+*  Logging       : structlog (viztrace on crashes) to `/log` folder
+*  Testing       : pytest -vv tests
+*  Formatting    : ruff/better align
+*  Linting       : ruff/pylint
+*  Type Checking : pylance/pyright
+*  Spelling      : typos vsc
+*  Docstrings    : sphinx
+*  CLI Commands  :
+```
+[More development details](https://github.com/darkshapes/sdbx/wiki/Develop) 
