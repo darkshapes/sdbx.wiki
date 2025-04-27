@@ -96,6 +96,10 @@
   > ```
   > git clone https://github.com/darkshapes/nnll
   > ```
+  > - bare minimum (no dependencies):
+  > ```
+  > pip install nnll
+  > ```
   > - install select packages:
   > ```
   > pip install -e "nnll[nnll_33,nnll_56]"
