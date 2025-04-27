@@ -1,24 +1,7 @@
-<details open><summary>
+<details><summary>
 
-  ## Windows<hr></summary>
+## Windows<hr></summary>
 
-</details>
-
->  ### Typical Installation
-
-1. > ####  Download [Python](https://www.python.org/downloads/windows/)
-   
-2. > ####  Check the `Install for All Users` and `Add Python.exe to Path` boxes in the installer 
-   >
-   - [x] Install for All Users
-   - [x] Add python.exe to Path
-         
-3. > #### Confirm Python's installation . Hit Windows + R and write
-   > ```
-   > cmd /k where python && pause
-   > ```
-   > ##### This command should print a line that says something similar to `C:\Directory\Scripts\python.exe` If not, ensure the entered/ command is identical, then reboot and try again, or repeat the install step, double-checking that the options are selected.
-   
 4. > #### Download [Git](https://git-scm.com/download/win)
    
 5. > #### In the installer, ensure the Git LFS box is marked
@@ -44,8 +27,5 @@
     > ##### ii. choose `Properties` and uncheck the `QuickEdit Mode` box. Hit `OK`.
     > - [ ] QuickEdit Mode
  ##
- > ### then follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/Setup-:-Python). 
- ##
   
-</details>
 </details>
