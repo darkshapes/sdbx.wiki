@@ -10,9 +10,14 @@ Add a python installation -
 uv python install 3.12
 ```
 
+Done
+
+
+## Classic Python Installations
+
 <details><summary>
 
-## MacOS <hr></summary>
+### MacOS <hr></summary>
 1. > ### [Homebrew](https://brew.sh) users can open `Terminal` and install python:
    > ```
    > brew install python
