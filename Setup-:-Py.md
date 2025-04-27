@@ -1,7 +1,7 @@
 
 <details open><summary>
 
-## Universal <hr> </summary>
+## Universal <hr></summary>
 
 Install UV from https://docs.astral.sh/uv/getting-started/installation/
 
@@ -26,6 +26,7 @@ Done
 <details><summary>
 
 ### MacOS <hr></summary>
+
 1. > ### [Homebrew](https://brew.sh) users can open `Terminal` and install python:
    > ```
    > brew install python
@@ -44,6 +45,7 @@ OR
 <details><summary> 
 
 ## Linux<hr></summary>
+
 1. >  ### Linux users should ensure their repository is up to date and all packages are upgraded
    > #### - ***WSL***/Ubuntu/Debian:
    > ```
