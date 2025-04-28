@@ -10,18 +10,19 @@ The system can be served to a mobile device on the LAN (see `textual serve` comm
 
 ### Keyboard Reference:
 ```
-        Tab          : Switch Focus
-Up/Down Arrow        : Change option
-        Enter        : Begin recording audio
-        Space        : Playback audio
-        Ctrl-Z       : Undo
-        Ctrl-Shift-Z : Redo
+        Enter        : Send Input
         ALT-Backspace: Clear input
+        `            : Begin recording audio
+        Space        : Playback audio
         ESC          : Cancel Generation
         ESC/Ctrl-Qx2 : Quit
+        Ctrl-Z       : Undo
+        Ctrl-Shift-Z : Redo
         Ctrl-C       : Copy (only in console mode)
         Ctrl-V/⌘-V   : Paste (only in console mode)
         Ctrl-X       : Cut (only in console mode)
+        Tab          : Switch Focus
+Up/Down Arrow        : Change Option
 ```
 
 
