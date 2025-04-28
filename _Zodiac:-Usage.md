@@ -6,6 +6,8 @@ Liquid intelligence, on the other hand, represents adaptability and the ability 
 
 To use Zodiac, type into the top field, then adjust top and bottom input and output settings on the left. Left click or press tab key to focus out of top field, then tap **\`** (grave accent) to send your message along. To clear the log or any received input, hold shift and tap `backspace`. If you want to pick specific models, the box on the right lists available models that convert selected input to output. You can choose a model to add or remove it in the preferred list, indicated by the `*`.
 
+The system can be served to a mobile device on the LAN (see `textual serve` command below). Because the interface runs in terminal console, Zodiac can also be run via ssh from a remotely-accessed computer.
+
 ### Keyboard Reference:
 ```
         Tab          : Switch Focus
@@ -53,4 +55,20 @@ textual     run --dev zodiac     = Run an instance in command prompt using dev o
 > ```
 >  </details>
 
-The system can be served to a mobile device on the LAN (`textual serve`). Because the interface runs in terminal console, Zodiac can also be run via ssh from a remotely-accessed computer.
+Zodiac works by graphing available local model services, then pathing a route through the graph to complete the user request. The system relies heavily on the [Textual](https://github.com/Textualize/textual), [dspy](https://github.com/stanfordnlp/dspy), and [networkx](https://github.com/networkx/networkx) libraries.
+
+Currently we support models hosted using:
+- [Ollama](https://ollama.com/)
+- [LMStudio](http://lmstudio.ai/)
+- [Cortex](http://cortex.so)
+- [Llamafile](http://github.com/Mozilla-Ocho/llamafile)
+
+Support is being considered for:
+[TensorBlock](https://github.com/TensorBlock/TensorBlock-Studio) and [VLLM](https://github.com/vllm-project/vllm) (Compile-only for cpu).
+
+Support is planned for:
+- STS/TTS/Image/Video/LoRA models and MLX from Huggingface/CivitAI/ModelScope using <a href="https://github.com/darkshapes/sdbx">sdbx</a>
+- Model recognition for non-diffusers standards using <a href="https://github.com/darkshapes/nnll">nnll</a>
+- No-code node-graph workflow modification using <a href="https://github.com/darkshapes/singularity">Singularity</a>
+
+### Notes about nnll
