@@ -25,7 +25,7 @@ Up/Down Arrow        : Change option
 ```
 
 
-### Zodiac CLI Commands
+### CLI Commands
 ```
 zodiac  [-h] [-n] [-t]            = Run Zodiac in the current terminal window
   -h, --help   show this help message and exit
