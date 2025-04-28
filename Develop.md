@@ -53,10 +53,11 @@
 >
 > For best results, we recommend using 3D graphics cards for AI work. Please ensure you have the current driver installed for your card.
 > 
-> ### [NVIDIA drivers](https://www.nvidia.com/Download/index.aspx)<br>
-> ### [AMD drivers](https://www.amd.com/en/support/download/drivers.html)<br>
+> ### [NVIDIA Drivers](https://www.nvidia.com/Download/index.aspx) / [CUDA Toolkit (for gguf)](https://developer.nvidia.com/cuda-downloads)<br>
+> ### [AMD Drivers](https://www.amd.com/en/support/download/drivers.html) / [ROCm/HIP Windows](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html) / [ROCm Linux](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/) (for gguf)<br>
 > ### [Intel drivers](https://www.intel.com/content/www/us/en/developer/articles/tool/pytorch-prerequisites-for-intel-gpu/2-7.html#driver-installation)<br>
-
+>
+> ### 
 ##
 
 <details open><summary>
