@@ -112,6 +112,8 @@
 
 </details><br>
 
+### [Directions for use](https://github.com/darkshapes/sdbx/wiki/Usage-Guides)
+
 ### General Development Reference
 
 ```
