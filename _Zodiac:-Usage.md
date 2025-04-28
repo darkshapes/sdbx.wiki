@@ -22,3 +22,35 @@ Up/Down Arrow        : Change option
         Ctrl-X       : Cut (only in console mode)
 ```
 
+
+### Zodiac CLI Commands
+```
+zodiac  [-h] [-n] [-t]            = Run Zodiac in the current terminal window
+  -h, --help   show this help message and exit
+  -n, --net    Allow network access (for downloading requirements)
+  -t, --trace  Enable full tracelogging
+textual     console [-x EVENTS]  = Run a live console logging session (use before textual --devzodiac/textual serve --dev)
+textual     serve [--dev] zodiac = Host a localmachine server (shows CSS edits live, Python edits on refresh)
+textual     run --dev zodiac     = Run an instance in command prompt using dev options (shows CSS edits live, relaunch for Python edits)
+```
+
+> [!WARNING]
+> Be aware that even though Zodiac is local first, huggingface/ollama/vllm/operating system may not be set up this way. Zodiac changes the options in Python, but you can also change environment settings to ensure that you are only using cached data before the program launches:
+>
+> <details ><summary>Linux/MacOS</summary>
+>
+> ```
+> export HF_HUB_DISABLE_TELEMETRY=1
+> export export HF_HUB_OFFLINE=1
+> ```
+>  </details>
+>
+> <details ><summary>Windows</summary>
+>
+> ```
+> set HF_HUB_DISABLE_TELEMETRY=1
+> set export HF_HUB_OFFLINE=1
+> ```
+>  </details>
+
+The system can be served to a mobile device on the LAN (`textual serve`). Because the interface runs in terminal console, Zodiac can also be run via ssh from a remotely-accessed computer.
