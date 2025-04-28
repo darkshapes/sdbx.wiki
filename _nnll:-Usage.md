@@ -1,5 +1,5 @@
 
-### nnll CLI commands
+### CLI commands
 ```
 astra         - Live diagnostic console<br>
 nnll-hash    - Hash the layer metadata from models within a directory and write out to console.<br>
