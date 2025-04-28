@@ -32,3 +32,5 @@
    > #### Your browser will open to [127.0.0.1:8188](https://127.0.0.1:8188)
 
 # Done!
+
+### [Directions for use](https://github.com/darkshapes/sdbx/wiki/Usage-Guides)
