@@ -119,8 +119,6 @@
 
 ```
 *  Environment   : uv
-   Telemetry     : False
-HFHub Cache Only : True
 *  Logging       : structlog (viztrace on crashes) to `/log` folder
 *  Testing       : pytest -vv tests
 *  Formatting    : ruff/better align
