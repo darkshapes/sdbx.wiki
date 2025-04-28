@@ -70,5 +70,3 @@ Support is planned for:
 - STS/TTS/Image/Video/LoRA models and MLX from Huggingface/CivitAI/ModelScope using <a href="https://github.com/darkshapes/sdbx">sdbx</a>
 - Model recognition for non-diffusers standards using <a href="https://github.com/darkshapes/nnll">nnll</a>
 - No-code node-graph workflow modification using <a href="https://github.com/darkshapes/singularity">Singularity</a>
-
-### Notes about nnll
