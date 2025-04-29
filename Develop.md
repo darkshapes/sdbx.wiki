@@ -49,10 +49,11 @@
   > Or use `bun` or `npm` as preferred.
 
 > [!WARNING]
-> MacOS users who wish to use `llamafile` format should install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) or install XCode Command Line Tools from `Terminal` app:
+> MacOS users who wish to use `llamafile` format should install XCode Command Line Tools from `Terminal` app:
 > ```
 > xcode-select --install
 > ```
+> or have the [Xcode app](https://apps.apple.com/us/app/xcode/id497799835) installed
 
 > [!TIP]
 >
