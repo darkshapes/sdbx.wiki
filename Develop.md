@@ -57,7 +57,7 @@
 
 > [!TIP]
 >
-> To use 3D graphics cards, please ensure current drivers are installed.
+> To use 3D graphics cards, please ensure current drivers are installed.<br>
 > If you are developing, it is likely you will also need to compile with the installed toolkit appropriate for your card.
 > 
 > ### [NVIDIA Drivers](https://www.nvidia.com/Download/index.aspx) / [CUDA Toolkit (for gguf)](https://developer.nvidia.com/cuda-downloads)<br>
