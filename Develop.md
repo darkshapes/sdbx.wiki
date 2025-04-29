@@ -57,7 +57,7 @@
 
 > [!TIP]
 >
-> To use 3D graphics cards, please ensure current drivers are installed. If you are developing, the toolkits must also be installed for your card.
+> To use 3D graphics cards, please ensure current drivers are installed. If you are developing, it is likely you will also need to compile with the installed toolkit appropriate for your card.
 > 
 > ### [NVIDIA Drivers](https://www.nvidia.com/Download/index.aspx) / [CUDA Toolkit (for gguf)](https://developer.nvidia.com/cuda-downloads)<br>
 > ### [AMD Drivers](https://www.amd.com/en/support/download/drivers.html) / [ROCm/HIP Windows](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html) / [ROCm Linux](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/) (for gguf)<br>
