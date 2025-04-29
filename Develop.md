@@ -61,7 +61,7 @@
 > ```
 > xcode-select --install
 > ```
-> or from [Apple](https://developer.apple.com/download/), or have [XCode app](https://apps.apple.com/us/app/xcode/id497799835) (40gb) installed.
+> via [Apple developer site](https://developer.apple.com/download/), or through the [XCode app](https://apps.apple.com/us/app/xcode/id497799835) (40gb)
 > ### 
 ##
 
