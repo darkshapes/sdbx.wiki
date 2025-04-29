@@ -57,11 +57,11 @@
 > ### [AMD Drivers](https://www.amd.com/en/support/download/drivers.html) / [ROCm/HIP Windows](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html) / [ROCm Linux](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/) (for gguf)<br>
 > ### [Intel drivers](https://www.intel.com/content/www/us/en/developer/articles/tool/pytorch-prerequisites-for-intel-gpu/2-7.html#driver-installation)<br>
 >
-> MacOS users with M-series GPU who wish to use `llamafile` with `.gguf` should install XCode Command Line Tools (1.2gb) using `Terminal`:
+> MacOS users with M-series GPU who wish to use `llamafile` with `.gguf` should install XCode Command Line Tools (1.2gb). Do this using `Terminal`:
 > ```
 > xcode-select --install
 > ```
-> via [Apple developer site](https://developer.apple.com/download/), or through the [XCode app](https://apps.apple.com/us/app/xcode/id497799835) (40gb)
+> or via [Apple developer site](https://developer.apple.com/download/), or through the [XCode app](https://apps.apple.com/us/app/xcode/id497799835) (40gb)
 > ### 
 ##
 
