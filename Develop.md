@@ -48,10 +48,15 @@
   > ```
   > Or use `bun` or `npm` as preferred.
 
+> [!WARNING]
+> MacOS users who wish to use `llamafile` format should install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) or install XCode Command Line Tools from `Terminal` app:
+> ```
+> xcode-select --install
+> ```
 
 > [!TIP]
 >
-> For best results, we recommend using 3D graphics cards for AI work. Please ensure you have the current driver installed for your card.
+> To use 3D graphics cards, please ensure current drivers are installed. If you are developing, the toolkits must also be installed for your card.
 > 
 > ### [NVIDIA Drivers](https://www.nvidia.com/Download/index.aspx) / [CUDA Toolkit (for gguf)](https://developer.nvidia.com/cuda-downloads)<br>
 > ### [AMD Drivers](https://www.amd.com/en/support/download/drivers.html) / [ROCm/HIP Windows](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html) / [ROCm Linux](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/) (for gguf)<br>
