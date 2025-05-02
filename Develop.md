@@ -1,13 +1,5 @@
-> [!IMPORTANT]
-> We use Python for sdbx, nnll, Zodiac<br>
-> and React Flow/Typescript for Singularity
 
 # Development
-
-- >  ### Review the [Contributing documentation ](https://github.com/darkshapes/sdbx/wiki/Contribute)
-  > This will help you understand our project's guidelines and what you might enjoy helping with.
-  >
-  ##
 
 - > Our python tools are set up to use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
   > ```
@@ -132,6 +124,10 @@
 *  Spelling      : typos vsc
 *  Docstrings    : sphinx
 ```
+
+> [!IMPORTANT]
+> ### Review the [Contributing documentation ](https://github.com/darkshapes/sdbx/wiki/Contribute) for more information.
+> This will help you understand our project's guidelines and what you might enjoy helping with.
 
 
 ### Happy Hacking!
