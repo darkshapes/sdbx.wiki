@@ -17,7 +17,7 @@
   > then:
   > ```
   > uv sync
-  > uv pip install ...
+  > uv pip install .
   > ```
 
   > You can also try Zodiac, sdbx, or nnll commands without any installation:
