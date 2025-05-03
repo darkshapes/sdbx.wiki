@@ -44,11 +44,13 @@
 > [!TIP]
 >
 > To use 3D graphics cards, please ensure current drivers are installed.<br>
-> If you are developing, it is likely you will also need to compile with the installed toolkit appropriate for your card.
 > 
-> ### [NVIDIA Drivers](https://www.nvidia.com/Download/index.aspx) / [CUDA Toolkit (for gguf)](https://developer.nvidia.com/cuda-downloads)<br>
-> ### [AMD Drivers](https://www.amd.com/en/support/download/drivers.html) / [ROCm/HIP Windows](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html) / [ROCm Linux](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/) (for gguf)<br>
-> ### [Intel drivers](https://www.intel.com/content/www/us/en/developer/articles/tool/pytorch-prerequisites-for-intel-gpu/2-7.html#driver-installation)<br>
+> ### [NVIDIA Drivers](https://www.nvidia.com/Download/index.aspx) 
+> ### [AMD Drivers](https://www.amd.com/en/support/download/drivers.html)
+> ### [INTEL drivers](https://www.intel.com/content/www/us/en/developer/articles/tool/pytorch-prerequisites-for-intel-gpu/2-7.html#driver-installation)<br>
+> If you are developing or using `.gguf` format, it is likely you will also need to compile with the installed toolkit appropriate for your card.<br>
+> #### [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads)<br>
+> #### [ROCm/HIP SDK Windows](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html) / [ROCm SDK Linux](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/)<br>
 >
 > MacOS users with M-series GPU who wish to use `llamafile` with `.gguf` should install XCode Command Line Tools (1.2gb) using `Terminal`:
 > ```
