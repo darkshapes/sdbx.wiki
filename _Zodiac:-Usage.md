@@ -32,9 +32,10 @@ zodiac  [-h] [-n] [-t]            = Run Zodiac in the current terminal window
   -h, --help   show this help message and exit
   -n, --net    Allow network access (for downloading requirements)
   -t, --trace  Enable full tracelogging
-textual     console [-x EVENTS]  = Run a live console logging session (use before textual --devzodiac/textual serve --dev)
-textual     serve [--dev] zodiac = Host a localmachine server (shows CSS edits live, Python edits on refresh)
-textual     run --dev zodiac     = Run an instance in command prompt using dev options (shows CSS edits live, relaunch for Python edits)
+textual     console [-x EVENTS]              = Start a live console logging session (use before textual --dev/textual serve --dev)
+textual     serve [--dev] zodiac             = Host a local server for web browser     (shows CSS edits live, reFRESH for Python edits)
+textual     run --dev zodiac/__init__.py     = Run in command prompt using dev options (shows CSS edits live, reLAUNCH for Python edits)
+astra                                        = Live graph pathing and feature diagnostic
 ```
 
 > [!WARNING]
