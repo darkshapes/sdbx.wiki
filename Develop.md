@@ -63,7 +63,7 @@
 
 ## Pip Setup<hr></summary>
 
-- > ### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/_1-Setup-:-Python#classic-python-installation-method)
+- > ### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Python#classic-python-installation-method)
 
 - > ### [Install Git](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Git-%E2%80%90Windows-only%E2%80%90) (Windows Only)
 
