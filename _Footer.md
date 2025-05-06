@@ -2,5 +2,5 @@
 
 [ [nnll instructions](https://github.com/darkshapes/sdbx/wiki/_nnll:-Usage) |
 [zodiac instructions](https://github.com/darkshapes/sdbx/wiki/_Zodiac:-Usage) |
-[Setup Python](https://github.com/darkshapes/sdbx/wiki/_1-Setup-:-Python) |
+[Setup Python](https://github.com/darkshapes/sdbx/wiki/_-Setup-:-Python) |
 [Install Shadowbox](https://github.com/darkshapes/sdbx/wiki/_2-Install-:-Shadowbox) ]
