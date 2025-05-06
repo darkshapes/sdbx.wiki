@@ -1,7 +1,6 @@
 
 ### CLI commands
 ```
-astra        - Live diagnostic console
 nnll-hash    - Hash the layer metadata from a directory of models and write out to console.
 nnll-parse   - Process metadata headers from model file/directory and write to JSON files.
 nnll-find    - Query model layer JSON/txt files (🤗 index.json, or JSON from `nnll-parse`)
