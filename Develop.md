@@ -1,7 +1,7 @@
 
 # Development
 
-- > Our python tools are set up to use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
+- > Our Python tools are set up to use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
   > ```
   > git clone https://github.com/darkshapes/nnll
   > cd nnll
@@ -17,7 +17,7 @@
   > then:
   > ```
   > uv sync
-  > uv pip install .
+  > uv pip install -e ".[dev]"
   > ```
 
   > You can also try Zodiac, sdbx, or nnll commands without any installation:
@@ -26,7 +26,7 @@
   > ```
 
 - >  #### For singularity :
-  > Install [Yarn](https://yarnpkg.com/getting-started/install), [Bun](https://bun.sh/) or use [Node.js](https://nodejs.org/)
+  > We use [Bun](https://bun.sh/) for TypeScript/React projects.
   >
   > Clone the repo
   > ```
@@ -36,10 +36,9 @@
   > Then install and open your dev copy:
   > ```
   > cd singularity
-  > yarn install
-  > yarn run dev
+  > bun install
+  > bun run dev
   > ```
-  > Or use `bun` or `npm` as preferred.
 
 > [!TIP]
 >
@@ -75,7 +74,7 @@
   > #### For sdbx :
   > ```
   > git clone https://github.com/darkshapes/sdbx
-  > pip install -e sdbx
+  > pip install -e "sdbx[dev]"
   > sdbx
   > ```<hr>
 
@@ -107,6 +106,10 @@
   > pip install -e "nnll[nnll_33,nnll_56]"
   > ```
   > - install all packages :
+  > ```
+  > pip install -e "nnll[all]"
+  > ```
+  > - install all + development packages :
   > ```
   > pip install -e "nnll[dev]"
   > ```
