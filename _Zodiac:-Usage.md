@@ -47,7 +47,9 @@ astra                                        = Live graph pathing and feature di
 >
 > ```
 > export HF_HUB_DISABLE_TELEMETRY=1
-> export export HF_HUB_OFFLINE=1
+> export HF_HUB_OFFLINE=1
+> export DISABLE_END_USER_COST_TRACKING=True
+> export TELEMETRY=False
 > ```
 >  </details>
 >
@@ -55,7 +57,9 @@ astra                                        = Live graph pathing and feature di
 >
 > ```
 > set HF_HUB_DISABLE_TELEMETRY=1
-> set export HF_HUB_OFFLINE=1
+> set HF_HUB_OFFLINE=1
+> set DISABLE_END_USER_COST_TRACKING=True
+> set TELEMETRY=False
 > ```
 >  </details>
 
