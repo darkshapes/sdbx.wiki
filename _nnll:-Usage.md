@@ -4,7 +4,7 @@
 nnll-hash    - Hash the layer metadata from a directory of models and write out to console.
 nnll-parse   - Process metadata headers from model file/directory and write to JSON files.
 nnll-find    - Query model layer JSON/txt files (🤗 index.json, or JSON from `nnll-parse`)
-nnll-index   - (run from root folder only) Create a project table of contents
+nnll-index   - (run from root folder only) Generate a project table of contents
 ```
 
 Each module contains 1-5 functions or 1-2 classes and its own test routines. There are multiple ways to integrate nnll into a project (sorted by level of involvement)
