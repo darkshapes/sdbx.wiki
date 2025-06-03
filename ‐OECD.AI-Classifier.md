@@ -37,7 +37,7 @@
 > - <b>If logged, operations data is saved to a local folder in the project and excludes all human prompting.</b></details>
 > <details><summary>Provenance of data and input Are the data and input from experts; provided, observed, synthetic or derived?</summary><br>
 > - <b>System design is observed and derived by experts. What little data exists is synthetic validation for model identification.</b></details>
-> <details><summary>Dynamic nature Are the data dynamic, static, dynamic updated from time to time or real-time?</summary><br>
+> <details><summary>Are the data dynamic, static, dynamic updated from time to time or real-time?</summary><br>
 > - <b>The validation data is dynamic and can only updated by community effort from the user or explicit user-consented update.</b></details>
 > <details><summary>Are the data proprietary, public or personal data (related to identifiable individual)?</summary><br>
 > - <b>Users may choose to join a public forum from a third-party where they have the option to upload their logs. The software includes public model parameters gathered from the internet to serve to users. This software do not collect and actively refuse personal data.<br></b></details>
