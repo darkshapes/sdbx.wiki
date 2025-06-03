@@ -1,6 +1,6 @@
 # OECD Framework for the Classification of AI Systems
 
-More information: [www.oecd.ai/classification ](www.oecd.ai/classification )
+More information: [https://www.oecd.ai/classification ](https://www.oecd.ai/classification)
 
 ## PEOPLE & PLANET
 > <details><summary>What is the level of competency of users who interact with the system?</summary><br>
