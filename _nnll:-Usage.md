@@ -1,15 +1,6 @@
 
-### CLI commands
-```
-nnll-hash    - Hash the layer metadata from a directory of models and write out to console.
-nnll-parse   - Process metadata headers from model file/directory and write to JSON files.
-nnll-find    - Query model layer JSON/txt files (🤗 index.json, or JSON from `nnll-parse`)
-nnll-index   - (run from root folder only) Generate a project table of contents
-```
-
 Each module contains 1-5 functions or 1-2 classes and its own test routines. There are multiple ways to integrate nnll into a project (sorted by level of involvement)
 
-- *Recommended* : Add the project as a dependency including only modules that are needed with `"nnll[nnll_04,nnll_16]" @ git+https://github.com/darkshapes/nnll`
 - Install the entire project as a dependency via `nnll @ git+https://github.com/darkshapes/nnll`
 - Basic clone or fork of the project
 -  Use a [submodule](https://github.blog/open-source/git/working-with-submodules/)
