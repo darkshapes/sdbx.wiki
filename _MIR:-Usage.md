@@ -3,7 +3,7 @@
 
 The purpose of MIR is to create a universal, non-partisan, human and machine-readable format for reference metadata related to artificial intelligence research models, algorithms, tensor shapes, libraries, function expressions, and any other property required to operate the models. As this information rapidly accumulates, the intent of MIR is to function as both an archive and a hyperlink system directing users or programming functions to the essential parameters for models and their operation conditions. Focus is on diffusion models, LLM models, and LoRA, but any kind of model can be described and included in the work.
 
-The remainder of this repo is example code included beside the schema. This is an extension of our HuggingFace [model state dict repo](https://huggingface.co/darkshapes/MIR)
+The remainder of this repo is example code included beside the schema. This is an extension of our 🤗HuggingFace [model state dict repo](https://huggingface.co/darkshapes/MIR)
 
 ## Definitions:
 
@@ -44,10 +44,10 @@ Implementation details based on version-breaking changes, configuration inconsis
 
 ### CLI commands
 ```
-nnll-hash    - Hash the layer metadata from a directory of models and write out to console.
-nnll-parse   - Process metadata headers from model file/directory and write to JSON files.
-nnll-find    - Query model layer JSON/txt files (🤗 index.json, or JSON from `nnll-parse`)
-nnll-index   - (run from root folder only) Generate a project table of contents
+mir-maid    - Generate a MIR URI reference file from the database
+mir-hash    - Hash the layer metadata from a directory of models and write out to console.
+mir-inspect - Process metadata headers from model file/directory and write to JSON files.
+mir-find    - Query model layer JSON/txt files (🤗 `index.json`, or JSON from `mir-inspect`)
 ```
 
 > <details> <summary>Why not use `diffusion`/`sgm`, `ldm`/`text`/hf.co folder-structure/brand or trade name/preprint paper/development house/algorithm</summary>
