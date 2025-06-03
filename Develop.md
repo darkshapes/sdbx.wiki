@@ -21,7 +21,6 @@
   > then:
   > ```
   > uv sync
-  > uv pip install -e ".[dev]"
   > ```
 
   > You can also try commands from Zodiac, MIR, sdbx or nnll without any installation:
