@@ -73,7 +73,7 @@ More information: [https://www.oecd.ai/classification ](https://www.oecd.ai/clas
 > <details><summary>Is the model trained centrally or in a number of local servers or “edge” devices?</summary><br>
 > - <b>User chooses model to run. The software does not make any distinction.</b></details>
 > <details><summary>Is the model universal, customisable or tailored to the AI actor’s data?</summary><br>
-> - <b>Depends on user choice.The software includes no models, and have largely focused on universal/foundational models.</b></details>
+> - <b>Depends on user choice.The software includes no models, and development focus has been on universal/foundational models.</b></details>
 > <details><summary>Is the model used in a deterministic or probabilistic manner?</summary><br>
 > - <b>Models can be used both ways in the system..</b></details>
 > <details><summary>If information available to users to allow them to understand model outputs?</summary><br>
