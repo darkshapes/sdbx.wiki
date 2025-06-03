@@ -1,7 +1,7 @@
 
 ## Purpose:
 
-The purpose of MIR is to create a universal, non-partisan, human and machine-readable format for reference metadata related to artificial intelligence research models, algorithms, tensor shapes, libraries, function expressions, and any other property required to operate the models. As this information rapidly accumulates, the intent of MIR is to function as both an archive and a hyperlink to the essential parameters for models and their operation conditions. Focus is on diffusion models, LLM models, and LoRA, but any kind of model can be described and included in the work.
+The purpose of MIR is to create a universal, non-partisan, human and machine-readable format for reference metadata related to artificial intelligence research models, algorithms, tensor shapes, libraries, function expressions, and any other property required to operate the models. As this information rapidly accumulates, the intent of MIR is to function as both an archive and a hyperlink system directing users or programming functions to the essential parameters for models and their operation conditions. Focus is on diffusion models, LLM models, and LoRA, but any kind of model can be described and included in the work.
 
 ## Definitions:
 
