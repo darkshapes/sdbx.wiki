@@ -1,4 +1,5 @@
-[ [Home](https://github.com/darkshapes/sdbx/wiki) | [Contribute](https://github.com/darkshapes/sdbx/wiki/Contribute) | [Develop](https://github.com/darkshapes/sdbx/wiki/Develop) | [Usage Guides](https://github.com/darkshapes/sdbx/wiki/Usage-Guides) ] 
+[ [Home](https://github.com/darkshapes/sdbx/wiki) | [Contribute](https://github.com/darkshapes/sdbx/wiki/Contribute) | [Develop](https://github.com/darkshapes/sdbx/wiki/Develop) | [Usage Guides](https://github.com/darkshapes/sdbx/wiki/Usage-Guides) |
+[OECD.AI-Classifier](https://github.com/darkshapes/sdbx/wiki/%E2%80%90OECD.AI-Classifier) ] 
 
 [ [Zodiac instructions](https://github.com/darkshapes/sdbx/wiki/_Zodiac:-Usage) |
 [MIR instructions](https://github.com/darkshapes/sdbx/wiki/_MIR:-Usage) |
