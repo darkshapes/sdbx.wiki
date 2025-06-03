@@ -10,7 +10,7 @@ More information: [https://www.oecd.ai/classification ](https://www.oecd.ai/clas
 > <details><summary>Can users opt out, e.g. switch systems? Can users challenge or correct the output?</summary><br>
 > - <b>System enables diverse model selection, API compatibility and multiple ways direct output, and is designed to remove itself.</b></details>
 > <details><summary>Can the system’s outputs impact fundamental human rights (e.g. human dignity, privacy, freedom of expression, non-discrimination, fair trial, remedy, safety)?</summary><br>
-> - <b>Preventative measures depend on the model design. No models are included. The system enables whatever downloaded models are capable of. it would take a great deal of directed effort to accomplish these infringements with out software.</b></details>
+> - <b>Preventative measures depend on the model design. No models are included. The system enables whatever downloaded models are capable of. it would take a great deal of directed effort to accomplish these infringements with our software.</b></details>
 ## WELL-BEING & ENVIRONMENT
 
 > <details><summary>Can the system’s outputs impact areas of life related to well-being (e.g. job quality, the environment, health, social interactions, civic engagement, education)?</summary><br>
