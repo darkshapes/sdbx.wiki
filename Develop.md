@@ -14,13 +14,17 @@
   > git clone https://github.com/darkshapes/sdbx
   > cd sdbx
   > ```
+  > ```
+  > git clone https://github.com/darkshapes/mir
+  > cd mir
+  > ```
   > then:
   > ```
   > uv sync
   > uv pip install -e ".[dev]"
   > ```
 
-  > You can also try Zodiac, sdbx, or nnll commands without any installation:
+  > You can also try commands from Zodiac, MIR, sdbx or nnll without any installation:
   > ```
   > uvx --from git+https://github.com/darkshapes/zodiac zodiac
   > ```
@@ -84,7 +88,7 @@
   > pip install -e "zodiac[dev]"
   > ```
   > 
-  > Linux users want to ensure `libportaudio2` is installed via system package manager. This doesn't apply to Windows or MacOS.
+  > Linux users want to ensure `libportaudio2` is installed via system package manager. MacOS users should have 'ffmpeg', if not install using `brew`. This doesn't apply to Windows.
   >
   > Ensure [Ollama](https://ollama.com/), [LMStudio](http://lmstudio.ai/), [Cortex](http://cortex.so), [Llamafile](http://github.com/Mozilla-Ocho/llamafile) is running your models of choice. Then use this command to open the terminal client:
   > ```
@@ -96,22 +100,7 @@
   > #### For nnll :
   > ```
   > git clone https://github.com/darkshapes/nnll
-  > ```
-  > - bare minimum (no dependencies):
-  > ```
-  > pip install nnll
-  > ```
-  > - install select packages:
-  > ```
-  > pip install -e "nnll[nnll_33,nnll_56]"
-  > ```
-  > - install all packages :
-  > ```
-  > pip install -e "nnll[all]"
-  > ```
-  > - install all + development packages :
-  > ```
-  > pip install -e "nnll[dev]"
+  >  pip install -e "zodiac[dev]"
   > ```
 
 </details><br>
