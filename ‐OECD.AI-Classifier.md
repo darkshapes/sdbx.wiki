@@ -42,7 +42,7 @@ More information: [https://www.oecd.ai/classification ](https://www.oecd.ai/clas
 > <details><summary>Are the data dynamic, static, dynamic updated from time to time or real-time?</summary><br>
 > - <b>The validation data is dynamic and can only updated by community effort from the user or explicit user-consented update.</b></details>
 > <details><summary>Are the data proprietary, public or personal data (related to identifiable individual)?</summary><br>
-> - <b>Users may choose to join a public forum from a third-party where they have the option to upload their logs. The software includes public model parameters gathered from the internet to serve to users. This software do not collect and actively refuse personal data.<br></b></details>
+> - <b>Users may choose to join a public forum from a third-party where they have the option to upload their logs. The software includes public model parameters gathered from the internet to serve to users. We do not collect and actively refuses personal data.<br></b></details>
 > <details><summary>If personal data, are they anonymised; pseudonymised?</summary><br>
 > - <b>The system itself only stores public data and data of its own operation.</b></details>
 > <details><summary>Are the data structured, semi-structured, complex structured or unstructured?</summary><br>
