@@ -79,7 +79,7 @@ More information: [https://www.oecd.ai/classification ](https://www.oecd.ai/clas
 > <details><summary>If information available to users to allow them to understand model outputs?</summary><br>
 > - <b>Software has thorough logging and explainability hooks for inspection, and our code is open source and available to evaluate.</b></details>
 > <details><summary>What tasks does the system perform (e.g. recognition, event detection, forecasting)?</summary><br>
-> - <b>Synthetic content generation, multimedia conversion, and reference information. The system performs AI tasks provided by local models.</b></details>
+> - <b>Synthetic content generation, multimedia conversion, and reference information. The system performs AI tasks provided by models located directly on the user's system.</b></details>
 > <details><summary>Does the system combine several tasks and actions (e.g. content generation systems, autonomous systems, control systems)?</summary><br>
 > - <b>The system allows user-directed setup of a chain to combine tasks that only run on explicit demand of the user.</b></details>
 > <details><summary>How autonomous are the system’s actions and what role do humans play?</summary><br>
