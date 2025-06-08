@@ -1,9 +1,9 @@
 
 # Development
 
-> [!TIP]
+> [!IMPORTANT]
 >
-> To use 3D graphics cards, please ensure current drivers are installed.<br>
+> Optional: Ensure current drivers are installed for 3D graphics cards<br>
 >
 > <details><summary>
 > 
