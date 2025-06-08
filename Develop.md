@@ -34,7 +34,7 @@
 > xcode-select --install
 > ```
 > ### 
-> export CMAKE_ARGS="-DGGML_METAL=on" for OUTETTS support<br></details>
+> type ```export CMAKE_ARGS="-DGGML_METAL=on"``` for OUTETTS support<br></details>
 
 - > Our Python tools are set up to use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
   > ```
