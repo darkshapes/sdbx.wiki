@@ -1,9 +1,11 @@
 
 # Development
 
-> [!IMPORTANT]
+> [!TIP]
+> 
+> <details><summary>
 >
-> Optional: Ensure current drivers are installed for 3D graphics cards<br>
+> ## Optional: Ensure current drivers are installed for 3D graphics cards<br></summary>
 >
 > <details><summary>
 > 
@@ -28,13 +30,14 @@
 ><details><summary>
 >
 > ## APPLE</summary>
-> ### M1-M4: [XCode (Developer Site](https://developer.apple.com/download/), [App Store](https://apps.apple.com/us/app/xcode/id497799835) (40gb) 
-> or open `Terminal` and type:
+> 
+> ### [XCode ( via. Developer Site](https://developer.apple.com/download/) | [Via App Store)](https://apps.apple.com/us/app/xcode/id497799835) (40gb) 
+> or just open `Terminal` and type:
 > ```
 > xcode-select --install
 > ```
-> ### 
 > type ```export CMAKE_ARGS="-DGGML_METAL=on"``` for OUTETTS support<br></details>
+> </details>
 
 - > Our Python tools are set up to use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
   > ```
@@ -80,9 +83,9 @@
 
 
 
-<details open><summary>
+<details><summary>
 
-## Pip Setup<hr></summary>
+## Pip Setup</summary>
 
 - > ### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Python#classic-python-installation-method)
 
@@ -99,28 +102,28 @@
   > sdbx
   > ```<hr>
 
-  > #### For Zodiac :
-  > ```
-  > git clone https://github.com/darkshapes/zodiac.git
-  > pip install -e "zodiac[dev]"
-  > ```
-  > 
-  > Linux users want to ensure `libportaudio2` is installed via system package manager. MacOS users should have 'ffmpeg', if not install using `brew`. This doesn't apply to Windows.
-  >
-  > Ensure [Ollama](https://ollama.com/), [LMStudio](http://lmstudio.ai/), [Cortex](http://cortex.so), [Llamafile](http://github.com/Mozilla-Ocho/llamafile) is running your models of choice. Then use this command to open the terminal client:
-  > ```
-  > zodiac
-  > ```
-  > Furthermore, Zodiac is designed to work on a mobile device using the [`serve` command](#zodiac-cli-commands).
-  > An independent session can be opened with the method from the same Wi-Fi network using browser or SSH.<hr>
-
   > #### For nnll :
   > ```
   > git clone https://github.com/darkshapes/nnll
   >  pip install -e "zodiac[dev]"
   > ```
 
+  > #### For mir :
+  > ```
+  > git clone https://github.com/darkshapes/nnll
+  >  pip install -e "zodiac[dev]"
+  > ```
+
+  > #### For Zodiac :
+  > ```
+  > git clone https://github.com/darkshapes/zodiac.git
+  > pip install -e "zodiac[dev]"
+  > ```
 </details><br>
+
+  > Linux users should ensure `libportaudio2` is installed via system package manager. MacOS users should have `ffmpeg` from factory, use [`brew`](https://brew.sh) to install if not. This doesn't apply to Windows.
+  >
+  > Ensure [Ollama](https://ollama.com/), [LMStudio](http://lmstudio.ai/), [Cortex](http://cortex.so), [Llamafile](http://github.com/Mozilla-Ocho/llamafile) are available for LLMs. 
 
 ### [Directions for use](https://github.com/darkshapes/sdbx/wiki/Usage-Guides)
 
