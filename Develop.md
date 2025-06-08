@@ -10,10 +10,10 @@
 > ## NVIDIA</summary>
 > ### [NVIDIA Drivers](https://www.nvidia.com/Download/index.aspx) 
 > #### [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) for gguf support
-> linux [```export CMAKE_ARGS="-DGGML_CUDA=on"```] -windows [```setx CMAKE_ARGS="-DGGML_CUDA=on"```] for `OUTETTS` support<br></details>
+> linux [```export CMAKE_ARGS="-DGGML_CUDA=on"```] -windows [```setx CMAKE_ARGS="-DGGML_CUDA=on"```] for `OUTETTS` support</details>
 >
 > <details><summary>
->
+> 
 > ## AMD</summary>
 > ### [AMD Drivers](https://www.amd.com/en/support/download/drivers.html)
 > #### [ROCm/HIP SDK Windows](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html) for gguf support
