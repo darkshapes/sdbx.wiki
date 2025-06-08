@@ -1,6 +1,41 @@
 
 # Development
 
+> [!TIP]
+>
+> To use 3D graphics cards, please ensure current drivers are installed.<br>
+>
+> <details><summary>
+> 
+> ## NVIDIA</summary>
+> ### [NVIDIA Drivers](https://www.nvidia.com/Download/index.aspx) 
+> #### [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) for gguf support
+> linux [```export CMAKE_ARGS="-DGGML_CUDA=on"```] -windows [```setx CMAKE_ARGS="-DGGML_CUDA=on"```] for `OUTETTS` support<br></details>
+>
+> <details><summary>
+>
+> ## AMD</summary>
+> ### [AMD Drivers](https://www.amd.com/en/support/download/drivers.html)
+> #### [ROCm/HIP SDK Windows](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html) for gguf support
+> #### [ROCm SDK Linux](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/) for gguf support
+> linux [```export CMAKE_ARGS="-DGGML_HIPBLAS=on"```] -windows [```setx CMAKE_ARGS="-DGGML_HIPBLAS=on"```] for `OUTETTS` support<br></details>
+>
+> <details><summary>
+>
+> ## INTEL</summary>
+> ### [INTEL drivers](https://www.intel.com/content/www/us/en/developer/articles/tool/pytorch-prerequisites-for-intel-gpu/2-7.html#driver-installation)<br> </details>
+>
+><details><summary>
+>
+> ## APPLE</summary>
+> ### M1-M4: [XCode (Developer Site](https://developer.apple.com/download/), [App Store](https://apps.apple.com/us/app/xcode/id497799835) (40gb) 
+> or open `Terminal` and type:
+> ```
+> xcode-select --install
+> ```
+> ### 
+> export CMAKE_ARGS="-DGGML_METAL=on" for OUTETTS support<br></details>
+
 - > Our Python tools are set up to use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
   > ```
   > git clone https://github.com/darkshapes/nnll
@@ -43,24 +78,7 @@
   > bun run dev
   > ```
 
-> [!TIP]
->
-> To use 3D graphics cards, please ensure current drivers are installed.<br>
-> 
-> ### [NVIDIA Drivers](https://www.nvidia.com/Download/index.aspx) 
-> ### [AMD Drivers](https://www.amd.com/en/support/download/drivers.html)
-> ### [INTEL drivers](https://www.intel.com/content/www/us/en/developer/articles/tool/pytorch-prerequisites-for-intel-gpu/2-7.html#driver-installation)<br>
-> If you are developing or using `.gguf` format, it is likely you will also need to compile with the installed toolkit appropriate for your card.<br>
-> ### [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads)<br>
-> ### [ROCm/HIP SDK Windows](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html) / [ROCm SDK Linux](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/)<br>
->
-> MacOS users with M-series GPU who wish to use `llamafile` with `.gguf` should install XCode Command Line Tools (1.2gb) using `Terminal`:
-> ```
-> xcode-select --install
-> ```
-> or via [Apple developer site](https://developer.apple.com/download/), or through the [XCode app](https://apps.apple.com/us/app/xcode/id497799835) (40gb)
-> ### 
-##
+
 
 <details open><summary>
 
