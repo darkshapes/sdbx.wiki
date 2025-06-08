@@ -46,7 +46,7 @@ Implementation details based on version-breaking changes, configuration inconsis
 
 
 <details><summary>Code</summary>
-The remainder of this repo is example code included beside the schema. This is an extension of our 🤗HuggingFace [model state dict repo](https://huggingface.co/darkshapes/MIR)
+The majority of the repo is an example of production code to autogenerate parameters under the MIR schema. This is an extension of our 🤗HuggingFace [model state dict repo](https://huggingface.co/darkshapes/MIR)
 
 ### CLI commands
 ```
