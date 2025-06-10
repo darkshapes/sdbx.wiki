@@ -45,9 +45,6 @@ Implementation details based on version-breaking changes, configuration inconsis
 </details>
 
 
-<details><summary>Code</summary>
-The majority of the repo is an example of production code to autogenerate parameters under the MIR schema. This is an extension of our 🤗HuggingFace [model state dict repo](https://huggingface.co/darkshapes/MIR)
-
 ### CLI commands
 ```
 mir-maid    - Generate a MIR URI reference file from the database
@@ -55,8 +52,6 @@ mir-hash    - Hash the layer metadata from a directory of models and write out t
 mir-inspect - Process metadata headers from model file/directory and write to JSON files.
 mir-find    - Query model layer JSON/txt files (🤗 `index.json`, or JSON from `mir-inspect`)
 ```
-
-</details>
 
 > <details><summary>Roadmap</summary>
 > - Decide on `@` or `:` delimiters (like @8cfg for an indistinguishable 8 step lora that requires cfg)
