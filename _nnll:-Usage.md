@@ -1,6 +1,6 @@
 ### CLI commands
 ```
-nnll-autocard - Fill in details from an existing HuggingFace repo model card data and generate a new one from a template, optionally converting/quantize the remote model
+nnll-autocard - Use a template to generate a HuggingFace model card/Quantize the remote model
 ```
 
 Each module contains 1-5 functions or 1-2 classes and its own test routines. There are multiple ways to integrate nnll into a project (sorted by level of involvement)
