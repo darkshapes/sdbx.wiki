@@ -10,7 +10,7 @@
 > <details><summary>
 >
 > ### Linux</summary>
-> #### Install `libportaudio2`, `ffmpeg` [and toga](https://toga.readthedocs.io/en/latest/reference/platforms/linux.html)</details>
+> #### Install [libportaudio2](https://files.portaudio.com/download.html), [ffmpeg](https://ffmpeg.org/download.html) [and toga](https://toga.readthedocs.io/en/latest/reference/platforms/linux.html)</details>
 > <details><summary>
 >
 > ### MacOS</summary>
