@@ -53,15 +53,25 @@
 >
 > ## Linux</summary>
 >
-> #### Install `libportaudio2` and [`libcairo2-dev`](https://pycairo.readthedocs.io/en/latest/getting_started.html) </details>
+> #### Install `libportaudio2`, [gobject](https://pygobject.gnome.org/getting_started.html#ubuntu-logo-ubuntu-debian-logo-debian),[pycairo](https://pycairo.readthedocs.io/en/latest/getting_started.html)
+> ```
+> libportaudio2 libgirepository-2.0-dev gcc libcairo2-dev pkg-config python3-dev gir1.2-gtk-4.0
+> ```
+> </details>
 > <details><summary>
 >
 > ## MacOS</summary>
->
-> #### `xcode-select --install` in Terminal app.
-> #### [Install brew](https://brew.sh) and `brew install ffmpeg`, (for audio models)</details>
+> Install xcode-select (optionally [brew](https://brew.sh)) from Terminal app:
+> ```
+> xcode-select --install
+> ``` 
+> ```
+> brew install ffmpeg
+> ```
+> </details>
+> 
 > ## All Systems
-> Run local providers for LLMs if needed: [Ollama](https://ollama.com/), [LMStudio](http://lmstudio.ai/), [Jan/Cortex](http://cortex.so), [Llamafile](http://github.com/Mozilla-Ocho/llamafile), or [vLLM](https://github.com/vllm-project/vllm)<br>
+> Run local providers for LLMs if needed: [Ollama](https://ollama.com/), [LMStudio](http://lmstudio.ai/), [Jan](https://jan.ai) [Cortex](http://cortex.so), [Llamafile](http://github.com/Mozilla-Ocho/llamafile), or [vLLM](https://github.com/vllm-project/vllm)<br>
 <br>
 
 - > Our Python tools are set up to use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
