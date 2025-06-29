@@ -1,20 +1,17 @@
-
-# Development
-
 > [!IMPORTANT]
 > ### Prerequisites:
 > <details><summary>
 >
 > - Windows 10+</summary>
-> #### [Install Git](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Git-%E2%80%90Windows-only%E2%80%90)<br><br></details>
+> ****[Install Git](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Git-%E2%80%90Windows-only%E2%80%90)****<br><br></details>
 > <details><summary>
 >
 > - Linux</summary>
-> #### Install [libportaudio2](https://files.portaudio.com/download.html), [ffmpeg](https://ffmpeg.org/download.html) [and toga](https://toga.readthedocs.io/en/latest/reference/platforms/linux.html)</details>
+> ****Install [libportaudio2](https://files.portaudio.com/download.html), [ffmpeg](https://ffmpeg.org/download.html) [and toga](https://toga.readthedocs.io/en/latest/reference/platforms/linux.html)****</details>
 > <details><summary>
 >
 > - MacOS 13+ (Ventura) </summary>
-> #### Install xcode-select (optionally [brew](https://brew.sh)) from Terminal app:
+> ****Install xcode-select (optionally [brew](https://brew.sh)) from Terminal app:****
 > ```
 > xcode-select --install
 > ``` 
@@ -23,9 +20,9 @@
 > ```
 > </details>
 >
-> ### All Systems (Optional)
-> #### [Install UV](https://github.com/astral-sh/uv#installation)
-> #### Run local LLMs: [Ollama](https://ollama.com/), [LMStudio](http://lmstudio.ai/), [Jan](https://jan.ai) [Cortex](http://cortex.so), [Llamafile](http://github.com/Mozilla-Ocho/llamafile), or [vLLM](https://github.com/vllm-project/vllm)<br>
+> > **All Systems (Optional)**<br>
+> > ****[Install UV](https://github.com/astral-sh/uv#installation)****<br>
+> > ****Run local LLMs: [Ollama](https://ollama.com/), [LMStudio](http://lmstudio.ai/), [Jan](https://jan.ai) [Cortex](http://cortex.so), [Llamafile](http://github.com/Mozilla-Ocho/llamafile), or [vLLM](https://github.com/vllm-project/vllm)<br>****
 <br>
 
 > [!TIP]
@@ -66,8 +63,8 @@
 
 
 
-# Installing
- Our Python tools are set up to use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
+# Setup
+ Our Python tools use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
 - > ```
   > git clone https://github.com/darkshapes/nnll
   > cd nnll
@@ -113,7 +110,7 @@
 
 <details><summary>
 
-## Pip Setup</summary>
+## Legacy Pip Setup</summary>
 
 - > ### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Python#classic-python-installation-method)
 
