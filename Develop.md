@@ -2,18 +2,18 @@
 # Development
 
 > [!IMPORTANT]
-> ## Prerequisites:
+> ### Prerequisites:
 > <details><summary>
 >
-> ### Windows</summary>
+> - Windows 10+</summary>
 > #### [Install Git](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Git-%E2%80%90Windows-only%E2%80%90)<br><br></details>
 > <details><summary>
 >
-> ### Linux</summary>
+> - Linux</summary>
 > #### Install [libportaudio2](https://files.portaudio.com/download.html), [ffmpeg](https://ffmpeg.org/download.html) [and toga](https://toga.readthedocs.io/en/latest/reference/platforms/linux.html)</details>
 > <details><summary>
 >
-> ### MacOS</summary>
+> - MacOS 13+ (Ventura) </summary>
 > #### Install xcode-select (optionally [brew](https://brew.sh)) from Terminal app:
 > ```
 > xcode-select --install
@@ -66,9 +66,9 @@
 
 
 
-
-- > Our Python tools are set up to use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
-  > ```
+# Installing
+ Our Python tools are set up to use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
+- > ```
   > git clone https://github.com/darkshapes/nnll
   > cd nnll
   > ```
