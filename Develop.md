@@ -1,6 +1,33 @@
 
 # Development
 
+> [!IMPORTANT]
+> ## Prerequisites:
+> <details><summary>
+>
+> ### Windows</summary>
+> #### [Install Git](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Git-%E2%80%90Windows-only%E2%80%90)<br><br></details>
+> <details><summary>
+>
+> ### Linux</summary>
+> #### Install `libportaudio2`, `ffmpeg` [and toga](https://toga.readthedocs.io/en/latest/reference/platforms/linux.html)</details>
+> <details><summary>
+>
+> ### MacOS</summary>
+> #### Install xcode-select (optionally [brew](https://brew.sh)) from Terminal app:
+> ```
+> xcode-select --install
+> ``` 
+> ```
+> brew install ffmpeg
+> ```
+> </details>
+>
+> ### All Systems (Optional)
+> #### [Install UV](https://github.com/astral-sh/uv#installation)
+> #### Run local LLMs: [Ollama](https://ollama.com/), [LMStudio](http://lmstudio.ai/), [Jan](https://jan.ai) [Cortex](http://cortex.so), [Llamafile](http://github.com/Mozilla-Ocho/llamafile), or [vLLM](https://github.com/vllm-project/vllm)<br>
+<br>
+
 > [!TIP]
 > 
 > <details><summary>
@@ -29,7 +56,6 @@
 ><details><summary>
 >
 > ## APPLE</summary>
-> 
 > ### [XCode ( via. Developer Site](https://developer.apple.com/download/) | [Via App Store)](https://apps.apple.com/us/app/xcode/id497799835) (40gb) 
 > or just open `Terminal` and type:
 > ```
@@ -40,39 +66,6 @@
 
 
 
-> [!IMPORTANT]
->
-> ## Prerequisites:<br><br>
->
-> <details><summary>
->
-> ## Windows</summary>
->
-> #### [Install Git](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Git-%E2%80%90Windows-only%E2%80%90)<br><br></details>
-> <details><summary>
->
-> ## Linux</summary>
->
-> #### Install `libportaudio2`, [gobject](https://pygobject.gnome.org/getting_started.html#ubuntu-logo-ubuntu-debian-logo-debian),[pycairo](https://pycairo.readthedocs.io/en/latest/getting_started.html)
-> ```
-> libportaudio2 libgirepository-2.0-dev gcc libcairo2-dev pkg-config python3-dev gir1.2-gtk-4.0
-> ```
-> </details>
-> <details><summary>
->
-> ## MacOS</summary>
-> Install xcode-select (optionally [brew](https://brew.sh)) from Terminal app:
-> ```
-> xcode-select --install
-> ``` 
-> ```
-> brew install ffmpeg
-> ```
-> </details>
-> 
-> ## All Systems
-> Run local providers for LLMs if needed: [Ollama](https://ollama.com/), [LMStudio](http://lmstudio.ai/), [Jan](https://jan.ai) [Cortex](http://cortex.so), [Llamafile](http://github.com/Mozilla-Ocho/llamafile), or [vLLM](https://github.com/vllm-project/vllm)<br>
-<br>
 
 - > Our Python tools are set up to use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
   > ```
