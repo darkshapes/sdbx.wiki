@@ -5,8 +5,7 @@
 > 
 > <details><summary>
 >
-> ## Optional: Ensure current drivers are installed for 3D graphics cards<br></summary>
->
+> ### OPTIONAL: Graphics card installation instructions<br></summary>
 > <details><summary>
 > 
 > ## NVIDIA</summary>
@@ -38,6 +37,32 @@
 > ```
 > type ```export CMAKE_ARGS="-DGGML_METAL=on"``` for OUTETTS support<br></details>
 > </details>
+
+
+
+> [!IMPORTANT]
+>
+> ## Prerequisites:<br><br>
+>
+> <details><summary>
+>
+> ## Windows</summary>
+>
+> #### [Install Git](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Git-%E2%80%90Windows-only%E2%80%90)<br><br></details>
+> <details><summary>
+>
+> ## Linux</summary>
+>
+> #### Install `libportaudio2` and [`libcairo2-dev`](https://pycairo.readthedocs.io/en/latest/getting_started.html) </details>
+> <details><summary>
+>
+> ## MacOS</summary>
+>
+> #### `xcode-select --install` in Terminal app.
+> #### [Install brew](https://brew.sh) and `brew install ffmpeg`, (for audio models)</details>
+> ## All Systems
+> Run local providers for LLMs if needed: [Ollama](https://ollama.com/), [LMStudio](http://lmstudio.ai/), [Jan/Cortex](http://cortex.so), [Llamafile](http://github.com/Mozilla-Ocho/llamafile), or [vLLM](https://github.com/vllm-project/vllm)<br>
+<br>
 
 - > Our Python tools are set up to use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
   > ```
@@ -89,8 +114,6 @@
 
 - > ### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Python#classic-python-installation-method)
 
-- > ### [Install Git](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Git-%E2%80%90Windows-only%E2%80%90) (Windows Only)
-
 - > ### Configure [advanced GPU settings](https://github.com/darkshapes/sdbx/wiki/_Setup-:-GPU-Advanced-Setup) (OPTIONAL. Linux, flash-attn, PyTorch compile, etc)
 
 - > ### Clone your repo(s)
@@ -120,10 +143,6 @@
   > pip install -e "zodiac[dev]"
   > ```
 </details><br>
-
-  > Linux users should ensure `libportaudio2` is installed via system package manager. MacOS users should have `ffmpeg` from factory, use [`brew`](https://brew.sh) to install if not. This doesn't apply to Windows.
-  >
-  > Ensure [Ollama](https://ollama.com/), [LMStudio](http://lmstudio.ai/), [Cortex](http://cortex.so), [Llamafile](http://github.com/Mozilla-Ocho/llamafile) are available for LLMs. 
 
 ### [Directions for use](https://github.com/darkshapes/sdbx/wiki/Usage-Guides)
 
