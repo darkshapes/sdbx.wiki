@@ -20,24 +20,18 @@ System enables diverse model selection, API compatibility and multiple ways dire
 > Can the system’s outputs impact fundamental human rights (e.g. human dignity, privacy, freedom of expression, non-discrimination, fair trial, remedy, safety)?<br>
 
 Preventative measures depend on the model design. No models are included. The system enables whatever downloaded models are capable of. it would take a great deal of directed effort to accomplish these infringements with our software.
-</details>
- 
- <details><summary>
+</details><details><summary>
     
-    ## WELL-BEING & ENVIRONMENT </summary></details>
-
+## WELL-BEING & ENVIRONMENT </summary>
 > Can the system’s outputs impact areas of life related to well-being (e.g. job quality, the environment, health, social interactions, civic engagement, education)?><br>
 
  The system allows for free access to advanced technology in a private, local-first way.
 > Could the system automate tasks that are or were being executed by humans?<br>
 
 This depends on the model, but in some digital contexts it could.
-
-</details>
-
- <details><summary>
+</details><details><summary>
     
-    ## ECONOMIC CONTEXT
+ ## ECONOMIC CONTEXT</summary>
 
 > Which industrial sector is the system deployed in (e.g. finance, agriculture)?<br>
 
@@ -61,11 +55,9 @@ Pilot.
 > How technically mature is the system (Technology Readiness Level –TRL)<br>
 TRL 5
 
-</details>
-
-<details><summary>
+</details><details><summary>
     
-    ## DATA & INPUT </summary></details>
+ ## DATA & INPUT </summary>
 
 > Are the data and input collected by humans, automated sensors or both?<br>
 
@@ -100,11 +92,9 @@ Currently 4 kilobytes, or 10^-6 (0.000004) of a gigabyte
 
 Fit for purpose. Model parameters are concentrated in a single file curated by a human, by hand.
 
-</details>
-
- <details><summary>
+</details><details><summary>
     
-    ## AI MODEL</summary></details>
+ ## AI MODEL</summary>
 
 > Model information availability Is any information available about the system’s model?<br>
 
