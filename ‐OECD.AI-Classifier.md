@@ -100,11 +100,11 @@ Fit for purpose. Model parameters are concentrated in a single file curated by a
     
  ## AI MODEL</summary>
 
-> Model information availability Is any information available about the system’s model?<br>
+> Is any information available about the system’s model?<br>
 
 System doesn't include models, and only publicly available models are supported. Source is provided with open discussion of system construction on several public online forums.
 
-> AI model type Is the model symbolic (human-generated rules), statistical (uses data) or hybrid?<br>
+> Is the model symbolic (human-generated rules), statistical (uses data) or hybrid?<br>
 
 No models, so this depends on user choice.
 
