@@ -42,6 +42,7 @@ Arts & Entertainment, Scientific Research, Consumer Software
 There are no business functions involved.
 
 > Is the system a for-profit use, non-profit use or public service system?<br>
+
 Non-profit & public service.
 
 > Would a disruption of the system’s function / activity affect essential services?<br>
@@ -53,6 +54,7 @@ Nothing built into the source would be capable of this.
 Pilot.
 
 > How technically mature is the system (Technology Readiness Level –TRL)<br>
+
 TRL 5
 
 </details><details><summary>
@@ -79,10 +81,12 @@ Users may choose to join a public forum from a third-party where they have the o
 The system itself only stores public data and data of its own operation.
 
 > Are the data structured, semi-structured, complex structured or unstructured?<br>
+
 Model data is structured, standardized and indexed.
 
 > Is the format of the data and metadata standardised or non-standardised?<br>
-Standardized.
+
+Yes.
 
 > What is the dataset’s scale?<br>
 
