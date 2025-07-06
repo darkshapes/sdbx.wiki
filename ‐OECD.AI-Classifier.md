@@ -5,7 +5,7 @@ More information: [https://www.oecd.ai/classification ](https://www.oecd.ai/clas
  <details><summary>
     
  ## PEOPLE & PLANET </summary>
-> - What is the level of competency of users who interact with the system?<br>
+> What is the level of competency of users who interact with the system?<br>
 
 Targeted towards entry-level users but scaling to developer competency
 
