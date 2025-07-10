@@ -61,17 +61,29 @@
 
 
  Our Python tools use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
-- > ```
+- > The main Shadowbox repo 
+  > ```
+  > git clone https://github.com/darkshapes/sdbx
+  > cd sdbx
+  > ```
+  >
+
+You can also run a single session without installation (from sdbx, Zodiac, or nnll :
+- > Run Shadowbox without installing
+  > ```
+  > uvx --from git+https://github.com/darkshapes/sdbx sdbx
+  > ```
+
+- > <details><summary><h3>Other repos [Optional]</h3></summary>
+  >
+  > These repos may be cloned to work on individual parts of Shadowbox
+  > ```
   > git clone https://github.com/darkshapes/nnll
   > cd nnll
   > ```
   > ```
   > git clone https://github.com/darkshapes/zodiac
   > cd zodiac
-  > ```
-  > ```
-  > git clone https://github.com/darkshapes/sdbx
-  > cd sdbx
   > ```
   > ```
   > git clone https://github.com/darkshapes/mir
@@ -81,13 +93,7 @@
   > ```
   > uv sync --group dev
   > ```
-
-  > You can also try commands from Zodiac, MIR, sdbx or nnll without any installation:
-  > ```
-  > uvx --from git+https://github.com/darkshapes/zodiac zodiac
-  > ```
-
-- >  #### For singularity :
+  >  #### For singularity :
   > We use [Bun](https://bun.sh/) for TypeScript/React projects.
   >
   > Clone the repo
@@ -101,6 +107,7 @@
   > bun install
   > bun run dev
   > ```
+  > </details>
 
 
 
