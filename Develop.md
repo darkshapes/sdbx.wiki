@@ -154,19 +154,6 @@ You can also run a single session without installation (from sdbx, Zodiac, or nn
 
 # [Directions for use](https://github.com/darkshapes/sdbx/wiki/Usage-Guides)
 
-### General Development Reference
-
-```
-*  Environment   : uv
-*  Logging       : structlog (viztrace on crashes) to `/log` folder
-*  Testing       : pytest -vv tests
-*  Formatting    : ruff/better align
-*  Linting       : ruff/pylint
-*  Type Checking : pylance/pyright
-*  Spelling      : typos vsc
-*  Docstrings    : sphinx
-```
-
 > [!IMPORTANT]
 > ### Review the [Contributing documentation ](https://github.com/darkshapes/sdbx/wiki/Contribute) for more information.
 > This will help you understand our project's guidelines and what you might enjoy helping with.
