@@ -4,13 +4,13 @@
 
 > [!IMPORTANT]
 > ### Prerequisites:
-> <details><summary>Windows 10+</summary><br>
+> <details><summary>Windows 10+ <h6>- show</h6></summary>
 >
 > ****[Install Git](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Git-%E2%80%90Windows-only%E2%80%90)****<br><br></details>
-> <details><summary> Linux</summary><br>
+> <details><summary>Linux <h6>- show</h6></summary>
 >
 > ****Install [libportaudio2](https://files.portaudio.com/download.html), [ffmpeg](https://ffmpeg.org/download.html) [and toga](https://toga.readthedocs.io/en/latest/reference/platforms/linux.html)****</details>
-> <details><summary>MacOS 13+ (Ventura) </summary><br>
+> <details><summary>MacOS 13+ (Ventura-Sequoia) <h6>- show</h6></summary>
 >
 > ****Install xcode-select (optionally [brew](https://brew.sh)) from Terminal app:****
 > ```
@@ -26,17 +26,17 @@
 > 
 > <details><summary>
 >
-> ### OPTIONAL: Graphics card installation instructions<br></summary>
+> ### OPTIONAL: Graphics card installation instructions <h6>- show</h6></summary>
 > <details><summary>
 > 
-> ## NVIDIA</summary>
+> ## NVIDIA <h6>- show</h6></summary>
 > ### [NVIDIA Drivers](https://www.nvidia.com/Download/index.aspx) 
 > #### [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) for gguf support
 > linux [```export CMAKE_ARGS="-DGGML_CUDA=on"```] -windows [```setx CMAKE_ARGS="-DGGML_CUDA=on"```] for `OUTETTS` support</details>
 >
 > <details><summary>
 > 
-> ## AMD</summary>
+> ## AMD <h6>- show</h6></summary>
 > ### [AMD Drivers](https://www.amd.com/en/support/download/drivers.html)
 > #### [ROCm/HIP SDK Windows](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html) for gguf support
 > #### [ROCm SDK Linux](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/) for gguf support
@@ -44,12 +44,12 @@
 >
 > <details><summary>
 >
-> ## INTEL</summary>
+> ## INTEL <h6>- show</h6></summary>
 > ### [INTEL drivers](https://www.intel.com/content/www/us/en/developer/articles/tool/pytorch-prerequisites-for-intel-gpu/2-7.html#driver-installation)<br> </details>
 >
 ><details><summary>
 >
-> ## APPLE</summary>
+> ## APPLE <h6>- show</h6></summary>
 > ### [XCode ( via. Developer Site](https://developer.apple.com/download/) | [Via App Store)](https://apps.apple.com/us/app/xcode/id497799835) (40gb) 
 > or just open `Terminal` and type:
 > ```
@@ -60,7 +60,7 @@
 
 
 
- Our Python tools use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
+ Our Python tools use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a project:
 - > The main Shadowbox repo 
   > ```
   > git clone https://github.com/darkshapes/sdbx
@@ -76,7 +76,7 @@ You can also run a single session without installation (from sdbx, Zodiac, or nn
 
 <details><summary>
 
-## Other repos [Optional]</summary>
+## Other projects [Optional]</summary>
 
   >
   > These repos may be cloned separately to work on individual components of Shadowbox
