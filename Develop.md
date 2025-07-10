@@ -74,9 +74,12 @@ You can also run a single session without installation (from sdbx, Zodiac, or nn
   > uvx --from git+https://github.com/darkshapes/sdbx sdbx
   > ```
 
-- > <details><summary><h3>Other repos [Optional]</h3></summary>
+<details><summary>
+
+## Other repos [Optional]</summary>
+
   >
-  > These repos may be cloned to work on individual parts of Shadowbox
+  > These repos may be cloned separately to work on individual components of Shadowbox
   > ```
   > git clone https://github.com/darkshapes/nnll
   > cd nnll
@@ -110,10 +113,9 @@ You can also run a single session without installation (from sdbx, Zodiac, or nn
   > </details>
 
 
-
 <details><summary>
 
-## Legacy Pip Setup</summary>
+## Alternative Pip Setup [Legacy, Optional]</summary>
 
 - > ### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Python#classic-python-installation-method)
 
