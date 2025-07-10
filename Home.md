@@ -22,7 +22,3 @@ built for personal, offline use on consumer-grade hardware.<br>
 
 </div>
 
-> [!IMPORTANT]
->
-> ### The [Contributing documentation ](https://github.com/darkshapes/sdbx/wiki/Contribute) outlines our projects' guidelines.
-
