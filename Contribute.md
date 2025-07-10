@@ -99,6 +99,9 @@ Be brief and be kind. Use simple terms where possible. We code a majority of thi
 
 加入我們：/ Присоединяйтесь к нам: / Únete a nosotros: / Rejoignez-nous : / Join us:
 
+https://discord.gg/RYaJw9mPPe
+
+
 
 ### General Development Reference
 
@@ -112,7 +115,5 @@ Be brief and be kind. Use simple terms where possible. We code a majority of thi
 *  Spelling      : typos vsc
 *  Docstrings    : sphinx
 ```
-
-https://discord.gg/RYaJw9mPPe
 
 [Development details](https://github.com/darkshapes/sdbx/wiki/Develop) 
