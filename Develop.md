@@ -1,3 +1,7 @@
+
+
+# Setup
+
 > [!IMPORTANT]
 > ### Prerequisites:
 > <details><summary>Windows 10+</summary><br>
@@ -56,7 +60,6 @@
 
 
 
-# Setup
  Our Python tools use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a repo:
 - > ```
   > git clone https://github.com/darkshapes/nnll
