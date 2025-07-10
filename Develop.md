@@ -67,7 +67,10 @@
   > cd sdbx
   > ```
   >
-
+  > then:
+  > ```
+  > uv sync --group dev
+  > ```
 You can also run a single session without installation (from sdbx, Zodiac, or nnll :
 - > Run Shadowbox without installing
   > ```
