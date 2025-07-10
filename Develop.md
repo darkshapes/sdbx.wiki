@@ -152,7 +152,7 @@ You can also run a single session without installation (from sdbx, Zodiac, or nn
   > ```
 </details><br>
 
-### [Directions for use](https://github.com/darkshapes/sdbx/wiki/Usage-Guides)
+# [Directions for use](https://github.com/darkshapes/sdbx/wiki/Usage-Guides)
 
 ### General Development Reference
 
