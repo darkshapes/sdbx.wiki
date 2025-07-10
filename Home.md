@@ -19,4 +19,10 @@ built for personal, offline use on consumer-grade hardware.<br>
 
 ### [ [Discord](https://discord.gg/RYaJw9mPPe) | [HuggingFace](https://huggingface.co/darkshapes) | [Maxtretikov](https://github.com/Maxtretikov/) | [EXDYSA](https://github.com/exdysa/) ]
 
+
 </div>
+
+> [!IMPORTANT]
+>
+> ### The [Contributing documentation ](https://github.com/darkshapes/sdbx/wiki/Contribute) outlines our projects' guidelines.
+
