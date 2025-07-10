@@ -14,7 +14,7 @@
 
 Shadowbox is a suite of modular software-<br>
 free, open-source creative research AI instruments<br>
-built for personal, offline use on consumer-grade hardware.<br>
+built for personal, offline use on everyday hardware.<br>
 ##
 
 ### [ [Discord](https://discord.gg/RYaJw9mPPe) | [HuggingFace](https://huggingface.co/darkshapes) | [Maxtretikov](https://github.com/Maxtretikov/) | [EXDYSA](https://github.com/exdysa/) ]
