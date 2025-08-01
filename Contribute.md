@@ -5,7 +5,7 @@ authors: EXDYSA,she/her
 authors_: Marinus Savoritias,fae/faer, ve/veirs
 license: CC0-1.0
 version : 0.0.1
->
+-->
 
 # Online Code of Conduct Quick Reference<br><sub><sub>(Adapted from [Cooperative Development Guidelines](https://codeberg.org/msavoritias/Cooperative_Development_Guidelines) Code of Conduct)</sub></sub>
 Version = 0.0.01_2025-8-01
