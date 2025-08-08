@@ -60,7 +60,7 @@
 
 
 
- Our Python tools use [`uv`](https://github.com/astral-sh/uv#installation). Simply `git clone` a project:
+ Our Python tools use [`uv`](https://github.com/astral-sh/uv#installation). Use a terminal to `git clone` a project:
 - > The main Shadowbox repo 
   > ```
   > git clone https://github.com/darkshapes/sdbx
@@ -71,6 +71,19 @@
   > ```
   > uv sync --group dev
   > ```
+
+Once installed, activate the python environment in
+- >
+  > Linux/Macos:
+  > ```
+  > source .venv/bin/activate
+  > ```
+  
+  > Windows Powershell:
+  > ```
+  > Set-ExecutionPolicy Bypass -Scope Process -Force; .venv\Scripts\Activate.ps1
+  > ```
+
 You can also run a single session without installation (from sdbx, Zodiac, or nnll):
 - > Run Shadowbox without installing
   > ```
@@ -99,6 +112,7 @@ You can also run a single session without installation (from sdbx, Zodiac, or nn
   > ```
   > uv sync --group dev
   > ```
+
   >  #### For singularity :
   > We use [Bun](https://bun.sh/) for TypeScript/React projects.
   >
