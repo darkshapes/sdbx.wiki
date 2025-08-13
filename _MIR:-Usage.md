@@ -47,17 +47,8 @@ Implementation details based on version-breaking changes, configuration inconsis
 
 ### CLI commands
 ```
-mir-maid    - Generate a MIR URI reference file from the database
-mir-hash    - Hash the layer metadata from a directory of models and write out to console.
-mir-inspect - Process metadata headers from model file/directory and write to JSON files.
-mir-find    - Query model layer JSON/txt files (🤗 `index.json`, or JSON from `mir-inspect`)
+mir    - Generate a MIR URI database from the dependencies available to the machine
 ```
-
-> <details><summary>Roadmap</summary>
-> - Decide on `@` or `:` delimiters (like @8cfg for an indistinguishable 8 step lora that requires cfg)
-> - crucial spec element, or an optional, MIR app-determined feature?
-> - Ensure compatability/integration/cross-pollenation with [NIST AI 200-1 NIST Trustworthy and Responsible AI](https://www.nist.gov/publications/ai-use-taxonomy-human-centered-approach)
-> </details>
 
 ![image/png](https://cdn-uploads.huggingface.co/production/uploads/65ff1816871b36bf84fc3c37/NWZideVk_pp_4OzQDl96w.png)
 
