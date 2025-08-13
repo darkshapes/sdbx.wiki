@@ -67,6 +67,12 @@
   > cd sdbx
   > ```
   >
+  > Windows systems only:
+  > ```
+  > uv python install 3.12
+  > uv python pin 3.12
+  > ```
+  >
   > then:
   > ```
   > uv sync --group dev
