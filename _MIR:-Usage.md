@@ -17,7 +17,7 @@ The purpose of MIR is to create a universal, non-partisan, human and machine-rea
 >
 >
 > ```
-> mir : model .    lora      .    hyper    :   flux-1
+> mir : info .    lora      .    hyper    :   flux1-dev
 >   ↑      ↑         ↑               ↑            ↑
 >  [URI]:[Domain].[Architecture].[Series]:[Compatibility]
 > ```
