@@ -13,7 +13,7 @@ The purpose of MIR is to create a universal, non-partisan, human and machine-rea
 
 > [!NOTE]
 > ## Example:
-> ## mir : model . transformer . clip-vit-large-patch14 : stable-diffusion-xl
+> ## mir : model . vit . clip-vit-large-patch14 : stable-diffusion-xl
 >
 >
 > ```
@@ -42,9 +42,10 @@ Broad and general terms for system architectures. Example:
 
 - `dit`: Diffusion transformer, typically Vision Synthesis
 - `unet`: Unet diffusion structure
+- `vit` : Vision transformer, typically Vision or Vision Classification, sometimes Audio
 - `art` : Autoregressive transformer, typically LLMs
-- `lora`: Low-Rank Adapter (may work with dit or transformer)
-- `vae`: Variational Autoencoder
+- `lora`: Low-Rank Adapter (works in tandem with others)
+- `vae`: Variational Autoencoder (works in tandem with others)
 ...
 - etc
 
