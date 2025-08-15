@@ -10,6 +10,19 @@ The purpose of MIR is to create a universal, non-partisan, human and machine-rea
 - Efficient and reliable compatibility checks
 - Organized hyperparameter management
 
+
+> [!NOTE]
+> ## Example:
+> ## mir : model . transformer . clip-vit-large-patch14 : stable-diffusion-xl
+>
+>
+> ```
+> mir : model .    lora      .    hyper    :   flux-1
+>   ↑      ↑         ↑               ↑            ↑
+>  [URI]:[Domain].[Architecture].[Series]:[Compatibility]
+> ```
+
+
 <details><summary>Definitions:
 
 </summary>
