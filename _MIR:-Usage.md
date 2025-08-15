@@ -13,7 +13,7 @@ The purpose of MIR is to create a universal, non-partisan, human and machine-rea
 
 > [!NOTE]
 > ## Example:
-> ## mir : model . vit . clip-vit-large-patch14 : stable-diffusion-xl
+> ## mir : model . vit . clip-vit-large-patch14 : stable-diffusion-xl-1
 >
 >
 > ```
