@@ -73,23 +73,29 @@
   > uv python pin 3.12
   > ```
   >
-  > then:
+  > Create an environment:
+  > ``` 
+  > uv venv .venv
   > ```
-  > uv sync --group dev
-  > ```
-
-Once installed, activate the python environment in
-- >
+  >
+  > then activate the python environment in
+  >
   > Linux/Macos:
   > ```
   > source .venv/bin/activate
   > ```
-  
+
   > Windows Powershell:
   > ```
   > Set-ExecutionPolicy Bypass -Scope Process -Force; .venv\Scripts\Activate.ps1
   > ```
+  >
+  > Finally, install:
+  > ```
+  > uv pip install ".[dev]"
+  > ```
 
+Once installed, 
 You can also run a single session without installation (from sdbx, Zodiac, or nnll):
 - > Run Shadowbox without installing
   > ```
