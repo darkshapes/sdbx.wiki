@@ -77,7 +77,7 @@
   > ```
   > uv sync --group dev --extra cuda
   > ```
-  > If you have another graphics card, replace `cuda` with ```xpu```,```mps```, or ```rocm```
+  > If you have a different graphics card (or none), replace `cuda` with ```xpu```,```mps```, ```rocm```, or just use ```cpu```
 
 Once installed, activate the python environment in
 - >
