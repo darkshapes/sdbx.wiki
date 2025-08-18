@@ -30,27 +30,27 @@
 > </summary>
 > <details><summary>
 > 
-> ## NVIDIA <h6>- show</h6></summary>
-> ### [NVIDIA Drivers](https://www.nvidia.com/Download/index.aspx) 
-> #### [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) for gguf support
+> ### NVIDIA <h6>- show</h6></summary>
+> #### [NVIDIA Drivers](https://www.nvidia.com/Download/index.aspx) 
+> ##### [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) for gguf support
 > linux [```export CMAKE_ARGS="-DGGML_CUDA=on"```] -windows [```setx CMAKE_ARGS="-DGGML_CUDA=on"```] for `OUTETTS` support</details>
 >
 > <details><summary>
 > 
-> ## AMD <h6>- show</h6></summary>
-> ### [AMD Drivers](https://www.amd.com/en/support/download/drivers.html)
-> #### [ROCm/HIP SDK Windows](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html) for gguf support
-> #### [ROCm SDK Linux](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/) for gguf support
+> ### AMD <h6>- show</h6></summary>
+> #### [AMD Drivers](https://www.amd.com/en/support/download/drivers.html)
+> ##### [ROCm/HIP SDK Windows](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html) for gguf support
+> ##### [ROCm SDK Linux](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/) for gguf support
 > linux [```export CMAKE_ARGS="-DGGML_HIPBLAS=on"```] -windows [```setx CMAKE_ARGS="-DGGML_HIPBLAS=on"```] for `OUTETTS` support<br></details>
 >
 > <details><summary>
 >
-> ## INTEL <h6>- show</h6></summary>
-> ### [INTEL drivers](https://www.intel.com/content/www/us/en/developer/articles/tool/pytorch-prerequisites-for-intel-gpu/2-7.html#driver-installation)<br> </details>
+> ### INTEL <h6>- show</h6></summary>
+> #### [INTEL drivers](https://www.intel.com/content/www/us/en/developer/articles/tool/pytorch-prerequisites-for-intel-gpu/2-7.html#driver-installation)<br> </details>
 >
 ><details><summary>
 >
-> ## APPLE <h6>- show</h6></summary>
+> ### APPLE <h6>- show</h6></summary>
 > Open `Terminal` and type:
 > ```
 > xcode-select --install
