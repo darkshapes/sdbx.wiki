@@ -55,7 +55,7 @@
 > ```
 > xcode-select --install
 > ```
-> type ```export CMAKE_ARGS="-DGGML_METAL=on"``` for OUTETTS support<br>
+> type ```export CMAKE_ARGS="-DGGML_METAL=on"``` for OUTETTS support<br><br>
 > If you have XCode or are interested in Apple's code editor, you can opt to use that instead. [XCode ( via. Developer Site](https://developer.apple.com/download/) | [Via App Store)](https://apps.apple.com/us/app/xcode/id497799835) (40gb) 
 </details>
 > </details>
