@@ -26,7 +26,8 @@
 > 
 > <details><summary>
 >
-> ### OPTIONAL: Graphics card installation instructions <h6>- show</h6></summary>
+> ### OPTIONAL: Graphics card installation instructions <h6>- show</h6>
+> </summary>
 > <details><summary>
 > 
 > ## NVIDIA <h6>- show</h6></summary>
@@ -139,7 +140,7 @@ You can also run a single session without installation (from sdbx, Zodiac, or nn
 
 <details><summary>
 
-## Alternative Pip Setup [Legacy, Optional]</summary>
+## Alternative Pip Setup [Legacy, Not recommended..]</summary>
 
 - > ### Follow the [Python instructions](https://github.com/darkshapes/sdbx/wiki/_Setup-:-Python#classic-python-installation-method)
 
