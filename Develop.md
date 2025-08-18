@@ -26,7 +26,7 @@
 > 
 > <details><summary>
 >
-> ### OPTIONAL: Graphics card installation instructions <h6>- show</h6>
+> #### OPTIONAL: Graphics card installation instructions <h6>- show</h6>
 > </summary>
 > <details><summary>
 > 
