@@ -74,7 +74,7 @@ System design is observed and derived from experts. What little data exists is s
 The validation data is dynamic and can only updated by community effort from the user or explicit user-consented update.
 > Are the data proprietary, public or personal data (related to identifiable individual)?<br>
 
-Folks may choose to join a public forum from a third-party where they have the option to upload their logs. The software includes public model parameters gathered from the internet. We do not collect and actively refuse personal data.<br>
+Folks may choose to join a public forum from a third-party where they have the option to upload their logs. The software includes public model parameters gathered from the internet. We do not collect - and actively refuse - personal data.<br>
 
 > If personal data, are they anonymised; pseudonymised?<br>
 
