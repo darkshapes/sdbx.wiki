@@ -25,7 +25,7 @@ Preventative measures depend on the model design. No models are included. The sy
 ## WELL-BEING & ENVIRONMENT </summary>
 > Can the system’s outputs impact areas of life related to well-being (e.g. job quality, the environment, health, social interactions, civic engagement, education)?><br>
 
- The system allows for free access to advanced technology in a private, local-first way.
+The system allows for free access to advanced technology in a private, local-first way. From an isolated sandbox, our projects are designed explicitly not to intrude, displace or disadvantage other humans.
 > Could the system automate tasks that are or were being executed by humans?<br>
 
 This depends on the model, but in some digital contexts it could.
