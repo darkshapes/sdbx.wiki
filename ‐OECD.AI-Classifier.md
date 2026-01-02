@@ -74,7 +74,7 @@ System design is observed and derived from experts. What little data exists is s
 The validation data is dynamic and can only updated by community effort from the user or explicit user-consented update.
 > Are the data proprietary, public or personal data (related to identifiable individual)?<br>
 
-Users may choose to join a public forum from a third-party where they have the option to upload their logs. The software includes public model parameters gathered from the internet to serve to users. We do not collect and actively refuse personal data.<br>
+Folks may choose to join a public forum from a third-party where they have the option to upload their logs. The software includes public model parameters gathered from the internet. We do not collect and actively refuse personal data.<br>
 
 > If personal data, are they anonymised; pseudonymised?<br>
 
@@ -106,7 +106,7 @@ System doesn't include models, and only publicly available models are supported.
 
 > Is the model symbolic (human-generated rules), statistical (uses data) or hybrid?<br>
 
-No models, so this depends on user choice.
+No models, so this depends on individual choice.
 
 > Is the model open-source or proprietary, self or third-party managed?<br>
 
@@ -130,11 +130,11 @@ Our system is made of traditional, static, and highly scrutinized code.
 
 > Is the model trained centrally or in a number of local servers or “edge” devices?<br>
 
-User chooses model to run. The software does not make any distinction.
+Individuals chooses model to run. The software does not make any distinction.
 
 > Is the model universal, customisable or tailored to the AI actor’s data?<br>
 
-Depends on user choice.The software includes no models, and development focus has been on universal/foundational models.
+Depends on individual choice.The software includes no models, and development focus has been on universal/foundational models.
 
 > Is the model used in a deterministic or probabilistic manner?<br>
 
@@ -146,15 +146,15 @@ Software has thorough logging and explainability hooks for inspection, and our c
 
 > What tasks does the system perform (e.g. recognition, event detection, forecasting)?<br>
 
-Synthetic content generation, multimedia conversion, and reference information. The system performs AI tasks provided by models located directly on the user's system.
+Synthetic content generation, multimedia conversion, and reference information. The system performs AI tasks provided by models located directly on operator's system.
 
 > Does the system combine several tasks and actions (e.g. content generation systems, autonomous systems, control systems)?<br>
 
-The system allows user-directed setup of a chain to combine tasks that only run on explicit demand of the user.
+The system allows personal-directed setup of a chain to combine tasks that only run on explicit demand.
 
 > How autonomous are the system’s actions and what role do humans play?<br>
 
-Users are provided the choice of which models should be directed to take which conversion actions, and can immediately start or stop the process at any time.
+Individuals are provided the choice of which models should be directed to take which conversion actions, and can immediately start or stop the process at any time.
 
 > Does the system belong to a core application area such as human language technologies, computer vision, automation and / or optimisation or robotics?<br>
 
