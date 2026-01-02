@@ -7,7 +7,7 @@ More information: [https://www.oecd.ai/classification ](https://www.oecd.ai/clas
  ## PEOPLE & PLANET </summary>
 > What is the level of competency of users who interact with the system?<br>
 
-Targeted towards entry-level users but scaling to developer competency
+Targeted towards code-illiterate and scaling to experienced literate coders
 
 > Who is impacted by the system (e.g. consumers, workers, government agencies)?<br>
 
@@ -15,7 +15,7 @@ Consumers, Creatives, Cloud corporations, Open-source Community
 
 > Can users opt out, e.g. switch systems? Can users challenge or correct the output?<br>
 
-System enables diverse model selection, API compatibility and multiple ways direct output, and is designed to remove itself.
+System enables diverse model selection, API compatibility and multiple ways direct output, and is designed to be easily removed.
 
 > Can the system’s outputs impact fundamental human rights (e.g. human dignity, privacy, freedom of expression, non-discrimination, fair trial, remedy, safety)?<br>
 
