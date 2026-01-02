@@ -102,7 +102,7 @@ Fit for purpose. Model parameters are concentrated in a single file curated by a
 
 > Is any information available about the system’s model?<br>
 
-System doesn't include models, and only publicly available models are supported. Source is provided with open discussion of system construction on several public online forums.
+System doesn't include models, and only publicly available models are supported. Third-party model information is at the relevant parties' discretion, but most often widely available online. Source is provided with open discussion of system construction on several public online forums.
 
 > Is the model symbolic (human-generated rules), statistical (uses data) or hybrid?<br>
 
