@@ -67,7 +67,7 @@ If logged, operations data is saved to a local folder in the project and exclude
 
 > Are the data and input from experts; provided, observed, synthetic or derived?<br>
 
-System design is observed and derived by experts. What little data exists is synthetic validation for model identification.
+System design is observed and derived from experts. What little data exists is synthetic validation for model identification.
 
 > Are the data dynamic, static, dynamic updated from time to time or real-time?<br>
 
