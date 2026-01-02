@@ -28,7 +28,7 @@ Preventative measures depend on the model design. No models are included. The sy
 The system allows for free access to advanced technology in a private, local-first way. From an isolated sandbox, our projects are designed explicitly not to intrude, displace or disadvantage other humans.
 > Could the system automate tasks that are or were being executed by humans?<br>
 
-This depends on the model, but in some digital contexts it could.
+This depends on the model, but in some circumstances it could, but nothing on the level of occupational obsolescence.
 </details><details><summary>
     
  ## ECONOMIC CONTEXT</summary>
