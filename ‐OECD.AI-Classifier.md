@@ -39,19 +39,19 @@ Arts & Entertainment, Scientific Research, Consumer Software
 
 > What business function(s) is the system employed in (e.g. sales, customer service)?<br>
 >
-There are no business functions involved.
+Content creation and research.
 
 > Is the system a for-profit use, non-profit use or public service system?<br>
 
-Non-profit & public service.
+Non-profit, and not a service.
 
 > Would a disruption of the system’s function / activity affect essential services?<br>
 
-Nothing built into the source would be capable of this.
+Nothing built into our programs would be capable of this.
 
 > Is the AI system deployment a pilot, narrow, broad or widespread?<br>
 
-Pilot.
+Pilot. 
 
 > How technically mature is the system (Technology Readiness Level –TRL)<br>
 
