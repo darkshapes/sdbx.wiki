@@ -22,7 +22,10 @@ uv python install 3.12
 ##
 
 <br><br>
-## Classic Python Installation Method
+
+<details><summary>
+
+## Classic Python Installation Method<summary>
 
 <details><summary>
 
@@ -156,6 +159,8 @@ OR
    >  ```
    >  .venv\Scripts\activate.bat
    >  ```
+
+</details>
 
 </details>
 
