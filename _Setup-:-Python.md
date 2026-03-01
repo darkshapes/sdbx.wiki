@@ -13,9 +13,6 @@ uv python install 3.12
 
 </details>
 
-### Development Instructions [Continue here](https://github.com/darkshapes/sdbx/wiki/Develop)
-
-
 ##
 > [!IMPORTANT]
 > If you follow the `uv` instructions, ignore the remainder of this page. If instead you ***don't*** want to use `uv`, follow the platform instructions below, then continue with the environment instructions at the bottom.
@@ -25,7 +22,7 @@ uv python install 3.12
 
 <details><summary>
 
-## Classic Python Installation Method<summary>
+## Classic Python Installation Method</summary>
 
 <details><summary>
 
